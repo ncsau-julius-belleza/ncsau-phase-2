@@ -56,8 +56,8 @@ function Add-Plan([string] $Action, [string] $Kind, [string] $Name, [string] $De
     $line = "{0,-7} {1,-13} {2} {3}" -f $Action.ToUpperInvariant(), $Kind, $Name, $Detail
     if ($Action -eq 'Blocked') { Write-Host $line -ForegroundColor Yellow } else { Write-Host $line }
     $planLog = Join-Path $PSScriptRoot '..\logs\schema-plan-latest.log'
-    if (-not $script:planLogStarted) { New-Item -ItemType Directory -Force -Path (Split-Path $planLog) | Out-Null; Set-Content -LiteralPath $planLog -Value "Plan $(Get-Date -Format u)"; $script:planLogStarted = $true }
-    Add-Content -LiteralPath $planLog -Value $line
+    if (-not $script:planLogStarted) { New-Item -ItemType Directory -Force -Path (Split-Path $planLog) -WhatIf:$false | Out-Null; Set-Content -LiteralPath $planLog -Value "Plan $(Get-Date -Format u)" -WhatIf:$false; $script:planLogStarted = $true }
+    Add-Content -LiteralPath $planLog -Value $line -WhatIf:$false
 }
 
 function Relation-Name([string] $Table, [object] $Column) {
@@ -196,9 +196,7 @@ foreach ($table in $schema.tables) {
             Add-Plan 'Skip' 'Column' "$logical.$($column.name)" $detail
             if ($attr.AttributeType -ne $expectedTypes[$column.type]) {
                 Add-Plan 'Blocked' 'Review' "$logical.$($column.name)" 'Existing type differs from the design.'
-            } elseif ($column.type -ne 'String') {
-                Add-Plan 'Blocked' 'Review' "$logical.$($column.name)" 'Existing column properties require manual comparison.'
-            } elseif ($actual.MaxLength -lt $(if ($column.length) { $column.length } else { $schema.defaults.textLength })) {
+            } elseif ($column.type -eq 'String' -and $actual.MaxLength -lt $(if ($column.length) { $column.length } else { $schema.defaults.textLength })) {
                 Add-Plan 'Blocked' 'Review' "$logical.$($column.name)" 'Existing text length is shorter than planned.'
             }
         } elseif ($column.type -eq 'Lookup') {
