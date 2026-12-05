@@ -443,9 +443,28 @@ try {
                 FormatName    = @{ Value = 'Text' }
             })
         }
-        Invoke-DvWrite 'EntityDefinitions' $body | Out-Null
-        $created = Get-Dv "EntityDefinitions(LogicalName='$logical')?`$select=LogicalName,SchemaName,MetadataId,EntitySetName,OwnershipType,PrimaryNameAttribute,IsAuditEnabled"
+        $wasCreated = $true
+        try {
+            Invoke-DvWrite 'EntityDefinitions' $body | Out-Null
+        } catch {
+            if ($_.Exception.Message -notmatch 'already exists|duplicate|is not unique') { throw }
+            $wasCreated = $false
+            Write-ApplyLog 'Skip' 'Table' $table.name 'already exists (created by an earlier run)'
+        }
+        # Publish the new table straight away so its metadata is visible to the following steps.
+        Invoke-DvWrite 'PublishXml' @{ ParameterXml = "<importexportxml><entities><entity>$logical</entity></entities></importexportxml>" } | Out-Null
+        $created = $null
+        for ($attempt = 1; $attempt -le 8 -and -not $created; $attempt++) {
+            try {
+                $created = Get-Dv "EntityDefinitions(LogicalName='$logical')?`$select=LogicalName,SchemaName,MetadataId,EntitySetName,OwnershipType,PrimaryNameAttribute,IsAuditEnabled"
+            } catch {
+                Write-Host "Waiting for table $logical to become visible ($attempt of 8)..."
+                Start-Sleep -Seconds 15
+            }
+        }
+        if (-not $created) { throw "Table $logical could not be found after creation and publish. Re-run the script; completed items are skipped." }
         $entities[$logical] = $created
+        if (-not $wasCreated) { $attributeMap[$logical] = @{ 'ncsau_name' = $true }; [void]$touchedEntities.Add($logical); continue }
         $attributeMap[$logical] = @{ 'ncsau_name' = $true }
         [void]$touchedEntities.Add($logical)
         Write-ApplyLog 'Create' 'Table' $table.name "$owner, auditing on"
