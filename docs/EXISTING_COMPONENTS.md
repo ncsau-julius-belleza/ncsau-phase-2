@@ -106,6 +106,7 @@ Append one row per skipped item.
 | 05 December 2026 | Dataverse table | `ncsau_AgentActionLog` | Live environment | User-owned, auditing disabled, primary name `ncsau_AgentActionLogName`; original design specifies organisation ownership, auditing and `ncsau_Name` | Reuse unchanged; user accepted differences on 05 December 2026. Add only new columns |
 | 05 December 2026 | Dataverse column | `ncsau_application.ncsau_EligibilityAnswers` | Live environment | Existing single-line text, maximum 1,000 characters; original design specifies multiline JSON | Reuse unchanged; user accepted limit on 05 December 2026 |
 | 05 December 2026 | Dataverse column | `ncsau_agentactionlog.ncsau_Action` | Live environment | Existing single-line text, maximum 4,000 characters; provisional schema default is 200 | Skip and preserve. Existing field is longer than the provisional default |
+| 06 December 2026 | Main form | `lead` / `Prospect 360` | Live environment; `ncsau_NCSStudentJourneyPhase2v2` | Existing form lacks the specified score, journey and consent fields and engagement subgrids | Skip and preserve under the existing-name rule; a compliant Prospect 360 remains outstanding |
 
 ## 9. Duplicated components (`_phase2`)
 Append one row per duplicate.
