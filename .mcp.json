@@ -1,0 +1,11 @@
+{
+	"mcpServers": {
+		"dataverse-ncsdemo": {
+			"type": "http",
+			"url": "https://ncsaueducationdemo.crm6.dynamics.com/api/mcp",
+			"tools": [
+				"*"
+			]
+		}
+	}
+}

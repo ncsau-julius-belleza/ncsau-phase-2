@@ -1,0 +1,18 @@
+adx_accountrelationship: 
+adx_append: true
+adx_appendto: true
+adx_contactrelationship: 
+adx_create: true
+adx_delete: false
+adx_entitylogicalname: new_enquiry
+adx_entityname: Enquiry
+adx_entitypermission_webrole:
+- 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+- e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+- f2dcdd69-a759-4f04-845a-93ad0bb98aee
+adx_entitypermissionid: 340269c2-7b14-40ec-8396-7cb5c7408e04
+adx_parententitypermission: 
+adx_parentrelationship: 
+adx_read: true
+adx_scope: 756150000
+adx_write: false

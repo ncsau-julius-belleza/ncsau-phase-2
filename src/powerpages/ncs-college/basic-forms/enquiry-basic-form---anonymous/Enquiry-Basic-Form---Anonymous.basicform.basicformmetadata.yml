@@ -1,0 +1,49 @@
+- adx_adddescription: false
+  adx_attributelogicalname: new_channeloforigin
+  adx_descriptionposition: 100000000
+  adx_entityform: fd8c27ed-9413-f111-8406-6045bd3edbaf
+  adx_entityformforcreate: fd8c27ed-9413-f111-8406-6045bd3edbaf
+  adx_entityformmetadataid: 6ead9cca-1f23-f111-8341-6045bd3edbaf
+  adx_fieldisrequired: false
+  adx_ignoredefaultvalue: false
+  adx_name: Enquiry Basic Form - Anonymous new_channeloforigin
+  adx_onsavetype: 100000000
+  adx_onsavevalue: 3
+  adx_randomizeoptionsetvalues: false
+  adx_setvalueonsave: true
+  adx_type: 100000000
+  adx_useattributedescriptionproperty: true
+- adx_adddescription: false
+  adx_attributelogicalname: new_student
+  adx_description: >-
+    [
+      {
+        "LCID": 1033,
+        "Value": ""
+      }
+    ]
+  adx_descriptionposition: 100000000
+  adx_entityform: fd8c27ed-9413-f111-8406-6045bd3edbaf
+  adx_entityformmetadataid: 98eef987-cd13-49b8-b9eb-abebaa0b07e2
+  adx_fieldisrequired: false
+  adx_label: >-
+    [
+      {
+        "LCID": 1033,
+        "Value": "Name"
+      }
+    ]
+  adx_name: Enquiry Basic Form - Anonymous new_student
+  adx_requiredfieldvalidationerrormessage: >-
+    [
+      {
+        "LCID": 1033,
+        "Value": ""
+      }
+    ]
+  adx_type: 100000000
+  adx_useattributedescriptionproperty: false
+  adx_validationregularexpression: ''
+  adx_validationregularexpressionerrormessage: ''
+  statecode: 1
+  statuscode: 2

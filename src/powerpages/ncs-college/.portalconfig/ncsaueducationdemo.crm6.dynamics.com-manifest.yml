@@ -1,0 +1,1934 @@
+adx_botconsumer:
+- RecordId: c4bb5da3-7013-f111-8406-6045bd3ed3fa
+  DisplayName: Bot Consumer
+  CheckSum: 6ed83110d1f7f727cc664a45bb172d00ab3e1fda64e4361df3de662fab320ae2
+  IsDeleted: false
+adx_contentsnippet:
+- RecordId: 0626e46d-47a2-4bd1-9ce2-118d577b980e
+  DisplayName: Logo alt text
+  CheckSum: 7e05a76d89c8ca9e3e76913b8485fc760a185e19422cc918db88dee2a892e8db
+  IsDeleted: false
+- RecordId: 0bf4e986-8aa7-4923-ae25-55f7360dfc74
+  DisplayName: Logo URL
+  CheckSum: 2a32d86a2507601e09ec8d32e6499d3920cb47f912aa108a3c22e7417c7a1f6b
+  IsDeleted: false
+- RecordId: 3034c806-a9c3-44f3-9796-770373f2fa3f
+  DisplayName: Search/ResultsCount
+  CheckSum: 4dcf60d74bd0da2da0fe40d70f3d2bdb1c28e34d791b5943ea120824682f23c9
+  IsDeleted: false
+- RecordId: 392fb24f-ab16-f111-8341-6045bd3edbaf
+  DisplayName: Chat Widget Code
+  CheckSum: eaad60acfb1fd73ad2e2893793ed25d59b756934141d0ed2d1c37687c02892f5
+  IsDeleted: false
+- RecordId: 441d5d46-1d66-4a5c-8c89-bd9ee1c5ed04
+  DisplayName: Header/Search/ToolTip
+  CheckSum: c4c3eba57de9418cdf27c7c9d9b3f3d3a76a0736f42af3f1785acfac11893719
+  IsDeleted: false
+- RecordId: 642b177b-9eda-4f0d-80c7-96497514eea2
+  DisplayName: Search/Title
+  CheckSum: 1361e1e55ca9e1f10fa16049c6bcc47d0cc2bc2566b907eaebf4b618731d0f68
+  IsDeleted: false
+- RecordId: 6b309a2b-9bb6-f111-aaac-6045bd40ec77
+  DisplayName: Apply
+  CheckSum: 681cc8da78a196795af7ac4e946448d657113c928ec0599a6f0b858930967afe
+  IsDeleted: false
+- RecordId: 8021281a-6e04-417b-93b0-db159a0d50dd
+  DisplayName: Search/ResultsTitle
+  CheckSum: 7fa56e114cf9ca141a553e1b8caa2d53e1b1da814d2271676a9ce536057d196b
+  IsDeleted: false
+- RecordId: 829ee82d-12bc-f111-aaaf-6045bd40e492
+  DisplayName: NCS College - Program Details Modal
+  CheckSum: 501348c6440ac6183de26ccb2d7e2ade9c3025b35bb56f2e8e1205407190a824
+  IsDeleted: false
+- RecordId: 8681b2aa-e4cb-4e4f-bb23-0c74b4a0de23
+  DisplayName: Site name
+  CheckSum: c05fa9e17289d0fd025a80ff335c7390081745381db2b1a29bd775c5c766f13d
+  IsDeleted: false
+- RecordId: 8d7e2714-4896-497d-b710-855d52191e7b
+  DisplayName: Footer
+  CheckSum: a773571995b9351113782256454a16b0e0f150b8478467af7803e831ae43d0e9
+  IsDeleted: false
+- RecordId: b15984df-4abb-f111-aaaf-6045bd40ec28
+  DisplayName: NCS College - Study with Us Pages
+  CheckSum: 04c2498f623155d142987ffe3c53a6cd9ce46192d63d20b38464f847bef6cb7b
+  IsDeleted: false
+- RecordId: c077e958-211e-4aaa-9a95-6e0682c274fb
+  DisplayName: Search/NoResults
+  CheckSum: 9955e1163fd6d631d2c758758c9e9f3eab2d2002d713ca6d143eaa527e20632f
+  IsDeleted: false
+- RecordId: c4ac9a4a-5e6a-43c3-af14-cea2a36544b9
+  DisplayName: Mobile Header
+  CheckSum: a0f961a07050c995732b75e4437f679afafb3fe0851061c927f04b09f39fadef
+  IsDeleted: false
+- RecordId: f27d3815-4ac6-4fa8-ab0b-9a44453f9359
+  DisplayName: Header/Toggle Navigation
+  CheckSum: 7f014d2da70849eb6a98d96da5502dcd7dc7f5dba30a327a81ebcb8a59924bad
+  IsDeleted: false
+adx_entityform:
+- RecordId: 5475db0b-a313-f111-8406-6045bd3ed3fa
+  DisplayName: Student Intake
+  CheckSum: 7f09699da4524603c2bdcc96083fd4d6297b1fecf612e88221655b6fac0b1ab8
+  IsDeleted: false
+- RecordId: fd8c27ed-9413-f111-8406-6045bd3edbaf
+  DisplayName: Enquiry Basic Form - Anonymous
+  CheckSum: fe0c198cc04454ad57681c1d0be808debcaff69763b5739e4c9535ec2ff6915b
+  IsDeleted: false
+adx_entityformmetadata:
+- RecordId: 55900997-5f17-f111-8341-6045bd3ed3fa
+  DisplayName: Student Intake new_channeloforigin
+  CheckSum: c3771674eab95ca66e873b4d5536b1b3def8a65fa5d5395a91043b85e31b5e3c
+  IsDeleted: false
+- RecordId: 6ead9cca-1f23-f111-8341-6045bd3edbaf
+  DisplayName: Enquiry Basic Form - Anonymous new_channeloforigin
+  CheckSum: 81502e57770e7cc5fa89c40faee7e5fc8b28b91eb3023618d767d44b96c3753e
+  IsDeleted: false
+- RecordId: 98eef987-cd13-49b8-b9eb-abebaa0b07e2
+  DisplayName: Enquiry Basic Form - Anonymous new_student
+  CheckSum: 39ffeaa4b076105e3d45947adb74099943899ad710a47dc3a7692d4a6e33f5ac
+  IsDeleted: false
+- RecordId: d71578d0-3c18-f111-8341-6045bd3edbaf
+  DisplayName: Student Intake new_student
+  CheckSum: 9e9e4cd5de6cce88e8bf79415d1695df48e47bad30e20f679472d276d459ef4c
+  IsDeleted: false
+adx_entitylist:
+- RecordId: b7ec102b-88a0-4b1f-9d2d-8fead68809ea
+  DisplayName: Active Programs
+  CheckSum: fe5bd90f12d9ec7ae855c1dc6fe73dedb5ee57f5adf33b8dae219df11e7ae9cd
+  IsDeleted: false
+- RecordId: da80f16d-7417-f111-8341-6045bd3ed3fa
+  DisplayName: Case View
+  CheckSum: 306594d8af474fc6d43b90e27d045219e5285717f500a556c29452092ab6a30e
+  IsDeleted: false
+- RecordId: fd07423d-9f1d-f111-8341-6045bd3ed3fa
+  DisplayName: Student Intake View
+  CheckSum: 5d7fdcdba6b0780b09e3a8d763157a230df97d9e2eb52a48b0e5502ae07152ab
+  IsDeleted: false
+adx_entitypermission:
+- RecordId: 340269c2-7b14-40ec-8396-7cb5c7408e04
+  DisplayName: Enquiry
+  CheckSum: 2ba30dc92993fa784eee5bd01c57682b92962ec0011fb8337cefa70f2c9b7a45
+  IsDeleted: false
+- RecordId: 4eeb0211-c701-40c3-893f-a22c79b6336f
+  DisplayName: Active Programs
+  CheckSum: 4aab8f4f372dd4d8d8d4c94d620e9b09aa0d9d8c6ab7c5c7f06343b27cda5482
+  IsDeleted: false
+- RecordId: b60ccc33-b64c-402a-9efe-56af2b8773bb
+  DisplayName: Notes
+  CheckSum: f7002308b12527bda17a2e84d9244f0a7f9bb3568741842e7c019664b6cfcec8
+  IsDeleted: false
+- RecordId: d4300350-66dd-4bea-b935-d621b359312c
+  DisplayName: Student Intake
+  CheckSum: df221d33b379d4f79a8aa7397fe62efb0b6bb6582dc6af6bfbba524b5496a385
+  IsDeleted: false
+- RecordId: e1efce68-4006-4910-8cf1-9f3a2f97fc79
+  DisplayName: Case View
+  CheckSum: 402afaf861d3249bb27e90f0bbaf2f6d1d756cc4529c78dde1befdb294a1f576
+  IsDeleted: false
+adx_entitypermission_webrole:
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_entitypermission:340269c2-7b14-40ec-8396-7cb5c7408e04:adx_webrole
+  CheckSum: 26909b71528c7826a1c039c2dd5b9fb40b893b64549c0cfb4819ac8123cf4e3f
+  IsDeleted: false
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_entitypermission:4eeb0211-c701-40c3-893f-a22c79b6336f:adx_webrole
+  CheckSum: 26cb84fb14bc69ed7f83aff24cd647d95511013ee208cfae07a0aa244be1d48c
+  IsDeleted: false
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_entitypermission:b60ccc33-b64c-402a-9efe-56af2b8773bb:adx_webrole
+  CheckSum: 041d60f5e6926bab7acff69eb9edfc98e65c6cdf31b32e92805585ddd0bc0aa8
+  IsDeleted: false
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_entitypermission:d4300350-66dd-4bea-b935-d621b359312c:adx_webrole
+  CheckSum: e3347bbb2f92854678b2af99bcb249771db33060441fe910847942e64f3233ca
+  IsDeleted: false
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_entitypermission:e1efce68-4006-4910-8cf1-9f3a2f97fc79:adx_webrole
+  CheckSum: ee7b5015b7c63982e6013cc32e5663424902b61cbd87d6b19c6073cf09e752fb
+  IsDeleted: false
+- RecordId: e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  DisplayName: $RELATIONSHIP$adx_entitypermission:340269c2-7b14-40ec-8396-7cb5c7408e04:adx_webrole
+  CheckSum: 45ed459538a8f43d827b2852ccc2c607b333916542bbfa3033a800de07c0d37c
+  IsDeleted: false
+- RecordId: e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  DisplayName: $RELATIONSHIP$adx_entitypermission:4eeb0211-c701-40c3-893f-a22c79b6336f:adx_webrole
+  CheckSum: a2630a278d1d798f658567560d49ad7c28e345756f84e7609a5b0ee63052b7f5
+  IsDeleted: false
+- RecordId: e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  DisplayName: $RELATIONSHIP$adx_entitypermission:b60ccc33-b64c-402a-9efe-56af2b8773bb:adx_webrole
+  CheckSum: 896200eb73d226b8f1328867416bb2769ea4dd7397e028f09642428b87e20b56
+  IsDeleted: false
+- RecordId: e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  DisplayName: $RELATIONSHIP$adx_entitypermission:d4300350-66dd-4bea-b935-d621b359312c:adx_webrole
+  CheckSum: 95a6211491346dd734061fdd9920c3a2321883394acee743c96adaa806c3c00d
+  IsDeleted: false
+- RecordId: e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  DisplayName: $RELATIONSHIP$adx_entitypermission:e1efce68-4006-4910-8cf1-9f3a2f97fc79:adx_webrole
+  CheckSum: 6f5bcf20b3ef5e05c1f7151f0b55c094c97d9fa9edca7a56bd9ecf1f77179b33
+  IsDeleted: false
+- RecordId: f2dcdd69-a759-4f04-845a-93ad0bb98aee
+  DisplayName: $RELATIONSHIP$adx_entitypermission:340269c2-7b14-40ec-8396-7cb5c7408e04:adx_webrole
+  CheckSum: a9d5b7c874e8eddb1d6b2f26462e0a688a55453d7764c75afa2e2f983e902ac8
+  IsDeleted: false
+- RecordId: f2dcdd69-a759-4f04-845a-93ad0bb98aee
+  DisplayName: $RELATIONSHIP$adx_entitypermission:4eeb0211-c701-40c3-893f-a22c79b6336f:adx_webrole
+  CheckSum: 226eedfc95e83f4057c4536cd736b0ccbe5fd2006955239e51c8cd0bd124a42c
+  IsDeleted: false
+- RecordId: f2dcdd69-a759-4f04-845a-93ad0bb98aee
+  DisplayName: $RELATIONSHIP$adx_entitypermission:b60ccc33-b64c-402a-9efe-56af2b8773bb:adx_webrole
+  CheckSum: 52e944e4ef96ee93a58728480bc59eb5ba36111e75c37681eeba8985fe321d57
+  IsDeleted: false
+- RecordId: f2dcdd69-a759-4f04-845a-93ad0bb98aee
+  DisplayName: $RELATIONSHIP$adx_entitypermission:d4300350-66dd-4bea-b935-d621b359312c:adx_webrole
+  CheckSum: 85a03c1f19c566feffa3f4e4ceba956ba474be89b88de3b7799e4784c61bb0c9
+  IsDeleted: false
+adx_pagetemplate:
+- RecordId: 0eaa4c70-9afb-4982-9660-9497e8322321
+  DisplayName: Access Denied
+  CheckSum: 827cc63a1f40e5dbda9f2ee4c8b38c37739af771d266140f7588fd83fd9e4d38
+  IsDeleted: false
+- RecordId: 0f03a7c1-41db-4158-aabb-4e3d17354c92
+  DisplayName: Default studio template
+  CheckSum: d746ab66b7c7b54f08c03dfe58da974606b7edbff12043eb22169bbae44a115b
+  IsDeleted: false
+- RecordId: 7102ca05-d826-422b-94c4-52135e33a6c6
+  DisplayName: AI Search PageTemplate
+  CheckSum: 85c3a8f17f4d73b479498631224b785035a130b28a48c18f381f85b5e514fdc8
+  IsDeleted: false
+- RecordId: 91e3f634-3f53-47d5-acad-d632f93fb4bd
+  DisplayName: Profile
+  CheckSum: f3e30d041f35f80ab989300b86fdeae8c99cac61805ee73d26303607b9204c43
+  IsDeleted: false
+- RecordId: fe1fe5a3-6f30-43fc-b17c-9ad53810b70d
+  DisplayName: Search
+  CheckSum: 510ec623a06434e7c3396e53f1dfb4349b2ef5aaf62136b419c8df3870362d0b
+  IsDeleted: false
+adx_portallanguage:
+- RecordId: 2b488715-38ae-41be-91e6-f04d64af52d5
+  DisplayName: English
+  CheckSum: b99cf00242cf1ec12b1c6bb17144dae60721e6efb2ed27b7aebeb8c789907e63
+  IsDeleted: false
+adx_publishingstate:
+- RecordId: 1653a0fc-c321-42f3-8ec3-c0d021cce9a0
+  DisplayName: Draft
+  CheckSum: 99e7a8b548f2c693db77ad4720706116e88aa6a406ab61177cd7d38aa1b5ad4f
+  IsDeleted: false
+- RecordId: 2cb73f90-eb5e-4939-9f62-79ff5f735c9a
+  DisplayName: Published
+  CheckSum: 78a876598925171ff4a24bf39bb18a6ac516b6e77ec4ef39811c890dadf94a53
+  IsDeleted: false
+adx_sitemarker:
+- RecordId: 076102be-4796-4f2a-b2ec-4e2b5af05c38
+  DisplayName: Faculty Dashboard
+  CheckSum: ef6a6b802837e023f0adef15b89f22f68452cb9b2af6b418cab7dcbb4d256802
+  IsDeleted: false
+- RecordId: 14c53a9f-6073-4981-a1c5-fceb52210b8a
+  DisplayName: Page Not Found
+  CheckSum: 866bdb82351f00d14189a81daba270e6a35672d89f208541055be21cbcaca1db
+  IsDeleted: false
+- RecordId: 1d84fda3-73e2-4d45-a5d9-bdba17b31182
+  DisplayName: Access Denied
+  CheckSum: 92954f3930ee2007c43baca0796f16558cda84970d75332c01fbd0df3372a1eb
+  IsDeleted: false
+- RecordId: 24d05e22-26d3-431d-bea8-dc81b0b1c4e4
+  DisplayName: Contact Us
+  CheckSum: 51915e0180b445baedcaf044e06620cd8bd15a76e9dd357a7a9a67b78d39465a
+  IsDeleted: false
+- RecordId: 62038837-aafa-4da4-b84f-63097741180e
+  DisplayName: Home
+  CheckSum: 709bceaf619f8551ac9ca543c1b56ffa6d80f49faaf66536c9d379f0b83dfc55
+  IsDeleted: false
+- RecordId: 7bc46949-5e30-49ff-aac0-09565cb873c2
+  DisplayName: FAQ
+  CheckSum: 0e7b9b2585842d4052bdfc139fb5a4738c9c2fe1654f23caadc2d208dba98950
+  IsDeleted: false
+- RecordId: 8af97c22-fa83-4bff-b511-8b1b13dcfa8e
+  DisplayName: Search
+  CheckSum: 0bc71ebf2fb095641f6f90b891e95b7a8fa335808b7b5c453964a6637f016088
+  IsDeleted: false
+- RecordId: 8c97a2a0-b14e-4fd7-b020-6f9d7df3b1ca
+  DisplayName: Submit Feedback
+  CheckSum: e617526a39ba61fe2f0bdad39f7cd26c3f4d9b843672a157d69746667b222d5f
+  IsDeleted: false
+- RecordId: d10e4f32-ed5c-4e52-9210-893667844753
+  DisplayName: About Us
+  CheckSum: a0f7fa8b99adf7e7ed1341c72f7d3201aa65d42299aba7f8c570e01c36672f5f
+  IsDeleted: false
+- RecordId: ee1b0b34-2a13-4eab-a1ca-dab19cbed892
+  DisplayName: Profile
+  CheckSum: d3c46a879b123b8982f1a12d182e97101d2d5e184e0b869d7c1386b8935b62fe
+  IsDeleted: false
+adx_sitesetting:
+- RecordId: 045844a8-a286-457b-9f4a-4dff1066b4ad
+  DisplayName: OnlineDomains
+  CheckSum: e6e99a7e9e4af86c61325b9064a0e1d501b815c2c29b894e5b9c0dcab062cc89
+  IsDeleted: false
+- RecordId: 0a4a0ff6-46e8-437f-b824-83254df340c8
+  DisplayName: Authentication/OpenAuth/Microsoft/ClientId
+  CheckSum: aaf087ad62f5cde559061a8baa55733d6c757c94adda81121339981bae72cbef
+  IsDeleted: false
+- RecordId: 105422c1-b5ff-4478-b82f-2fdbf8dc2535
+  DisplayName: Authentication/Registration/ProfileRedirectEnabled
+  CheckSum: 9f4b622c7b21e30e529cb163062dc343acd4ac95cfdc3f37412e71d27163478b
+  IsDeleted: false
+- RecordId: 114d887f-e805-4db6-9d98-3ef66a80be18
+  DisplayName: search/query
+  CheckSum: 388cb1ef3a06aa1b9eac5eb9a5ee9934abda5345740c706a0570cf00aec811de
+  IsDeleted: false
+- RecordId: 1293c6ba-5906-4274-bcf3-c7d08ed1d55f
+  DisplayName: Footer/OutputCache/Enabled
+  CheckSum: 7105bdde7ce2242c8f8b4bf7c889117d2fa99d6a3867c6e5a8c5b646998b01f6
+  IsDeleted: false
+- RecordId: 177ea124-03a2-4b85-8951-e3682f16d8e4
+  DisplayName: Authentication/Registration/DenyMinorsWithoutParentalConsent
+  CheckSum: 3263c074254ed0c089ac110012da12c97627cd8e59a53018c9b5ab383c03d062
+  IsDeleted: false
+- RecordId: 1b0ee2c7-b90e-4651-b473-421068c30c8a
+  DisplayName: Authentication/Registration/LoginButtonAuthenticationType
+  CheckSum: f7871b2093eff26f160552303392b606cd1adfd83ed4a9f758449ba62017adb1
+  IsDeleted: false
+- RecordId: 1ed9e9f3-a073-45d8-bd74-99a2b5a67ab9
+  DisplayName: Authentication/Registration/Enabled
+  CheckSum: da7244a2ef21f8e6d09cae1c8c3842a92d281d1fbc0e6e88eae67b6ffd19750b
+  IsDeleted: false
+- RecordId: 28617050-1cd8-41ef-9cbb-b9f437261019
+  DisplayName: Search/Enabled
+  CheckSum: c8df8be3d611591321c1008e06f2fb07101fb48ec9d6f6f196c13a4cb2069ff4
+  IsDeleted: false
+- RecordId: 302149ff-f1a0-40e8-8038-37213466d7e3
+  DisplayName: Authentication/Registration/AzureADLoginEnabled
+  CheckSum: 2e75f840df4cc9ac768a70862becff9ac4807cf6835011c9b442668cbddcca1e
+  IsDeleted: false
+- RecordId: 3a6fc2b5-30f0-494a-8a4a-fca3997865a4
+  DisplayName: Authentication/Registration/DenyMinors
+  CheckSum: ab50baa5c84491c1858be07379d2547235975a920b97f8886eb39e07d20fb407
+  IsDeleted: false
+- RecordId: 40464361-dd13-49bf-95f7-05d87f34b728
+  DisplayName: Authentication/Registration/LocalLoginEnabled
+  CheckSum: 0e71d786b999296526cdece3838bb11002c6e2508be5e57a3483f4122dbcd64f
+  IsDeleted: false
+- RecordId: 414767bf-76cf-415a-b86f-29bc8c3eaf15
+  DisplayName: Authentication/Registration/OpenRegistrationEnabled
+  CheckSum: fcc94c1e6259d897f9ca66b1bbf38343fe868a9f990af4c3affd1f56d53e2e5e
+  IsDeleted: false
+- RecordId: 4268e85d-843c-4bce-8ab3-1ebc1f09b103
+  DisplayName: Authentication/OpenAuth/LinkedIn/ConsumerKey
+  CheckSum: 2132a1e95ece568002b1ada7a82f881d3b053397a250acf4376ae6930589c361
+  IsDeleted: false
+- RecordId: 464d2772-b45e-476e-a072-47e64e76d695
+  DisplayName: MultiLanguage/MaximumDepthToClone
+  CheckSum: 61c59c1006ea71d12c5005e6cd7699ec45730bd7eebef9182d87e845f6956b78
+  IsDeleted: false
+- RecordId: 4b16c8af-7013-f111-8406-6045bd3ed3fa
+  DisplayName: Authentication/OpenIdConnect/AzureAD/Caption
+  CheckSum: 8aa45a623e9a82596ac2bc6f4c3865cc5bddafb9105fa73527861a59fef69b4a
+  IsDeleted: false
+- RecordId: 4d16c8af-7013-f111-8406-6045bd3ed3fa
+  DisplayName: Authentication/OpenIdConnect/AzureAD/RebrandDisclaimerEnabled
+  CheckSum: c977300367ac1a2adcf1f51f3ade1c131cfd6c72e78b55d30d659541448e8e8c
+  IsDeleted: false
+- RecordId: 553c5d79-acbe-4ff7-9cfa-a3a17719aab6
+  DisplayName: KnowledgeManagement/NotesFilter
+  CheckSum: 8665e1e4713f2fece6e5e6ee2aa669516fe746100e73bc902e1bb907dee36cd6
+  IsDeleted: false
+- RecordId: 5706fba5-8ca0-455b-b2e6-ed98b12c0702
+  DisplayName: Authentication/OpenAuth/Microsoft/ClientSecret
+  CheckSum: 36326eff579977d6155300c4eb73e2faa84faa53c16f057464c92b3bff0fa9f3
+  IsDeleted: false
+- RecordId: 5aa376f9-340c-466a-975b-246a2cc59c1a
+  DisplayName: ThemeFeature
+  CheckSum: c1710350de38178e58e89dca0c9a224c96e45f0e3d11ef6556b884ca07288505
+  IsDeleted: false
+- RecordId: 5ec67e1c-974b-4e3d-9295-235fed37f09b
+  DisplayName: Profile/ShowMarketingOptionsPanel
+  CheckSum: 30b612408b8a1752c54013c1767db0131b4c51aea86e8c13578a853e3c57433c
+  IsDeleted: false
+- RecordId: 6310d2f2-f3be-41c4-b854-d86b7d8eee07
+  DisplayName: Header/OutputCache/Enabled
+  CheckSum: 08a1ff9d8da1c6116ffab9fd46f6f8cab4a966d0364d08f98d5d2b9aeb11a209
+  IsDeleted: false
+- RecordId: 6557e742-410c-47af-9d37-955f63701605
+  DisplayName: Authentication/OpenAuth/Facebook/AppSecret
+  CheckSum: 64409bec6f0f50e896536b74ebfc5e800678893333eb9b6219dd218a53c3670a
+  IsDeleted: false
+- RecordId: 6b5ffc01-2c3f-4cb1-9aac-6c918e42d4e7
+  DisplayName: search/filters
+  CheckSum: 7d232a79a2cfbe7ec47752fd0ede2a0fc2165a07e251a2b6e700ef45ac3c1eb6
+  IsDeleted: false
+- RecordId: 6e2e0809-2f46-4d7d-aee6-3fae40d2e3e8
+  DisplayName: Authentication/OpenAuth/Facebook/AppId
+  CheckSum: c26ecb541310cff9bd6b3bc77ab31f5ac6136d7d583e0aa01f4ff90dd571e593
+  IsDeleted: false
+- RecordId: 6f42c740-9cfc-43f8-b319-251c1d5dedb3
+  DisplayName: Authentication/Registration/ExternalLoginEnabled
+  CheckSum: b4f990e8e06ec5aaca9d9240347bc2354acb979dd56dd45e387fa78f11d8cff5
+  IsDeleted: false
+- RecordId: 7724efa9-c180-4a29-ab10-1005d8e826e5
+  DisplayName: Authentication/Registration/LocalLoginDeprecated
+  CheckSum: a3abbb8e7213b9afe3d24f1476bf76085db8ff86a5788a6a3486dbc4bd62db8a
+  IsDeleted: false
+- RecordId: 7dea2fb0-708d-4439-b560-398c14f1bc6e
+  DisplayName: NCS/AI/WidgetUrl
+  CheckSum: 7c64a1218004b9823bde9a94b18d7a42f6648e387f3be66d289f4b8ad3c800da
+  IsDeleted: false
+- RecordId: 80aa0dc2-6f3a-4044-84c3-5399aef5eb8e
+  DisplayName: Profile/Enabled
+  CheckSum: 08a79d483eb67e4f34c71794232e4ef560d62baf6a8e65c2a6575a4540853b12
+  IsDeleted: false
+- RecordId: 817a6866-9c9b-47ad-8be9-113986ba2c12
+  DisplayName: Search/FacetedView
+  CheckSum: d50e3de092949a6238ea1d61063136ad24c63f71713831b9479366842db3e0e6
+  IsDeleted: false
+- RecordId: 81e92136-dc12-433d-9ea8-d2e550beccf7
+  DisplayName: Authentication/Registration/EmailConfirmationEnabled
+  CheckSum: a772aaeecbb9f03575121ed181d2f721071a0170469b7d52b1e3f2736edefcc6
+  IsDeleted: false
+- RecordId: 8dd83d81-6fa5-479b-b557-22c7cd165419
+  DisplayName: Authentication/OpenAuth/Twitter/ConsumerSecret
+  CheckSum: 72f5e19a2d090e43e56f77d39014e63d2e505aec77a97b4f1352649cf2ed68ad
+  IsDeleted: false
+- RecordId: 8ddbf0c3-39c4-4813-8626-d9fbcfd8dad2
+  DisplayName: Search/IndexQueryName
+  CheckSum: f2a28dc1d8a92e02d6985ad10d5d722f5c679fc91e9a8acb9b128601942585b7
+  IsDeleted: false
+- RecordId: 9281443a-514b-42df-9fce-c3f48a5e317b
+  DisplayName: Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan
+  CheckSum: 9286f2edbb93bc4db1ff8afbed7a8489558380d46ad32b649c8be9db8f8e5115
+  IsDeleted: false
+- RecordId: 92dfc2ab-885f-4458-b536-207620b0c904
+  DisplayName: Profile/ForceSignUp
+  CheckSum: c8967c498b94c454812f4e198cd77a68b70d67f699364563b3c97dd7927b5d5c
+  IsDeleted: false
+- RecordId: 9854588f-6c0f-4ac2-b22d-0be1375a7469
+  DisplayName: Authentication/UserManager/UserValidator/RequireUniqueEmail
+  CheckSum: 3782c6bfa84da8b84230ae317d64d58c8591d88a184a82d331d5f8cd6c898c6f
+  IsDeleted: false
+- RecordId: a08ed9a5-3745-4a0d-9a95-c8462bbe5057
+  DisplayName: Authentication/LoginThrottling/IpAddressTimeoutTimeSpan
+  CheckSum: 872a9e0c636bb5e1106006bf3350e9fcd297c69648eabde182d10d86c46531be
+  IsDeleted: false
+- RecordId: a11de6aa-6780-4d6e-8d88-619aa84ff42b
+  DisplayName: Search/RecordTypeFacetsEntities
+  CheckSum: 124285dab8a8fe4cca75c1f259605d0696d8b3deafb22c6750b9574908153353
+  IsDeleted: false
+- RecordId: a123f5f8-3b7b-4b4f-9848-a3017b67f49a
+  DisplayName: Authentication/OpenAuth/Twitter/ConsumerKey
+  CheckSum: 81d1fce7f7dbb9c53b7758d59e2c88c27ffeca9a11d67d27c5b47965081db005
+  IsDeleted: false
+- RecordId: b27790df-b50f-4f3d-9173-71e8ec051758
+  DisplayName: Authentication/OpenAuth/LinkedIn/ConsumerSecret
+  CheckSum: 0d547f458802f194d45a55fda6c0b4916258f1401ce6bf5cd5bb363681d51152
+  IsDeleted: false
+- RecordId: b5a6b381-018a-4273-ab29-85ce283e4b94
+  DisplayName: KnowledgeManagement/DisplayNotes
+  CheckSum: a97cb3318d22fdfd34d99e32e0f16ac6d0028a6b855eda83835c2cec7ef30a14
+  IsDeleted: false
+- RecordId: ba9e8ee2-17f9-4f1a-9280-73a02746305c
+  DisplayName: Authentication/Registration/InvitationEnabled
+  CheckSum: 4650b0bcd1002bf421f9c0bdbcf19aa5bb8ad466d5eb1fe925b3c091ba7be91f
+  IsDeleted: false
+- RecordId: be39973a-685b-4346-85fd-7b44939cd355
+  DisplayName: HTTP/X-Frame-Options
+  CheckSum: 080fdffda49209681c44356530f326a63e6d57688e707851d67aa1751d75bdfb
+  IsDeleted: false
+- RecordId: c31872c8-d3ef-4425-b496-64d163351376
+  DisplayName: Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress
+  CheckSum: 6405cbd766cdd56ae80843833093c70e465d216f49e50d7f729b24fe710be7e2
+  IsDeleted: false
+- RecordId: c3cd9736-11c3-4d8a-ab61-eb1f7072b9dd
+  DisplayName: Authentication/Registration/TermsPublicationDate
+  CheckSum: e3d4f77caa8e610f749672ace074f8519ea33d8ee4185605d638218315091410
+  IsDeleted: false
+- RecordId: d8dffeec-542b-4d20-9fc3-234a44ae7bc4
+  DisplayName: Authentication/Registration/TermsAgreementEnabled
+  CheckSum: e7cadc2564475c626cd962056636fb1055a0c56612246aa1e623376cce60bbd5
+  IsDeleted: false
+- RecordId: eefcb0eb-018b-48f9-8f51-466841f69699
+  DisplayName: MultiLanguage/DisplayLanguageCodeInURL
+  CheckSum: 6ed918fb8b75aefed119853dad51189a54d98234491e9e345035295469127aba
+  IsDeleted: false
+- RecordId: f3bf3cde-791a-49cc-832b-d586155726b0
+  DisplayName: CustomerSupport/DisplayAllUserActivitiesOnTimeline
+  CheckSum: 8aa8294f70945dc217dcabb0a608c070a7b0c19734d9cb2d0aef80ec25374942
+  IsDeleted: false
+- RecordId: f438e240-9b11-4d6d-ae5e-d39b3d188d04
+  DisplayName: Header/ShowAllProfileNavigationLinks
+  CheckSum: 8ac9c4db4da826d6811305e8226859022edf4710c01ba76fc7644ae48505b280
+  IsDeleted: false
+- RecordId: f7fdc079-3971-44aa-8b5a-18448f93c047
+  DisplayName: Authentication/LoginTrackingEnabled
+  CheckSum: aae01b59555414352e9481e6d49f0c55e896f1160bfa788226aeef22b5c7176c
+  IsDeleted: false
+- RecordId: fff6dcff-36ff-4da5-9c8c-9d682ade9459
+  DisplayName: Search/IndexNotesAttachments
+  CheckSum: 68945d43a438c847239bfdd31ec5eb72a60f71effcaff79310639407147e6713
+  IsDeleted: false
+adx_webfile:
+- RecordId: 01c5c1f5-c956-4b9e-994e-667e64668a16
+  DisplayName: University-4.jpg
+  CheckSum: 893217dac4206081854e17c326c3a0d329ef909c2920e70e00035191b7ee0b16
+  IsDeleted: false
+- RecordId: 047298db-02ca-e20b-e8ab-473d9c3795b1
+  DisplayName: ORANGE (1)
+  CheckSum: 4163c2017eeb30b133a41a65252a9b24d31e34d8bddc285e9a430f9589e17de8
+  IsDeleted: false
+- RecordId: 132073c5-ff4c-4410-97a6-191bfe38a695
+  DisplayName: Cat-PC.png
+  CheckSum: 4a8e6459c1f98ac1f4ac3843f9be6fcf8e97590a0db406d5a1c8ec470fabd3e8
+  IsDeleted: false
+- RecordId: 13b820a8-f6a7-4045-afc2-9ddc3bdc20eb
+  DisplayName: ncs logo.png
+  CheckSum: 6cfb094e71b5f0e5dd83b3b80de6ee6e5de3fb45ca14ddb7179d04fcba129f42
+  IsDeleted: false
+- RecordId: 230c0bac-52f9-42e6-9037-d6be90cd0938
+  DisplayName: Education-9.jpg
+  CheckSum: 347e1acd4ee5d933116327b59dcea5ee615c9db2875eaab806c64f15e3c5c3b1
+  IsDeleted: false
+- RecordId: 2f7acd3f-e829-4123-af7a-7f6f548f8e8f
+  DisplayName: ncs-logo.png
+  CheckSum: a5d468ff656a21742936591eeca7d8c9ed174512ca628031470e343b8387514c
+  IsDeleted: false
+- RecordId: 308e3835-ed11-4e7c-a926-2481ca3c872c
+  DisplayName: unswcollege-logo.jpg
+  CheckSum: f28be5807b8ff10aff52d6beaa53b8ae5ff03994bfc3fbbed069711fe8a93778
+  IsDeleted: false
+- RecordId: 30fdcf72-3fc0-40c6-b63a-f29ec1822282
+  DisplayName: University-3.jpg
+  CheckSum: b9c0056d3e466457c3f123ba2be1aad128398db6b2c6df45ba9edf67b4723662
+  IsDeleted: false
+- RecordId: 326a9508-3a4e-4f33-8c7b-2ecb3719126e
+  DisplayName: University-5.jpg
+  CheckSum: 969093fa45a8c6e84cf9f51180ab70859244385233367e90637e65d17b6e5a8d
+  IsDeleted: false
+- RecordId: 3393550a-127c-405a-92fc-9139c1cc12fc
+  DisplayName: Contact-3.jpg
+  CheckSum: 6f09b1d3bd78d229cf5b8c4c79b95949c07328eb176e32773bcb769610a962dd
+  IsDeleted: false
+- RecordId: 34339d6b-1f4c-40b1-8302-a5265a1ebb9b
+  DisplayName: Policies-4.jpg
+  CheckSum: 9cd2d394697b23cc06eb75fd8c7f4eb0ba9bc7dc0dba1b1d48f4460d8736fdee
+  IsDeleted: false
+- RecordId: 345ac36a-0e07-4be9-b111-157ecbd035ed
+  DisplayName: College-3.jpg
+  CheckSum: 10f8198dbbc9ae2529bbd41bd9cff0e862f0d807d56d57f0018e740beda073fa
+  IsDeleted: false
+- RecordId: 35168718-5c02-43f5-93f4-631f8e1497f2
+  DisplayName: portalbasictheme.css
+  CheckSum: 29f1175e942cb1a3dd877cc54e9f415e30b2b446feceefda42ae3ff6114a6379
+  IsDeleted: false
+- RecordId: 371080f8-d3c4-4d0d-a2b1-ba3189d753ae
+  DisplayName: ncs_edu_homebar.jpg
+  CheckSum: e0caeb549390be44e8a4276b2c75672b9d3621bfe6215128524d9a1b361c67f0
+  IsDeleted: false
+- RecordId: 37ed1aac-95b4-4e51-906e-af2bd9c4e6e4
+  DisplayName: University.jpg
+  CheckSum: 48a57945dec02213d2f7a179b5cd7616e3924f0db091a2635a13bffd9fcc57a8
+  IsDeleted: false
+- RecordId: 38c79d34-1090-4032-8f35-20a8a7f46e22
+  DisplayName: Empty-classroom-2.jpg
+  CheckSum: e6f7d555caa3246b2721edd95a004e8d41c3dcff89a75897368f60c6f172bac5
+  IsDeleted: false
+- RecordId: 39d73080-6e43-45a8-8cad-a8284342ae45
+  DisplayName: Education-6.jpg
+  CheckSum: 3c9d3d9b053a5f0fa9f1b07cdda0c639aa8475a32eadb36c525f1639d4088450
+  IsDeleted: false
+- RecordId: 4a697388-9913-f111-8406-6045bd3edbaf
+  DisplayName: UNSW logo
+  CheckSum: dbe70569659a0b209e6e22d96a22f308f35e3ad12ed623080dabad6ba4205648
+  IsDeleted: false
+- RecordId: 4b89d519-5351-464c-b33f-fa279529e4af
+  DisplayName: University-4.jpg
+  CheckSum: eb830bc42dadea294244db17070c0667e56a9951355e199d71cc86601ac2feee
+  IsDeleted: false
+- RecordId: 4dfffa35-22b8-4a6d-8c69-95f50db87ceb
+  DisplayName: University-2.jpg
+  CheckSum: 4797890ff7ea91f0c8419e5b18a08c7df4581a475ad4522d01cc248ee5790315
+  IsDeleted: false
+- RecordId: 508fa0f3-5211-4d7f-9971-40aaefcb7a8e
+  DisplayName: Education-3.jpg
+  CheckSum: 47c35b14e4ecc948dc7e2df7cf6b8e6af68404a95c62bfca314a411c97a43cc3
+  IsDeleted: false
+- RecordId: 513d3d60-11d5-4eb3-9c27-81dee36394a1
+  DisplayName: unswcollege-logo.jpg
+  CheckSum: 9e8d6853c01e0bdd329c400b7133ee588f4c09554f6a05291f08d9f17e5d8c5b
+  IsDeleted: false
+- RecordId: 57162a96-a11c-4977-8ac2-b650aa02151c
+  DisplayName: Education-10.jpg
+  CheckSum: 1766e545092e5d272ba8ea52a220b4023e585ba8e95de13e2d7d3c7450b982d9
+  IsDeleted: false
+- RecordId: 5729df7f-72b8-487a-b5ab-9f43fdfa3d91
+  DisplayName: College-4.jpg
+  CheckSum: 953e79d25135930f03a320f806cf9f1d79308a7dc0a1a7dcea0ef6eb981704bd
+  IsDeleted: false
+- RecordId: 582a825b-01d5-42c4-9300-9466adff1b12
+  DisplayName: Two-people-collaborating-over-books.jpg
+  CheckSum: fd443f1d7dc742b30fbf0212d92bf967e9ea700606454a0f89951facd64098ac
+  IsDeleted: false
+- RecordId: 5a90eee8-7bc9-44c3-bbf9-7e1b897d08e0
+  DisplayName: Books-on-an-armchair.jpg
+  CheckSum: dbed2fc486fb7201232987cf0ca96ab3db50b49e0bb53fbe2d88bd73dea4e410
+  IsDeleted: false
+- RecordId: 5bf028b8-1cc2-4cf2-9b07-ab068dec690e
+  DisplayName: Policies-3.jpg
+  CheckSum: acd6bdaa3f53b2995172f3adb90897d20e7a76362bed376f126a2626105287ad
+  IsDeleted: false
+- RecordId: 5fb56839-fab6-44ec-82d7-749ebf285607
+  DisplayName: University-6.jpg
+  CheckSum: 8869b5a58ca50f72284dd540f9889c5de7052f32d50e746a55d7aa007002edeb
+  IsDeleted: false
+- RecordId: 60defe66-21df-4df7-8489-5b340c94f958
+  DisplayName: Logo-sm-64.png
+  CheckSum: f373a27e3da76c9c77b713ec05d3049174d3a8de2d389ff7ac0da874ffd58d29
+  IsDeleted: false
+- RecordId: 621190db-6d34-4029-bec8-c190d7749833
+  DisplayName: Activities-2.jpg
+  CheckSum: fc2e0724650387c80223626d77c9566fa4086fba0da54643b3e3190f7eb193d4
+  IsDeleted: false
+- RecordId: 677ad63d-764c-4138-8864-0e95694accfb
+  DisplayName: Aerial-view-of-the-University-of-Arizona.jpg
+  CheckSum: c901f2724ac4bf06691e2cfe490751fbbcab64b108dab5f1d28a97f3fd360a58
+  IsDeleted: false
+- RecordId: 67ed2fd9-f768-4b78-b570-afe08ab43b5e
+  DisplayName: White-letters-illustrated-in-3D.jpg
+  CheckSum: b8975b617639a7f6269faee56c99be361991a3b52c9bec1319d77baa265b0008
+  IsDeleted: false
+- RecordId: 68b79b2b-70df-4586-8475-3ddc737f5678
+  DisplayName: University-7.jpg
+  CheckSum: 703755eb043db170fb1415da4acd8336db69df68bfa805d725ff90dfe7fcadd8
+  IsDeleted: false
+- RecordId: 69601b93-85d2-4123-b05f-ace87a151a1b
+  DisplayName: University-5.jpg
+  CheckSum: d27efc3a13e2dae3c11c94b3988465318902ea5adeb5608cbffd01a9cff44e8d
+  IsDeleted: false
+- RecordId: 69616de7-da93-410f-a3c3-9aac77f696b1
+  DisplayName: Woman-studying-in-library.jpg
+  CheckSum: 4d476987bba7abefbe0554752b33747cd81800bbaa0ac71c2b9251b2b8349415
+  IsDeleted: false
+- RecordId: 6a37f0da-ca20-45e1-920f-a53530eff0df
+  DisplayName: University-6.jpg
+  CheckSum: 7e24d49c6fc8120f950980e9c15f982a6af587933e80d04500bdc3f525416995
+  IsDeleted: false
+- RecordId: 6b7c9ff0-ffee-4467-929d-81a7eadcb8f1
+  DisplayName: Activities-3.jpg
+  CheckSum: 086e9fb196bdee5b4108c751b63a44a3a19870c656d8d5cdfadf32c75ac28f7b
+  IsDeleted: false
+- RecordId: 746767fe-ce52-406c-8179-035a593b5dd3
+  DisplayName: Person-standing-with-microphone.jpg
+  CheckSum: 9cdc46eb5d621d578be0847e4c1758aaff6b9853def1c07ac070bc4fef7a3ccd
+  IsDeleted: false
+- RecordId: 761e7d98-9ac7-40f2-a383-1c17bf3ec9f2
+  DisplayName: Students-sitting-outdoors.jpg
+  CheckSum: f68a3412f7b03e19b4296cc7252ac410c2125dd6fb9d62e01c10fbae22d638ea
+  IsDeleted: false
+- RecordId: 782100e0-8399-4c30-989a-4ea645c66b14
+  DisplayName: University-3.jpg
+  CheckSum: 58c0177d549e0c9dd37659c8abbd685f67ce78c2f4d66e9b5ec21092e992ed2a
+  IsDeleted: false
+- RecordId: 7af317a1-bfe4-4ca3-bdb8-573e555b2e97
+  DisplayName: College-2.jpg
+  CheckSum: bcebcb0b0850ac5ea16540e8310d193481d3a964ca63487f75621e0c68179c77
+  IsDeleted: false
+- RecordId: 7f342091-85e9-4a12-bb40-a58723546aa1
+  DisplayName: People-in-class.jpg
+  CheckSum: ddda0fe44186fe55c1ae6543af9dd2a6e2d17bd7e08f08bcbd4c8c0e95d61da9
+  IsDeleted: false
+- RecordId: 8073a893-16fd-4eee-a42d-681674c6a3c8
+  DisplayName: Campus-2.jpg
+  CheckSum: 8cea0c96637d499f73fb481af5b64b094b9bf91131fa7074022dd3adac0f64ee
+  IsDeleted: false
+- RecordId: 81515b6b-3de0-4284-b845-2533124c47e7
+  DisplayName: University.jpg
+  CheckSum: c1d9a3270a8e35fa64014bde38a9d91fbc671e2c272e9402df7b29dbc2f46fcb
+  IsDeleted: false
+- RecordId: 847a016b-32ea-4d44-baf4-8db321e0a0e3
+  DisplayName: Contact-2.jpg
+  CheckSum: f411324528504dfce3044f6c3394e9094f658aa92db103dba858cebceca3a921
+  IsDeleted: false
+- RecordId: 87485ff6-9dcb-40f4-ac83-f70b717feec1
+  DisplayName: University-2.jpg
+  CheckSum: 3db874a13b1a33a8155b54a4680244de73995cd48fd282a41aa1775b2b90f62c
+  IsDeleted: false
+- RecordId: 87f28ce1-5ab2-4be0-ab3a-c8b3be6e8ba2
+  DisplayName: Education.jpg
+  CheckSum: 8bc4bffc620c9af85f13270ec81662f4e116894026f8a6d93cad0094230686df
+  IsDeleted: false
+- RecordId: 8d7a2da3-2626-f111-8342-6045bd3edaeb
+  DisplayName: college-homepage.jpg
+  CheckSum: 5033b6292456663b10917e9a7331d13f21ce2db7913e8f8934b5d1452532f921
+  IsDeleted: false
+- RecordId: 8d7b7eea-04f2-72bf-7e1d-6a5607d16349
+  DisplayName: BLUE (1)
+  CheckSum: 4f32085f9114836c80951a54bdf75f6b31ca080b73c67ed532d88aac2ddfcf3b
+  IsDeleted: false
+- RecordId: 8de8ac4e-1cb1-4d55-8d20-1d7220dddd81
+  DisplayName: Scientist-looking-into-a-microscope-in-a-research-lab.jpg
+  CheckSum: b5dabc4a2efa2fcc13f8bb368f3f2783715a495eef8191c594567cc85da055a1
+  IsDeleted: false
+- RecordId: 96771463-ff24-f111-8341-6045bd3edafe
+  DisplayName: submitrequest.jpg
+  CheckSum: 5fb51aa82914f12f7c8fcf9d43c185302ee5dd0d4f1fcbe23728f29e45f56907
+  IsDeleted: false
+- RecordId: 96be39a6-c524-f111-8341-6045bd3edafe
+  DisplayName: unsw_footer.css
+  CheckSum: c8e960becded674b20d376a39554a9648c3b713282d35e592f2630a970f05b71
+  IsDeleted: false
+- RecordId: 989ca401-c720-4643-9233-85dba0b0459f
+  DisplayName: Education-8.jpg
+  CheckSum: 22c53c1ba79bfb9b0b71b3d64ca534951445fe4a30db8303e08728b623069a95
+  IsDeleted: false
+- RecordId: 9bb48f20-ef0c-4354-b757-553a08743cd3
+  DisplayName: College.jpg
+  CheckSum: 5280463702088dcff64ba0fce3a78b4cb88b152d5b82190392f5eb278c1723cb
+  IsDeleted: false
+- RecordId: 9ec001e5-9615-4975-b62f-24b8dfeb019b
+  DisplayName: PWAManifest.json
+  CheckSum: 7680473bf9e4bb083ef3f3d546a2a7b0c89fffbd8bf09621ebda54c7a03315bb
+  IsDeleted: false
+- RecordId: a1c6857b-8f44-427d-9f15-c0bb50b1255a
+  DisplayName: College-6.jpg
+  CheckSum: c6c88f16e5dcb3e355047005e189790da3c692cbcbcc7ebcc92f458dfe8a2de8
+  IsDeleted: false
+- RecordId: a676fbf3-d024-f111-8341-6045bd3edafe
+  DisplayName: unsw_enquiry.css
+  CheckSum: c8648cc5cf68c395446d123e55cdcdb4e3ccdd0ae16585f929e7dd7606038146
+  IsDeleted: false
+- RecordId: b0b545f6-6d6f-4dca-9503-78d7cf66d7dc
+  DisplayName: Closeup-of-adult-hands-writing.jpg
+  CheckSum: 1e698698ab5b22449d64555fadb4fa03943446faacbb0783e479e8084842ac9d
+  IsDeleted: false
+- RecordId: b651ae35-7f14-4ef1-b0fd-ae940c9701c7
+  DisplayName: Person-on-busy-street.jpg
+  CheckSum: 92f66890e77eb27fc0e6ebd3cad7d161d005ffe5fe2b66c74bec2c42757f04be
+  IsDeleted: false
+- RecordId: bc495cd3-ccf3-4f62-b57d-c18d7f6b3b1b
+  DisplayName: Campus.jpg
+  CheckSum: 9ed62a567f957ed22ea3a94b8c70492c5ea2f4ef0b4ffd4f71f8b0203fe31a61
+  IsDeleted: false
+- RecordId: bdb4cee1-9f7b-4694-ae32-d75929a16af1
+  DisplayName: Education.jpg
+  CheckSum: 38113b83843be52c652e2b6ba9e4bb8cb0142927b59bf208fb4f0531ef399cfc
+  IsDeleted: false
+- RecordId: bdf86d4d-db3d-4243-9ddd-7580f497e873
+  DisplayName: school-flag-solid.png
+  CheckSum: 27f2544c48a6f053d9b233348c455ef23301a2df36b2c0fd0c6992128b2616c8
+  IsDeleted: false
+- RecordId: c161e7bb-bce3-46a8-b56d-cc9c35192539
+  DisplayName: unswcollege-logo.jpg
+  CheckSum: bf776e534a51d694639a24ab7c5e990c49b49b166a8665b6385c4f2622b6627e
+  IsDeleted: false
+- RecordId: c1a49c8b-cc5e-4213-bdfb-b58ef970756f
+  DisplayName: Formulas-on-a-background.jpg
+  CheckSum: 8c07a3a52e27186288189419c59e53e7a6d5974f27189a49ce2749de3a0e777e
+  IsDeleted: false
+- RecordId: c53dc234-2b59-41b5-be9a-861d867ab3f1
+  DisplayName: College-5.jpg
+  CheckSum: d649ce9bd8a0e9c7c4390ea4fda4ee90b4ed83b7b198b9f1ec0be3d91c80833a
+  IsDeleted: false
+- RecordId: c7e9e4f6-1ba1-499a-bfe2-d2dce6bec522
+  DisplayName: Stack-of-files.jpg
+  CheckSum: cad15dd32454ac6cc49c09a25a50d158b89bc96264d6b79f733f7bcccabef079
+  IsDeleted: false
+- RecordId: cc249331-918a-4ac3-a0e3-afd05dc3fa17
+  DisplayName: Policies-5.jpg
+  CheckSum: 36ae722fd4b3bed65d676e56aae9ce4e76b4fca67f9c922f519f5988809cecc3
+  IsDeleted: false
+- RecordId: ce94bb46-f7af-4482-9578-c702d0c62813
+  DisplayName: Empty-classroom.jpg
+  CheckSum: b86e24640172b6b9b0ad84ae7ecf1448c4d693ea92485bef7f8ef02e1ea5b1e6
+  IsDeleted: false
+- RecordId: d8d89815-e0a3-40c0-8546-810dd45ebe1b
+  DisplayName: ncs-australia-logo.png
+  CheckSum: 2a12d29a72f605e45a8f365e33234a42e546fb368a5b5d35967ec1438fdcce56
+  IsDeleted: false
+- RecordId: d93a67e8-7423-4dd0-9f7e-bd7414ad3603
+  DisplayName: Schoolhouse-with-solid-fill.png
+  CheckSum: 5e89c8f90e642d9ab0ea007c8f43539074a0d802ffa89234c1fd844cd4c69616
+  IsDeleted: false
+- RecordId: deed623c-1900-4e76-a6b2-8ce5ec8fae83
+  DisplayName: bootstrap.min.css
+  CheckSum: 4ae6c92bedaf64b448c8a25a15314678f415a599102783764899ec870036b9a1
+  IsDeleted: false
+- RecordId: e29fef28-4ca8-48bd-95cd-3ba0e642b3be
+  DisplayName: Activities.jpg
+  CheckSum: 7d2581e62bcae98c72f1769b9ea6626bb6e8ce646ea501e694fa66c332225d07
+  IsDeleted: false
+- RecordId: e61be119-c839-4bdd-b5ae-9a7d80c5d628
+  DisplayName: 3D-graph-graphic.jpg
+  CheckSum: a9d661a35d21764739da0d139a3b920b69a3b84baaf69aa98660e2213a45984c
+  IsDeleted: false
+- RecordId: e9f10acd-db24-f111-8341-6045bd3edafe
+  DisplayName: unsw-intake-hero.jpg
+  CheckSum: a907e8974660905ca49811d8b09a619b5c31a874c15bd0e5e490b4ece3aec183
+  IsDeleted: false
+- RecordId: ec28d7c6-db71-4930-b00a-1628ac4bc8f2
+  DisplayName: theme.css
+  CheckSum: 2b004095c01e29359798fb2b368db7ad4d969905115ed99ea43a16ed629dcb7a
+  IsDeleted: false
+- RecordId: ec362120-ef05-4c5d-b350-2748da73b652
+  DisplayName: Three-neatly-stacked-books.jpg
+  CheckSum: 79b07230f31d82bb51479bdc5ee3300995d6eb5fed5df41acfebc7c5a7c58ff1
+  IsDeleted: false
+- RecordId: ee6e2a6c-b2ea-49bd-bd07-ad453a791e92
+  DisplayName: Wooden-letters-in-a-blue-background.jpg
+  CheckSum: 2e5e2587ed63ba649f9ea5fe262e0bd893ddf02fac5a26d58fec6a10da42e21a
+  IsDeleted: false
+- RecordId: eebfaf9d-37b8-4be4-91a1-3de52f328c6d
+  DisplayName: Education-7.jpg
+  CheckSum: 47337c78aad7594424fbf22c680f277fd7fa146163e390aabf948438d57d2938
+  IsDeleted: false
+- RecordId: f5ca1d41-8d34-4f66-85b7-30b79bb98737
+  DisplayName: Education-2.jpg
+  CheckSum: e3f1edcb83f81dcfbba11c147b8e11c2332bddd80831216756da464002f2b522
+  IsDeleted: false
+- RecordId: f759a879-c386-4af1-aecd-13c471443b4a
+  DisplayName: Campus-3.jpg
+  CheckSum: 4da8a99347cf14812cc850f3fefd5f6e3e19936b8a3dd44b83ec9150498d75ba
+  IsDeleted: false
+- RecordId: f75c020e-2926-f111-8342-6045bd3edaeb
+  DisplayName: submitreqest-authnew.jpg
+  CheckSum: 8b38847352ce3582e2183b0d002bbb9f6f997f5cf4873ce7a2ea2935bbbcec48
+  IsDeleted: false
+- RecordId: fd6746ad-adc5-49fb-863b-704692a3180f
+  DisplayName: Contact.jpg
+  CheckSum: a912660e028731b7d939b606b0dd2dedc7fc88e5226e386dc255be3179788a43
+  IsDeleted: false
+adx_weblink:
+- RecordId: 04f63d7d-f00d-ba64-0557-bbef9b13ad2b
+  DisplayName: Student Intake (1)
+  CheckSum: 4e0f51a269e5148f9e0df0aca7ea276ea64fe6cc469836f446b506461e8540ff
+  IsDeleted: false
+- RecordId: 056d4ae6-fe1c-f111-8341-6045bd3edafe
+  DisplayName: Submit Request
+  CheckSum: ecabf0f812efb616cd92de3b9ee6e65735113e7b38a7c1559e922352d74c5160
+  IsDeleted: false
+- RecordId: 08c470bd-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Leadership Team
+  CheckSum: b82b6c41af7d55740bcbb9f77171857e3ece1161ade08a849c8b4164ea8aa4d5
+  IsDeleted: false
+- RecordId: 0d18f51a-0b27-47a8-9ce0-c21820bed588
+  DisplayName: Home
+  CheckSum: 67831c4d7ccada6b46283199fd6026a00d7353c9dd9c66580fb226509120e423
+  IsDeleted: false
+- RecordId: 0f967b57-d836-8d8c-b8d5-5b1bbd4ec329
+  DisplayName: FAQs
+  CheckSum: d1e718899e74567ef8e6c764093652c36954c0180f467d7d59e0cf1e480264f1
+  IsDeleted: false
+- RecordId: 14809852-22d2-4756-b26d-d611d0149e82
+  DisplayName: Enquiry or Request
+  CheckSum: c4659b6e090221ec9d6abd245f028532e499758ae1963f3177de8accd5bae154
+  IsDeleted: false
+- RecordId: 151df49b-86b6-f111-aaac-6045bd40e647
+  DisplayName: Diplomas
+  CheckSum: 14e4c87dd2e394ee334893823bc2dcc6da5d1c9f1c33e5df190c5ff5b860c7e0
+  IsDeleted: false
+- RecordId: 175696e7-86b6-f111-aaac-6045bd40e647
+  DisplayName: Life at NCS College
+  CheckSum: 288092f9e305206796ec51c218e00723f4fabddfb61ba4c7f9c687d6e3afb919
+  IsDeleted: false
+- RecordId: 1c1df49b-86b6-f111-aaac-6045bd40e647
+  DisplayName: Pathway Programs
+  CheckSum: bcfde2b3ca920b3afecb55881f10d18217985707a1893cb7065f46bf2c6fe7e3
+  IsDeleted: false
+- RecordId: 1ed482ef-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Program Finder
+  CheckSum: 6b11d6d6395a1de4460e3d2cbe62a6bf604c9124c9f5b53898cd457eba9114cb
+  IsDeleted: false
+- RecordId: 21b5774b-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Pre-Master's Programs
+  CheckSum: fcae5c6ab4112ffcc7cf394fb77fac994d56cb340dc2603fa4492108c65cf987
+  IsDeleted: false
+- RecordId: 23fd4511-5df0-28cb-f738-f2d381b84b15
+  DisplayName: Home (1)
+  CheckSum: 400eacecd717a99c8e06073a80128711c41c73184d34bc24e8c51a01b1eaa4fa
+  IsDeleted: false
+- RecordId: 2933d921-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Pathway Programs
+  CheckSum: 8d158f0683dcb85595616904fb2fa9ba5724d70af23f0513119c59fd9c067564
+  IsDeleted: false
+- RecordId: 2f1f2929-e4ba-f111-aaaf-6045bd40e647
+  DisplayName: Diplomas
+  CheckSum: e54d805bf6f8a37e050068ec8015645b2057dacfeecbea849ff6aa09058904f9
+  IsDeleted: false
+- RecordId: 2ff6917a-7dea-f135-f39e-e9e7c12eb343
+  DisplayName: Submit Request
+  CheckSum: ad12089946d2f251bb80f0367412c2a867bb212f2b5e1bca2c97134d96612e5f
+  IsDeleted: false
+- RecordId: 38ebb69e-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Student Support
+  CheckSum: 7a1591157a3118449545225ddee1e7fdd60445a7b77bfa9a03cace92d8d985fe
+  IsDeleted: false
+- RecordId: 41442bb9-9428-48b7-b478-a6a3d5cad55d
+  DisplayName: Contact Us-deprecated
+  CheckSum: c2fdb49a845d3a11e222c78fbf3aeb755f0c1a2d1f94ed9fbd337a56bda395d4
+  IsDeleted: false
+- RecordId: 461faf08-f39a-4d97-973a-c2d2e1602d8f
+  DisplayName: Profile
+  CheckSum: 1dd7bd9bd1e9fb41a67ad9779c65464db723ba7959b97b5a60a62b1167b3d82c
+  IsDeleted: false
+- RecordId: 47b2faa7-86b6-f111-aaac-6045bd40e647
+  DisplayName: Academic English
+  CheckSum: 30732c479382366414f123b8333080a04540d1e9ee4cd3166f0b9a205761d3e1
+  IsDeleted: false
+- RecordId: 4d013ad1-153d-1efb-9684-94361d143f0f
+  DisplayName: Pathway Programs
+  CheckSum: 299e7a15e8272b5191f8ab3e91174809461cd6355aa26e0b9e68ed68a256e538
+  IsDeleted: false
+- RecordId: 4e7e3b76-9900-bc12-c076-1adc85eae03e
+  DisplayName: 'Contact Us '
+  CheckSum: f280e513cb3af235ca4cd162805a48f9bdd6a682dce28b7b159cb50b280d034a
+  IsDeleted: false
+- RecordId: 5105c1f1-fd1c-f111-8341-6045bd3edafe
+  DisplayName: Home
+  CheckSum: 3360d71f568c038ef5bc4ec4b480c2da26abf8c22266f1a4ed037d0e76e4e2a0
+  IsDeleted: false
+- RecordId: 5119fddc-86b6-f111-aaac-6045bd40e647
+  DisplayName: Student Experience
+  CheckSum: 26e5b02b0df93f12fb54684a8e41892bed5bfc26d163617dcdb412beb6888b78
+  IsDeleted: false
+- RecordId: 58e4b595-86b6-f111-aaac-6045bd40e647
+  DisplayName: Study with Us
+  CheckSum: 4ff8d381d96383594c274eb45b663c35567d22969ec9f9940c8c5488fa429372
+  IsDeleted: false
+- RecordId: 5b3eede3-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Our Campuses
+  CheckSum: 80ea6bc8ad6be45bede9154e8e6fa39cc3cfe0b35a022c73ccaef1fcd0fb372c
+  IsDeleted: false
+- RecordId: 5d1fc58a-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Accept Your Offer
+  CheckSum: 38d78f4628da955ed4003346209eed68b8881984bbd0db866e1ef37128c79f4f
+  IsDeleted: false
+- RecordId: 641bf4d0-86b6-f111-aaac-6045bd40e647
+  DisplayName: Modes of Study
+  CheckSum: f0882b26de2d9cb3a4274e1a0ac8d524c5aff9d7b5fdb733a41b2f9b8d472745
+  IsDeleted: false
+- RecordId: 682c83fa-86b6-f111-aaac-6045bd40e647
+  DisplayName: Orientation
+  CheckSum: 7b4f7efa87227a4f5fe5119a38746758942f85eb0f4bee4ce56232221fcc0ac5
+  IsDeleted: false
+- RecordId: 69cafc09-87b6-f111-aaac-6045bd40e647
+  DisplayName: Our Campuses
+  CheckSum: 72a943f53fb284619f54f07270fb49abc5b0d0e33a2a97e823a9d739d3077ec3
+  IsDeleted: false
+- RecordId: 6ae07ef4-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Find an Agent
+  CheckSum: 5fc4c26b15844f0662b1c11be22731589ea710dacadeb7a6aea0c8841dadee0c
+  IsDeleted: false
+- RecordId: 70adf4ca-86b6-f111-aaac-6045bd40e647
+  DisplayName: Entry Requirements
+  CheckSum: ce0d2bb37660b5dd6d87de50121f398b58dfac1a693ca702a0eb5aa24fdf8795
+  IsDeleted: false
+- RecordId: 72927ab5-0bda-da15-cb9b-fd63ba8aa59d
+  DisplayName: My Cases
+  CheckSum: 4f139b2a9a21edac48a18d7fefe60ff7a61f15606f9650c693db53c0cbe32445
+  IsDeleted: false
+- RecordId: 77adf4ca-86b6-f111-aaac-6045bd40e647
+  DisplayName: Key Dates
+  CheckSum: 8530e8837fd2663103e91cfb0260e50fdb03c6169736a88b2a2230c72816a66b
+  IsDeleted: false
+- RecordId: 781a36db-7d0a-95a8-201d-54d276235a85
+  DisplayName: About Us
+  CheckSum: d46c597370f19f190cfdfb44b271fb0e15a44af96140e128cc14e1e7a5127857
+  IsDeleted: false
+- RecordId: 79ed9d6b-97b1-9dc2-4dd2-ef4c33433768
+  DisplayName: Test page
+  CheckSum: 7719b1768411fc59ce0a33078256fd5abb9c8f918bf263a03ee742fd9fe59f6c
+  IsDeleted: false
+- RecordId: 7d78920f-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Student Experience
+  CheckSum: cd7761cdf7c22500f6ad7b48421756644752dd192dc42f0f04e200af6be0da29
+  IsDeleted: false
+- RecordId: 7f8ff694-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Life at NCS College
+  CheckSum: 0d8fd74f6d3e65aa146cf16a4d167d04568ac3d1da9a98aa8592115bd8c16e42
+  IsDeleted: false
+- RecordId: 80f3eca1-86b6-f111-aaac-6045bd40e647
+  DisplayName: Foundation Studies
+  CheckSum: 34b38c54d7c650cc5660352a9a106fc8299349add7b26f6c7e53aa3c10a60750
+  IsDeleted: false
+- RecordId: 8227088e-88b6-f111-aaac-6045bd40e647
+  DisplayName: Study with Us
+  CheckSum: ae9d91e5b5e0563ce76bc353d5e3e1da56cf7b01360b2c56cbe10126613a488d
+  IsDeleted: false
+- RecordId: 82f14826-fe1c-f111-8341-6045bd3edafe
+  DisplayName: About Us
+  CheckSum: 97ea42858b10d373ddae7d0de875011c35d3dbc26cb45d43d7720025ddedbf2c
+  IsDeleted: false
+- RecordId: 86741903-8bb6-f111-aaac-6045bd40e647
+  DisplayName: How to Apply
+  CheckSum: 9aa7f9826b56497e7aac62d22fbd202ce0371bb3616e5235a8e15caeb50057d0
+  IsDeleted: false
+- RecordId: 8a116ea8-d75c-4123-2e3e-8aa8ae7e1d24
+  DisplayName: Enquiry or Request
+  CheckSum: bfce3da36b20de385bfffeb47a3809416cda6ba55d97d76cceaad62f64715342
+  IsDeleted: false
+- RecordId: 8b4f005f-7b22-f111-8341-6045bd3edafe
+  DisplayName: Enquiry or Request
+  CheckSum: b7e5621244be07760c036f7953561434db7ed2f65c7816c0ac0f6089a6868035
+  IsDeleted: false
+- RecordId: 8bd7705e-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Professional Development
+  CheckSum: 4ea42ef9ad473341dbf3deec969ce5b7e72d3ff8696059295971eb0e1b667a3b
+  IsDeleted: false
+- RecordId: 8e237a3c-ff1c-f111-8341-6045bd3edafe
+  DisplayName: My Attendance
+  CheckSum: 62fe3397e45cb6c0cf2fd41bafab0a7ee773d88ad72e30c546f7ad1d69410c70
+  IsDeleted: false
+- RecordId: 9225f5c4-86b6-f111-aaac-6045bd40e647
+  DisplayName: How to Apply
+  CheckSum: e9393a07fb5de3c8bdf7c24f5c18a8a9e315d4e96a2e29160915a53e918c397f
+  IsDeleted: false
+- RecordId: 9456006f-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Entry Requirements
+  CheckSum: 57936e6219877c63e60320b39f19bc4cdd57cf6fffa7f8e4af077b0c3a0e565f
+  IsDeleted: false
+- RecordId: 9562b7b9-86b6-f111-aaac-6045bd40e647
+  DisplayName: Program Finder
+  CheckSum: f023a2c15594f67c98cec520e1dadcf288d8bb1c388515b2629f7c678fa4a7b3
+  IsDeleted: false
+- RecordId: 97b9a633-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Foundation Studies
+  CheckSum: e616b7a00c2b3a36621ed92bd8d5fb825819951dcd6d8cdcdcb41731e9219aca
+  IsDeleted: false
+- RecordId: 9f015533-14ac-4be1-b9f2-807fc9334d19
+  DisplayName: About Us-deprecated
+  CheckSum: 656798b1026635cc90dd285e30b2b975369acd3d20e5d9497d1b91b934eec373
+  IsDeleted: false
+- RecordId: a0c5c210-ada2-1e15-824b-c7299228f481
+  DisplayName: University Welcome
+  CheckSum: 568ddb9ddcddb9d23e7db908112e6748f7937f855d59168522f5427821b1c951
+  IsDeleted: false
+- RecordId: a1650602-ff1c-f111-8341-6045bd3edafe
+  DisplayName: Cases
+  CheckSum: 40ce29a47f3136b203434c3acc8f13291839cae1fcb3642ca54873424ab093d9
+  IsDeleted: false
+- RecordId: ab7f3e5d-ff1c-f111-8341-6045bd3edafe
+  DisplayName: Course Information
+  CheckSum: d46e5cb4ae4c2b5565e694ab13b84f32e141587f96168f6ffa9c9b648c685116
+  IsDeleted: false
+- RecordId: acb580b3-86b6-f111-aaac-6045bd40e647
+  DisplayName: Pre-Master's Programs
+  CheckSum: 20b5513ca8bc2a12d630b7927244084e1aafc33d4f16e49478aa3f030686aaad
+  IsDeleted: false
+- RecordId: b0244b77-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Key Dates
+  CheckSum: 47a02149fc961cae78f5c912b882dcd5095958b8689b31d267d271b04a3be981
+  IsDeleted: false
+- RecordId: b3b580b3-86b6-f111-aaac-6045bd40e647
+  DisplayName: Professional Development
+  CheckSum: fcbe352340be7a24a240b6bbbe48aa95fc09e4d8ff2f5ff53f13692f08e9772d
+  IsDeleted: false
+- RecordId: b555902e-7b30-4cd9-a011-f7b0ba85479b
+  DisplayName: FAQ
+  CheckSum: a468d9273bc54818d13ec34cf2821fa2672970e104707fcb06d23875351b741a
+  IsDeleted: false
+- RecordId: b744cfd0-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Policies and Forms
+  CheckSum: 6eaed219825a37b843b427fe4f6a8086f0554cfbaccef0e41c26a760deac713b
+  IsDeleted: false
+- RecordId: bfd1c62b-4a36-b5bf-e589-3457383e44eb
+  DisplayName: Professional Development
+  CheckSum: 2fcb54d0e42727e2570af50d305c704ca7f741c106ce1e497827703c9ae37e7f
+  IsDeleted: false
+- RecordId: c78de923-ff1c-f111-8341-6045bd3edafe
+  DisplayName: Time Table
+  CheckSum: 58bbe0f08c13fea4bb21f14fca445f6a787320762d77aa1f47826ceee3fbb0e9
+  IsDeleted: false
+- RecordId: cbe5f8d6-86b6-f111-aaac-6045bd40e647
+  DisplayName: Accept Your Offer
+  CheckSum: 6fc049dbd32c54e9f7bc17b6c6ba115420ab35e1802e53c6c6871a786a52ddd2
+  IsDeleted: false
+- RecordId: cea332cc-fe1c-f111-8341-6045bd3edafe
+  DisplayName: My College
+  CheckSum: 5d62228b5567dd5aabd427b472b2037fe6ebde13d0208a27763d2778ba0d0f78
+  IsDeleted: false
+- RecordId: cfab511d-2400-9a62-cb58-37366a71ce00
+  DisplayName: Campus Connect
+  CheckSum: 2a6127bd3349f5dc0511c781eb13c2c9152cb0aaa4146d6b446aff865f6e48a6
+  IsDeleted: false
+- RecordId: d2828319-87b6-f111-aaac-6045bd40e647
+  DisplayName: Find an Agent
+  CheckSum: 64277f4feff8cf0e77c571b8eee5ffd5b065da8ee0611ec54626f49ea31ac18a
+  IsDeleted: false
+- RecordId: d3b5446e-ad7d-353f-f008-883025214219
+  DisplayName: Pre-Master's Programs
+  CheckSum: dd83cdcc5c3537c9809d5762d19c9090065cf450a46e8063ffcf04b1dcaa1031
+  IsDeleted: false
+- RecordId: d56fd473-916a-ec0c-6afd-4288e8aecc96
+  DisplayName: Academic English
+  CheckSum: 25a597935d2dcb62fa878ae55d134b1396cf77e5dc030f9fd658c83c9edb92bf
+  IsDeleted: false
+- RecordId: e412e5af-54bb-f111-aaaf-6045bd40ec28
+  DisplayName: Diplomas
+  CheckSum: 5a3d4714daced2ba5afa8e53642dcceb8d6c341d44d9dbf844be39d5faf56b6b
+  IsDeleted: false
+- RecordId: e79bf303-87b6-f111-aaac-6045bd40e647
+  DisplayName: Leadership Team
+  CheckSum: 3dd19c5a1e21c1920327e0294453253f6d5ac0e871f825d353290c11b37b220b
+  IsDeleted: false
+- RecordId: ec27e67f-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Modes of Study
+  CheckSum: 96c53e88d5713cb2217c7f363d4bd671c14675f506988519a4d3d29329c49677
+  IsDeleted: false
+- RecordId: ee9bf303-87b6-f111-aaac-6045bd40e647
+  DisplayName: Policies and Forms
+  CheckSum: 79c7230da4a37bde45de403017d9d71ab09224bc788a3fe083acce505dbd0064
+  IsDeleted: false
+- RecordId: eec88cf1-86b6-f111-aaac-6045bd40e647
+  DisplayName: Student Support
+  CheckSum: 1a8cd89382666ba1a34afdbbd2eccd2facd3948fca9ee3ad799887d964ce1997
+  IsDeleted: false
+- RecordId: f03f8685-8b66-9cdf-5a60-c27df36f9773
+  DisplayName: My Requests
+  CheckSum: b9b9a5943e85e6b5a639de9f6f8a2161f01df5546706e3b58f8830a9a92b2f84
+  IsDeleted: false
+- RecordId: f51610a9-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Orientation
+  CheckSum: 87cd44f29d08deab98d9bbea06877064a6915e01b95eb13c9917c28f2279e646
+  IsDeleted: false
+- RecordId: f66373d0-e75c-cf72-6747-1da81921833c
+  DisplayName: Foundation Studies
+  CheckSum: c76342281bb98b338de70ac0ea34c497b6001cbe9b80de73dd5167906897294d
+  IsDeleted: false
+- RecordId: f9dce37e-ff1c-f111-8341-6045bd3edafe
+  DisplayName: FAQ
+  CheckSum: 17738409fe481b9af47cacef3b290987798c338fd5121bad69192ab3f85ed59d
+  IsDeleted: false
+- RecordId: fd86053a-8bb6-f111-aaac-6045bd40e647
+  DisplayName: Academic English
+  CheckSum: 7556358b9e117775d783bb9728de7e91dd83be7c24750ec2a53c9f4e75378596
+  IsDeleted: false
+- RecordId: fecc39fa-bb21-4d24-87de-fcd6df633f30
+  DisplayName: Study with Us
+  CheckSum: fc3d8044aef9388ab983c50ad026afde25433a84e66303bf020054555209528f
+  IsDeleted: false
+- RecordId: ffc64985-ff1c-f111-8341-6045bd3edafe
+  DisplayName: Contact Us
+  CheckSum: b6c13d1ed605b871263ff4a91ea0b237eb30259b97e0211d11ecf021d4370ec5
+  IsDeleted: false
+adx_weblinkset:
+- RecordId: 0973d854-e340-4fd7-8510-f8676a52da61
+  DisplayName: Default
+  CheckSum: 255209d647a758383bd7f4daf2e3ebfdbf8384b9fb79013cf43324f93d293e4b
+  IsDeleted: false
+- RecordId: 52e112e7-b561-48bf-85a2-472d7265440e
+  DisplayName: Profile Navigation
+  CheckSum: f71112e598b77aba3a039f64377f59eccb83700a7e9b81898d2d0030ae3c14d5
+  IsDeleted: false
+- RecordId: e3c58dcf-fc1c-f111-8341-6045bd3edafe
+  DisplayName: Primary Navigation
+  CheckSum: bdb8f49e239cd9da428ee7b5bbbf5a74971f085a33d81030adc1b5648922749f
+  IsDeleted: false
+adx_webpage:
+- RecordId: 026bbb86-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Student Support
+  CheckSum: 7abae0ae34574f6de55392f3438f6383af31ee43915b62e82f4a96d9d4ff7a12
+  IsDeleted: false
+- RecordId: 02ec8e3d-d035-41e9-8b35-2ef9cc8c184f
+  DisplayName: About Us-deprecated
+  CheckSum: c36953be48f19ca6eaa94d99ca38871417aecf50b196e451cbb60723f84c5fea
+  IsDeleted: false
+- RecordId: 052f45cd-89b6-f111-aaac-6045bd40e647
+  DisplayName: Foundation Studies
+  CheckSum: 088f8dd2c02b4dedf45128316ae0b7e4b059d7bffae7c215c38480ccdebfcc5a
+  IsDeleted: false
+- RecordId: 0a038461-86b6-f111-aaac-6045bd40e647
+  DisplayName: Our Campuses
+  CheckSum: 30f212863b028c850fe36ece1633876837cbd5f74ae56b049a2fd6b6ac6ffe3c
+  IsDeleted: false
+- RecordId: 0c781d1c-f9b5-b19f-1b17-9d95be291616
+  DisplayName: Student Intake-anonymous
+  CheckSum: 54466fed7c49d2d1f3a603c581c79cf570f5bcc0819d657386db39fb65577044
+  IsDeleted: false
+- RecordId: 121668b3-0c35-ab66-cfca-6d457227e541
+  DisplayName: My Cases
+  CheckSum: 7e84cae5e16d57b63f4929900d304f63baf206f38fdf0e8c1c6f82c2c0ad2678
+  IsDeleted: false
+- RecordId: 18de3572-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Life at NCS College
+  CheckSum: 2f89a487d3a385fe4a6bf9156dd0cca67ec15eae85fab6f87e2959a1f73e08b6
+  IsDeleted: false
+- RecordId: 1a6a6b6b-9288-4031-8ab3-6096499bcec4
+  DisplayName: Access Denied
+  CheckSum: b1b197f6283973354798a410d19df370b72130b663dae2defbfb6a59afbb0063
+  IsDeleted: false
+- RecordId: 1e02edd2-e276-3583-bf3b-f9ab456dac72
+  DisplayName: Submit Request
+  CheckSum: ff5b0bed05d42bb911a3586d710838190d904cb7afcf2b434560cdc8b1bbd37d
+  IsDeleted: false
+- RecordId: 20c057f1-44bf-dd28-fd7d-0a8d2c769e00
+  DisplayName: FAQs
+  CheckSum: 279c5c47d6581a69dd957839e70d8efe1b1cc9615b3ab6e9de51eda2a88b26ef
+  IsDeleted: false
+- RecordId: 227e0358-e4be-4135-8e60-756baf0de681
+  DisplayName: Search
+  CheckSum: 23612481ba4bc92912842cec091a9494d254e799da79f7c1ecbe74e07ce18627
+  IsDeleted: false
+- RecordId: 24f640df-85b6-f111-aaac-6045bd40e647
+  DisplayName: Entry Requirements
+  CheckSum: f3915b6d290079bea81b3d2a62a8bc3309edda705eaa74aa51db910e1f6e7859
+  IsDeleted: false
+- RecordId: 25f828cd-f7a5-fbef-1417-644a9e8d664a
+  DisplayName: My Requests
+  CheckSum: 9a2d510e6c1d35c0684d516f8f226942b01ea3d81d8651c0a0c056731fc0bc83
+  IsDeleted: false
+- RecordId: 2f976a4f-2ac6-46a5-83b8-b43669383a8c
+  DisplayName: Enquiry or Request
+  CheckSum: ecf71b4fbd7aa994540989d255359753a631d453745c1bd0446ac9fd2d33a5d7
+  IsDeleted: false
+- RecordId: 2fc941d1-33b0-bea4-d6a5-c77d752ab7fe
+  DisplayName: Study with Us
+  CheckSum: 60b0f951e88215119f351a9d832361feea525943462e4282e2c816b02d23d998
+  IsDeleted: false
+- RecordId: 337426ab-e2ac-325a-ce79-4e817b2b21ba
+  DisplayName: Campus Connect
+  CheckSum: 8508ee8f2dc184cdcc8c28cb51683940a6756436db3f749366f62bd2c2e4164c
+  IsDeleted: false
+- RecordId: 35b0d21e-c9d0-4b0c-b334-0c7dc95aee62
+  DisplayName: Contact Us-deprecated
+  CheckSum: c54a46ead91487bf14578e75955d3da5fa7992e46610d93af50b5bec0da83845
+  IsDeleted: false
+- RecordId: 3a654629-86b6-f111-aaac-6045bd40e647
+  DisplayName: Student Support
+  CheckSum: ae16f80f0cdde3b5da3fe647040c492220ab3d2c12a7b632ce4bad07369cc176
+  IsDeleted: false
+- RecordId: 44ce26f2-ea31-4226-bc47-84bec5750191
+  DisplayName: FAQ
+  CheckSum: 348850db6d4f1829face9a50626415ed0d0dfbdfa8642948179f879ecf9b9aaf
+  IsDeleted: false
+- RecordId: 48543aee-85b6-f111-aaac-6045bd40e647
+  DisplayName: Modes of Study
+  CheckSum: fc7ae46927855581937950d0e0280824b4063457a31223e682defa65d0a008b7
+  IsDeleted: false
+- RecordId: 4855f239-8eb6-f111-aaac-6045bd40e647
+  DisplayName: Study with Us - deprectaed
+  CheckSum: 70617a7311e14a5ea461697fdecf9910d856149dd86990dc1e1726b2b8418cbd
+  IsDeleted: false
+- RecordId: 49fd7d3b-c181-1b37-902f-fb6664843e36
+  DisplayName: Campus Connect
+  CheckSum: 6ecbdc4f3a7a6be7d1323d20512236e46e9886efac834e2f7b3e64097178ca45
+  IsDeleted: false
+- RecordId: 4bf78621-86b6-f111-aaac-6045bd40e647
+  DisplayName: Life at NCS College
+  CheckSum: 0b4c62a970ebc41b218bec8791fd2b0ed35e37168f6a708c55d34a8d075a5423
+  IsDeleted: false
+- RecordId: 4ffb6996-89b6-f111-aaac-6045bd40e647
+  DisplayName: Program Finder
+  CheckSum: 9b72ad441bbf55b65eaeacd8552e86ef08e07dfd1a5ce1b90653771a31792645
+  IsDeleted: false
+- RecordId: 510dd26a-89b6-f111-aaac-6045bd40e647
+  DisplayName: How to Apply
+  CheckSum: b0ba34f8c2bfbb59da678266330f667d5ef2a14e328c6124088d02f517ed192b
+  IsDeleted: false
+- RecordId: 5275792f-a50b-de6c-f212-56a364b0fc42
+  DisplayName: My Cases
+  CheckSum: 3f08ba5030c6a29c560e01cf43ed5523dd02d67260f4cdc4e941bc9d82ed9804
+  IsDeleted: false
+- RecordId: 53a2a9dd-89b6-f111-aaac-6045bd40e647
+  DisplayName: Academic English
+  CheckSum: ca8298c54bc61fccc15e159512353b8005286d0f02a11ee89c36251b51c9d1a3
+  IsDeleted: false
+- RecordId: 54c8182a-ed2f-4586-9d58-24bd622b10e2
+  DisplayName: FAQ
+  CheckSum: 2ba96768596990648608fd35ff032aa25b6061c8676e6f54d5f22a5688800757
+  IsDeleted: false
+- RecordId: 5ae9f62a-9cd1-4ab1-8956-b1ca194e4bc8
+  DisplayName: Faculty Dashboard
+  CheckSum: 496984269a3084de6d4089a8e984e837ecbd1b52391d7b00c20553d66a3adda0
+  IsDeleted: false
+- RecordId: 5e10f080-85b6-f111-aaac-6045bd40e647
+  DisplayName: Diplomas
+  CheckSum: 74c3ef814078628b18b3df05ffefaca8b0aee46f6d37f9f2c825131955708c7b
+  IsDeleted: false
+- RecordId: 5eebdec4-e47f-3da3-8f80-a4cf63dccdab
+  DisplayName: Enquiry or Request-deleted
+  CheckSum: af047d7d3c429791f82bbf49fadae052a66419f55e9eda5035a81dc798554d11
+  IsDeleted: false
+- RecordId: 5f882c9c-9fd9-7cbf-b002-295a676b04cb
+  DisplayName: Test page
+  CheckSum: 401fd0bd2b6347ea7d1d54d6a743c668361a492ff75e95eedc8b1612cff0e774
+  IsDeleted: false
+- RecordId: 64141c33-85b6-f111-aaac-6045bd40e647
+  DisplayName: Study with Us - deprectaed
+  CheckSum: 50e9e16065d21cea0dc85d504273f893e48bbd99f7a7d5c5c119aaa0cff9e0a3
+  IsDeleted: false
+- RecordId: 670481f7-85b6-f111-aaac-6045bd40e647
+  DisplayName: Accept Your Offer
+  CheckSum: 0572a39b28bf6203de7c8b1b4226cc6d7633089ebd57f6682c895d4682946fbc
+  IsDeleted: false
+- RecordId: 68f47717-f1f6-7ce5-cd43-2662bab16ce6
+  DisplayName: University Welcome
+  CheckSum: dbee7bf76048270acff64eee7c4e3966b4e8fdf46f9a8a43357043448f7ad41f
+  IsDeleted: false
+- RecordId: 6cce6188-85b6-f111-aaac-6045bd40e647
+  DisplayName: Pathway Programs
+  CheckSum: accca8a070369970a797b88a1f8a8eb14a9506d7474edbc6555fe35da8d267b4
+  IsDeleted: false
+- RecordId: 6e54b4ac-89b6-f111-aaac-6045bd40e647
+  DisplayName: Diplomas
+  CheckSum: 44236b4f7a8f888a252077ed892d89346af77987fb8f264ad10562cdb1e7691f
+  IsDeleted: false
+- RecordId: 720f8d73-6d97-2134-acfa-4cfd28c1e33c
+  DisplayName: 'Contact Us '
+  CheckSum: e98b27d10de546f1ba2191d7dad945211ae246b3c40dbf8600f0b6d4aaf72949
+  IsDeleted: false
+- RecordId: 72433c69-bd64-5ad7-f0bb-2555ee95cb45
+  DisplayName: Home (1)
+  CheckSum: 0615f99c6ffab852c975fc78d454382b8c393a49d368176bfe8d2213f4088214
+  IsDeleted: false
+- RecordId: 777ba5bf-2745-7070-dd1d-9c43fe012591
+  DisplayName: Student Intake (1)
+  CheckSum: 9e36b9b4a9c36a8f53824ab7b32cdc7eeb823e76a3c6e873403bb8bcecdd12e5
+  IsDeleted: false
+- RecordId: 79da180f-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Entry Requirements
+  CheckSum: 995a2b183297a3bbaf66915d2a1985ac72e6605013d458aec384b98a8509862c
+  IsDeleted: false
+- RecordId: 7a9da0a6-85b6-f111-aaac-6045bd40e647
+  DisplayName: Professional Development
+  CheckSum: 58f138435d5665d6d4c2f53c6264a4e514f3d2e4066adf060b8dbb486bf3b446
+  IsDeleted: false
+- RecordId: 82b3eced-89b6-f111-aaac-6045bd40e647
+  DisplayName: Pre-Master's Programs
+  CheckSum: 98498f8b59600178379f39cca00a05fccbb30feb61a7357367706732d507e2a3
+  IsDeleted: false
+- RecordId: 8620745d-85b6-f111-aaac-6045bd40e647
+  DisplayName: Student Experience
+  CheckSum: 1c8c2ce7b9f1cbacaa5546d1501bb3c6bdd569e08d82fa69c6a603de492ea292
+  IsDeleted: false
+- RecordId: 88a9b7b6-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Policies and Forms
+  CheckSum: def04f7ac9cab897d769645e2d5ae32a15977d295db2d27b81e0404eb0eb04a8
+  IsDeleted: false
+- RecordId: 8ba90e30-86b6-f111-aaac-6045bd40e647
+  DisplayName: Orientation
+  CheckSum: c47f4e1b53c6443aef8a2bc089c7332bcef1439ca126dd1a74c2593288a2e0b5
+  IsDeleted: false
+- RecordId: 8d81a14d-d09b-4d2a-bf9f-2eca30e63aeb
+  DisplayName: Faculty Dashboard
+  CheckSum: 63f9aedb8448b602850b93e87be24410ad62127f7f2e3b940b2ceaabec1805fc
+  IsDeleted: false
+- RecordId: 8e6628e0-feb8-be81-7939-50a3aa7a3e4e
+  DisplayName: About Us
+  CheckSum: fb76899debbbd908ffcaddefcef3ba897f9ad9151173e8e20185b39229b5ad22
+  IsDeleted: false
+- RecordId: 8f51efe6-85b6-f111-aaac-6045bd40e647
+  DisplayName: Key Dates
+  CheckSum: 9e10c493fd3f5d6ac202150d0bbef59d074810072653924f53372535fcfee217
+  IsDeleted: false
+- RecordId: 910c81bc-89b6-f111-aaac-6045bd40e647
+  DisplayName: Pathway Programs
+  CheckSum: 67f67bb588424780a63a04d9d28ad08f72a557a3f3e6427efa75c72a5af83224
+  IsDeleted: false
+- RecordId: 95096d3a-4e81-abf1-35f6-ca32805af5ee
+  DisplayName: 'Contact Us '
+  CheckSum: 355738040695dae4dd01802b887342e3eff84d5a98092f919ab0f8db5c9b7f32
+  IsDeleted: false
+- RecordId: 966312e3-b33f-a2a5-9c71-792ea5ff4675
+  DisplayName: My Requests
+  CheckSum: 5887626ae0c40e9532f255a14c4949493802b918dd51d6b7de1874f6cbe136a9
+  IsDeleted: false
+- RecordId: 97fa35d9-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Find an Agent
+  CheckSum: d6e2f1f4f13123989024b8fce169d0f1a0fc97a3778928a97f518330cf5bcb4e
+  IsDeleted: false
+- RecordId: 9a4ecf5d-3700-4c6d-94b6-1db5b669ff0b
+  DisplayName: Home
+  CheckSum: 2ecee4c804551848cce0edc62c9b8f3853ee5204b62b18bd9ce6156abf6bfef7
+  IsDeleted: false
+- RecordId: 9e98f58f-85b6-f111-aaac-6045bd40e647
+  DisplayName: Foundation Studies
+  CheckSum: 00b458b12873753e2bbc2b56fff303da6488a4de600824761df0ee73510113e8
+  IsDeleted: false
+- RecordId: a4e880c9-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Our Campuses
+  CheckSum: a01f26455a354a2dbc2e6dd02eec15977107d45123dd71a60691df4b1a63f7c3
+  IsDeleted: false
+- RecordId: ad761f41-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Key Dates
+  CheckSum: f6b2f28cbf1fb77bf45fd03f32c50caf1731bb311d0fbe660a1e01dd631649d4
+  IsDeleted: false
+- RecordId: adf970ea-e049-a6e4-59d2-ff687fc0e360
+  DisplayName: About Us
+  CheckSum: 5538e46399b357fb7288067e110198102d575e875438bfb81ad3e19742d1b91a
+  IsDeleted: false
+- RecordId: aec6b1b9-91d0-4ee2-bec2-6d4c2f0e0282
+  DisplayName: About Us-deprecated
+  CheckSum: 0dda5af6d6d29647abe71a9dbdfbefe33e621e4a3bf4715f327cd5e1d9ae92ae
+  IsDeleted: false
+- RecordId: afc8ea72-5de3-491d-aa57-6c7861b18a40
+  DisplayName: Search
+  CheckSum: ac5c44a38239b69dd1b262f69fe337ad6e4cb3da6a043cacb4b7ae289999f6a4
+  IsDeleted: false
+- RecordId: b0885c56-72d6-4076-be1b-ffa80c8c9a7e
+  DisplayName: Access Denied
+  CheckSum: 938ccf4dba7fc85f65472d877ae12ea4903d34fbaa87b0008e2273c985c4dfd0
+  IsDeleted: false
+- RecordId: b23fa616-eac5-447b-c282-665f391498e6
+  DisplayName: Submit Request
+  CheckSum: 5e0e2a3d4b01a4bb43b880335d4adddadc52b74ae300ef90bbb8b1b696fe0793
+  IsDeleted: false
+- RecordId: b3b75c82-86b6-f111-aaac-6045bd40e647
+  DisplayName: Find an Agent
+  CheckSum: d6e96cb381d2fdc6a6c8f54a96ef20305e46519db9a45b5585ac794f9c3c986a
+  IsDeleted: false
+- RecordId: b8f873fe-89b6-f111-aaac-6045bd40e647
+  DisplayName: Professional Development
+  CheckSum: cff68541adffb23bc9020d6c413ecb492bf1465bf225d7efa59d91b1e1a7c7b9
+  IsDeleted: false
+- RecordId: bbf55c6a-e461-ad63-7e79-8e3147b5e776
+  DisplayName: Enquiry or Request-deleted
+  CheckSum: 98dcbac5892fbe85520f3de19f3e6a43787a1ac0321822378e97fe3bad9ba005
+  IsDeleted: false
+- RecordId: bd120ce9-63bc-4aee-9021-88949aa171db
+  DisplayName: Home
+  CheckSum: de6e7c48813045f6c67cbacb541e38546093f9d7b8f99c62b3366053d2f89ef5
+  IsDeleted: false
+- RecordId: c07793a7-d48b-8e58-5d55-be3d0b508c56
+  DisplayName: Home (1)
+  CheckSum: aa76576aa9709c49f93da8e54692edfb71e57969fac1dbabab4fefa3c4363a1c
+  IsDeleted: false
+- RecordId: c82be497-85b6-f111-aaac-6045bd40e647
+  DisplayName: Academic English
+  CheckSum: 1d4dc6093c975a0a7436f91e6d6fe707ce08bc0de85dd4be507da2519eb48629
+  IsDeleted: false
+- RecordId: c9f48196-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Orientation
+  CheckSum: bfa6b13a4b3b4657d24e1ed4038d9433a44420b97a5639738d4d752e5f418c9a
+  IsDeleted: false
+- RecordId: cd4fa882-89b6-f111-aaac-6045bd40e647
+  DisplayName: Student Experience
+  CheckSum: 015b1989a4b6339af341ae2690002db0dbd8ed7d3be4920a120bbc28092197ce
+  IsDeleted: false
+- RecordId: cfdac255-85b6-f111-aaac-6045bd40e647
+  DisplayName: How to Apply
+  CheckSum: 9c254a845bda9a0b7e501169dee2373ed0a66802e910a1265abf96e3b2bad8c8
+  IsDeleted: false
+- RecordId: d3ef7f0a-4690-49e9-8acc-6f34a174fa87
+  DisplayName: Profile
+  CheckSum: 2cfe82fedd84228cb92824ab120d36042c41fae269263296e88b028b76b938e6
+  IsDeleted: false
+- RecordId: d5153f17-3d8f-d33d-6e10-c002ca82efaa
+  DisplayName: University Welcome
+  CheckSum: 4969b3b0f16e78adb2227d43ffb3df40860d81ca2fcb61080e4fbe176f5e1f30
+  IsDeleted: false
+- RecordId: d6c7964e-85b6-f111-aaac-6045bd40e647
+  DisplayName: Program Finder
+  CheckSum: 7f8cceff838169a4e914e06df5648cf28d6e63aeb941335e11defcf0f616d052
+  IsDeleted: false
+- RecordId: e0825691-47cb-4197-8af2-3c107d1d49aa
+  DisplayName: Page Not Found
+  CheckSum: 2e0685dae4ea80525f5e2bc1ac463d50c81162cfbe83ea3e81eba051b2130d2a
+  IsDeleted: false
+- RecordId: e1457b7c-1d9f-427e-a005-21ae353ba4d2
+  DisplayName: Profile
+  CheckSum: 08fd573dc6c8a545bd8fbb1fa8de62bdb0ed92ffef466565f1e9ffb369f4cb67
+  IsDeleted: false
+- RecordId: e28efdce-3b9e-8661-6e45-97aaed55c2db
+  DisplayName: Study with Us
+  CheckSum: b4df3d7d5b46671e6546ab9a17914a584a9e0dd9cb2da57f6c5addd73138dd73
+  IsDeleted: false
+- RecordId: e6a2fed5-fb92-6819-8a70-f384673efb8f
+  DisplayName: Test page
+  CheckSum: e07832ac3c2d65acc2d20b07e2940e18e5ae800ffd30fd48d665875ad10587f4
+  IsDeleted: false
+- RecordId: e8ac2f62-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Accept Your Offer
+  CheckSum: 378eaf2a5ab53b32d557cabc0d34493a1cab64b73c41181407de9b8042c97baa
+  IsDeleted: false
+- RecordId: e9fee73e-ab40-4613-9b9d-2909c71681a6
+  DisplayName: Page Not Found
+  CheckSum: 793ba1820b901e2457c2acacd610ab814e5c4290498a291747185a219c6ddf4e
+  IsDeleted: false
+- RecordId: eadcdfa7-7a49-4726-9806-720a5ee282b8
+  DisplayName: Enquiry or Request
+  CheckSum: a581c12924a0f7835eac4a55d0b0ff09cf372d2ec078112afd2edaf044836295
+  IsDeleted: false
+- RecordId: ecb0559f-85b6-f111-aaac-6045bd40e647
+  DisplayName: Pre-Master's Programs
+  CheckSum: 5fe5de889561a21e74d9959f4aed9a20d01732a1d0292a8eb3f74261a9f12ba9
+  IsDeleted: false
+- RecordId: f69598a6-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Leadership Team
+  CheckSum: a165ecf5de110cf2197ad9d1a7334fa4eb016336d1dc609e0a832142bd25c99a
+  IsDeleted: false
+- RecordId: f7f8a5ba-6c22-41e4-b13a-8266a4264731
+  DisplayName: Contact Us-deprecated
+  CheckSum: 2c951f6a1befd8187e70a041d0820dbd2b6c02aec7db4ee264428342bcbef025
+  IsDeleted: false
+- RecordId: f8058b59-86b6-f111-aaac-6045bd40e647
+  DisplayName: Policies and Forms
+  CheckSum: b398cfdf059bcc34cdcf849a43ae690c04110c35f493f20bcdb806254057a56f
+  IsDeleted: false
+- RecordId: f8cd3452-8ab6-f111-aaac-6045bd40e647
+  DisplayName: Modes of Study
+  CheckSum: 4ae008a23ebef751ae2a71608801bd9154d0e9d26444ef0436429edfab82c5bd
+  IsDeleted: false
+- RecordId: fa0638b9-69f0-41b5-8264-9aa55f2dc6f6
+  DisplayName: FAQs
+  CheckSum: 2129e3d39df404720671511b8340638a5610e97a3092295cbace2ae74bd8bb6c
+  IsDeleted: false
+- RecordId: ff767251-86b6-f111-aaac-6045bd40e647
+  DisplayName: Leadership Team
+  CheckSum: 577e877feef1f980f29d3c30a6950cac1fe723202e6da888028636b41a7b256f
+  IsDeleted: false
+adx_webpageaccesscontrolrule:
+- RecordId: 23979c31-c490-47cf-ae7e-2bf249766662
+  DisplayName: Grant Change to Content
+  CheckSum: 929e802058c9ad78bbcce42b9f30feaaebd2196466b1b9fb6cbae4f1dc919d30
+  IsDeleted: false
+- RecordId: 9a3d3032-6b2d-4817-b92d-7c732bd3a86a
+  DisplayName: Grant Change to Administrators
+  CheckSum: 40778e6468faacc22053ab753c92be67ae69816a917228c171df49de6244a97f
+  IsDeleted: false
+- RecordId: da90b0ea-5e70-c3db-e624-6175063bef9e
+  DisplayName: Restrict Read on My Intakes
+  CheckSum: 283f935e66a3321771bbfa2d84e71d48264efe4adee56097fc12d3a9a7b11a90
+  IsDeleted: false
+adx_webpageaccesscontrolrule_webrole:
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:9a3d3032-6b2d-4817-b92d-7c732bd3a86a:adx_webrole
+  CheckSum: 2d090ff9bc21969f592f84f94930567a15191ab92f2fd398813535ecb4fbf8dd
+  IsDeleted: false
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:da90b0ea-5e70-c3db-e624-6175063bef9e:adx_webrole
+  CheckSum: 5d37a4b258d5de76cd3034078343e6ba32725639055bf170965bb20776d1e297
+  IsDeleted: false
+- RecordId: e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  DisplayName: $RELATIONSHIP$adx_webpageaccesscontrolrule:da90b0ea-5e70-c3db-e624-6175063bef9e:adx_webrole
+  CheckSum: 0028e7e943b87fe6123cd286b8a11fd36560870261b016f370a4ed79f05aa635
+  IsDeleted: false
+adx_webrole:
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: Administrators
+  CheckSum: 721beeb858912c5df1ab9781581453c54cde6b3c841a78037efef227397eea66
+  IsDeleted: false
+- RecordId: e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  DisplayName: Authenticated Users
+  CheckSum: 51c803045e58dac48b88b105a2e7dd24166d77c007c986c4892e41cb97a4cb9b
+  IsDeleted: false
+- RecordId: f2dcdd69-a759-4f04-845a-93ad0bb98aee
+  DisplayName: Anonymous Users
+  CheckSum: 0a66343668ea2e98938cd08f3c288be37cff38225fcbf7635b67e4b9d37a496e
+  IsDeleted: false
+adx_website:
+- RecordId: 90115409-3c7c-453d-8725-b03c7a215182
+  DisplayName: NCS College
+  CheckSum: 29c3359472ed4f4e23cacad144acf49d54bf6ce114722c6cdd2fdc6e8a05b5ce
+  IsDeleted: false
+adx_websiteaccess:
+- RecordId: 43517bfe-74a6-433b-b9ed-1226e79d7a7a
+  DisplayName: Preview permission for Blank Template
+  CheckSum: 25d02c8c64117ac05efdd98997a07a87aca95c22de56272c2ad82ec22ed1a242
+  IsDeleted: false
+- RecordId: f4324dfd-9c3d-49fc-a506-5aac090e0eb3
+  DisplayName: Administrative permissions for Blank Template
+  CheckSum: 0386ecec73e579cf1a501513c624ab4b9bec42d364855912eaacb079a053e4f0
+  IsDeleted: false
+adx_websiteaccess_webrole:
+- RecordId: 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  DisplayName: $RELATIONSHIP$adx_websiteaccess:f4324dfd-9c3d-49fc-a506-5aac090e0eb3:adx_webrole
+  CheckSum: 774f263c03683337a101d3e4e14ff392d8e9284779ba27f27a3e55e02aa81b53
+  IsDeleted: false
+adx_websitelanguage:
+- RecordId: 2b488715-38ae-41be-91e6-f04d64af52d5
+  DisplayName: English
+  CheckSum: f84b05b3473bfba99247bee4296d412ba53cfa5c533655da2ebf7e185e46121c
+  IsDeleted: false
+adx_webtemplate:
+- RecordId: 35956b87-8ec5-4746-87b7-31c173da184f
+  DisplayName: Layout 2 Column Wide Left
+  CheckSum: 3b3d0ccd2f74a8e6dcd96b4001389172a4992a61bdf9342afe2d2a0dc122ed5b
+  IsDeleted: false
+- RecordId: 4c05c077-f7de-4347-8378-6b8380acfef2
+  DisplayName: Default studio template
+  CheckSum: 4a0ccc222dce73acb599c8aab96bf7739c34bf26744c1a06dd27dda179a3bcc1
+  IsDeleted: false
+- RecordId: 53e4bae6-a757-4ce3-bd7c-5becaec46803
+  DisplayName: Breadcrumbs
+  CheckSum: 176ea03637843cc40bcfbcbaf25f41071df9edba2f5420343ef42d6e5da089a7
+  IsDeleted: false
+- RecordId: 66c50c66-788e-4616-9728-7e017e2ec45c
+  DisplayName: Page Header
+  CheckSum: bc079e355b99cb21e77919f6e1a3064fab3c4361ed07734d856387c58ba1fed2
+  IsDeleted: false
+- RecordId: 6e6a4ec5-8e9f-433a-978c-abb3ebdbef5a
+  DisplayName: NCS College AI
+  CheckSum: f5e6ab09014ac1713c6c7b691b6eb722e70fdc22bb0d2899520e5742314d4e60
+  IsDeleted: false
+- RecordId: 7071f790-ae7e-4068-b079-fbb812b40a85
+  DisplayName: Header
+  CheckSum: ac8d60c5a6278ecf167aaa93b8f2b19ab39a3dd484421591398462354e01612c
+  IsDeleted: false
+- RecordId: 844eeeda-f3cd-46f1-90a3-c7cbef686d4b
+  DisplayName: Power Virtual Agents
+  CheckSum: 602f849e6c079739df5a4a55f805fb9ea37f76063cda8175b17bfcb76f47dd70
+  IsDeleted: false
+- RecordId: 86a3ea0b-8ef4-460a-9257-5c3af511c88a
+  DisplayName: Page Copy
+  CheckSum: d3bdb8251669d826feb046ed700c55ea83ef095ca193b84afa84ad3bbbf00c40
+  IsDeleted: false
+- RecordId: 92b16a3e-786c-4cb6-95fb-659836735fab
+  DisplayName: Pagination
+  CheckSum: 7a4f1d989a35932915c35cabe3f8cecba257515a1bb66bf65232cdd46058f6ec
+  IsDeleted: false
+- RecordId: 981e37e3-9f8a-45d4-bfa6-eb57811d8ac2
+  DisplayName: Languages Dropdown
+  CheckSum: 0bbef9dd5b8ce14150a2bc0822ebe1f81931beae849ad4e9b75f60872e8a4bc3
+  IsDeleted: false
+- RecordId: aad45e1a-8615-4e06-a0ea-59ba4cce3e8b
+  DisplayName: Footer
+  CheckSum: 58ba691e9e20fcca002fb59482662ea1c7e10b13d426d1654190f5766c8d24c3
+  IsDeleted: false
+- RecordId: aed749ca-af5e-40eb-8afa-a6757c2840c3
+  DisplayName: Search Results
+  CheckSum: b645a1f333f1d1a178aa5a63e0b7112c4d1c361be1c3b97f5f8394b804f6122f
+  IsDeleted: false
+- RecordId: fc2c88e8-1a3c-49fe-9ac6-fda1ea2f54d8
+  DisplayName: Pages Breadcrumb
+  CheckSum: 385eaedd9e99ab3531c9c4eba18b36fe0c7cbc50467fc6f6fd01d13e5afb7250
+  IsDeleted: false
+annotation:
+- RecordId: 01302c13-90b6-f111-aaac-6045bd40ec28
+  DisplayName: Wooden-letters-in-a-blue-background.jpg
+  CheckSum: bb24ea5872d22072e2f1a3a0581e724520c5d122e924a80a8371f668ec024077
+  IsDeleted: false
+- RecordId: 0131af65-d4bb-f111-aaaf-6045bd40ec77
+  DisplayName: Two-people-collaborating-over-books.jpg
+  CheckSum: 06be17778fab96d6a1a5c93e2290d461f1ed4f9a6ec32e74c9eafe45aa7f497e
+  IsDeleted: false
+- RecordId: 08a4b9f3-29c0-f111-aaaf-6045bd40ec28
+  DisplayName: Policies-4.jpg
+  CheckSum: 450e9867427149246c1bc87ede730933829b333b005d41c05d7e4fc9fa5e0b09
+  IsDeleted: false
+- RecordId: 175d5ebe-79b6-f111-aaac-6045bd40ec77
+  DisplayName: Schoolhouse-with-solid-fill.png
+  CheckSum: 9808ac8f926b0f16f3605042e31f02882b2381efa90d2a3bebfda70fec6aaef4
+  IsDeleted: false
+- RecordId: 182853f8-2ac0-f111-aaaf-6045bd40e647
+  DisplayName: portalbasictheme.css
+  CheckSum: 390a0628eb5235cdcf773c21151c4d333a45fb0c5258c7c7397b9c098c771747
+  IsDeleted: false
+- RecordId: 1b5682d5-78b6-f111-aaac-6045bd40e492
+  DisplayName: ncs%20logo.png
+  CheckSum: f6212ab3fb9109f04ac265df9c0d825941e68b8f67146a7dd9b7fa6d63805de6
+  IsDeleted: false
+- RecordId: 1c9c8ceb-f6ba-f111-aaaf-6045bd40e647
+  DisplayName: Education-7.jpg
+  CheckSum: 37d0ac18045245ae04cec194a298d459266c490261fb90fd4657c8f3fda3bb61
+  IsDeleted: false
+- RecordId: 1d9c8ceb-f6ba-f111-aaaf-6045bd40e647
+  DisplayName: Education-10.jpg
+  CheckSum: 8a7f4da8503031910129f8499bbfb664e562a0608e7f7c29cc1331b413439c9d
+  IsDeleted: false
+- RecordId: 1e4231cb-27c0-f111-aaaf-6045bd40e647
+  DisplayName: Education.jpg
+  CheckSum: 1495d9fd0f0768662d657f788a6344e688750376e570fdada405c16d22721617
+  IsDeleted: false
+- RecordId: 1f4231cb-27c0-f111-aaaf-6045bd40e647
+  DisplayName: Education-2.jpg
+  CheckSum: 8812accfadbe5f19b196240ec7b08cc41c86df80605cf289ddab755eddeefdcd
+  IsDeleted: false
+- RecordId: 227a3460-00bc-f111-aaaf-6045bd40e492
+  DisplayName: Education.jpg
+  CheckSum: 7f8d487166497676e18f65184b38dc25ffeb396f29fdef97556e3e49f61a0390
+  IsDeleted: false
+- RecordId: 2d8ded70-2abb-f111-aaaf-6045bd40ec28
+  DisplayName: College-2.jpg
+  CheckSum: 68c57a2a5ecff72ef27a1572f00a7112ba02086bb3aca69a533a8ac9ad0551b3
+  IsDeleted: false
+- RecordId: 2e8ded70-2abb-f111-aaaf-6045bd40ec28
+  DisplayName: College-4.jpg
+  CheckSum: 2095573e58c774355cac22c27e1758090273681f59bd98e2ba74225f883bd954
+  IsDeleted: false
+- RecordId: 30eb5ac4-fdbb-f111-aaaf-6045bd40e492
+  DisplayName: University-4.jpg
+  CheckSum: 4c2f95dfba89a4bdc5210c9587e7f4f1221fcc1eb7ced75878f31a1d74abdd37
+  IsDeleted: false
+- RecordId: 31eb5ac4-fdbb-f111-aaaf-6045bd40e492
+  DisplayName: University-3.jpg
+  CheckSum: d9d75fc036bc4f85240bc3945c86a0b8e2d34688ba09aa147c3dcc369e867a71
+  IsDeleted: false
+- RecordId: 33ea3ce5-f6ba-f111-aaaf-6045bd40ec28
+  DisplayName: Education-8.jpg
+  CheckSum: 588838bd5a1f6ba77bacef6de8f0d980e443575ea7be9270a6a54d113e23c88a
+  IsDeleted: false
+- RecordId: 45ed8b0d-27c0-f111-aaaf-6045bd40ec77
+  DisplayName: Campus-3.jpg
+  CheckSum: 891ae5857bcf6d878d7b78dd0b4a9a36d2fbf468987a99d6b547236722a7d8ef
+  IsDeleted: false
+- RecordId: 4aed8b0d-27c0-f111-aaaf-6045bd40ec77
+  DisplayName: Campus.jpg
+  CheckSum: 277a4a7c714753825675fde958e75a47532be6204f07281b5b5227bb25a9a1ce
+  IsDeleted: false
+- RecordId: 5136d620-0abb-f111-aaaf-6045bd40e492
+  DisplayName: Closeup-of-adult-hands-writing.jpg
+  CheckSum: d7a83c5b44362010ff96f03a79e409b369b77bf55076e118cbb89692759f22ef
+  IsDeleted: false
+- RecordId: 58506b98-07bb-f111-aaaf-6045bd40ec77
+  DisplayName: Woman-studying-in-library.jpg
+  CheckSum: 8045b09dcc70e62d65c6287b212ad6169a862b0234d6487c68afe0fdfaec39fa
+  IsDeleted: false
+- RecordId: 590b5c1a-2926-f111-8342-6045bd3edaeb
+  DisplayName: submitreqest-authnew.jpg
+  CheckSum: 973c2c942b37a38ceecc143f10c8046b88b126c251f0f3d1172e9b2edb36cdf4
+  IsDeleted: false
+- RecordId: 6464d2f1-09bb-f111-aaaf-6045bd40ec77
+  DisplayName: Formulas-on-a-background.jpg
+  CheckSum: 107d7093276f3fddca5a92bc149aa2632e51f67957d1774c3505225b724dc8b1
+  IsDeleted: false
+- RecordId: 64ab8884-d4bb-f111-aaaf-6045bd40e492
+  DisplayName: People-in-class.jpg
+  CheckSum: 58107d520c0d289318d77972d98d0a7160934fbc9b4875adf63b65eaf0abd705
+  IsDeleted: false
+- RecordId: 64c77a8e-9913-f111-8406-6045bd3edbaf
+  DisplayName: unswcollege-logo.jpg
+  CheckSum: 67e892ad682ddffe8c550665aa55d70e1760b62d0222873a5de3b0b3d1311750
+  IsDeleted: false
+- RecordId: 65b652d4-9913-f111-8406-6045bd3edaeb
+  DisplayName: unswcollege-logo.jpg
+  CheckSum: 75525e6b42ad54c50986076455c2816da103351e8010f4234c02bd07cc5bbc48
+  IsDeleted: false
+- RecordId: 6a67aeea-6e13-f111-8406-6045bd3edaeb
+  DisplayName: Logo-sm-64.png
+  CheckSum: 5a00aee404eb1adef6c69df2fd5508c78f62e6d91d1666dd611b4a1884fa90fa
+  IsDeleted: false
+- RecordId: 6ae874cd-d9ba-f111-aaaf-6045bd40ec77
+  DisplayName: University-2.jpg
+  CheckSum: a3109f49048440630f2ba6443123cc3956709523be4dac58714cf55ad1216b0f
+  IsDeleted: false
+- RecordId: 6c67aeea-6e13-f111-8406-6045bd3edaeb
+  DisplayName: Cat-PC.png
+  CheckSum: 6ee5bb7ceefc56970767495d93b3bbae07fe31023cd0b858d7087340f50a0877
+  IsDeleted: false
+- RecordId: 6ce1ea5a-0abb-f111-aaaf-6045bd40e492
+  DisplayName: Scientist-looking-into-a-microscope-in-a-research-lab.jpg
+  CheckSum: f5a0c19c0287073dd1848a4b77c09815756741e24ac4d6679161ab5ca46576d0
+  IsDeleted: false
+- RecordId: 6d70a10e-80c0-f111-aaaf-6045bd40e492
+  DisplayName: Aerial-view-of-the-University-of-Arizona.jpg
+  CheckSum: cdaac9a1cbdec6421947bbb43fc2ff34f1168d1f38d1b3366ab05ab27b4fc1ec
+  IsDeleted: false
+- RecordId: 6ea96217-cfba-f111-aaaf-6045bd40e647
+  DisplayName: Person-standing-with-microphone.jpg
+  CheckSum: 5180e0f48a30675955807bc550279e174b7e3f7ba51c029e2788910944031ffb
+  IsDeleted: false
+- RecordId: 6fe874cd-d9ba-f111-aaaf-6045bd40ec77
+  DisplayName: University-3.jpg
+  CheckSum: 4da20d235eb66741f64225a32354a5f5148c76ed88fd299c882b0f472ea61110
+  IsDeleted: false
+- RecordId: 77688209-ffbb-f111-aaaf-6045bd40e647
+  DisplayName: Contact-3.jpg
+  CheckSum: a99a9bbf8f284ed422b2885fba2f990fbef9a7a1d9a5c6bf29dae5a1fd654ba4
+  IsDeleted: false
+- RecordId: 776e4e06-ffbb-f111-aaaf-6045bd40ec77
+  DisplayName: Contact-2.jpg
+  CheckSum: ab570e754d45ac43b74b39413ef1c8e820abc18ad151895cb9786f771818e63a
+  IsDeleted: false
+- RecordId: 78688209-ffbb-f111-aaaf-6045bd40e647
+  DisplayName: Contact.jpg
+  CheckSum: 5179894e84e75675bc514ae6b7b878d7506f66718051f34bf7d90e6b34ebf18d
+  IsDeleted: false
+- RecordId: 7dcffd69-ff24-f111-8341-6045bd3edafe
+  DisplayName: submitrequest.jpg
+  CheckSum: 93dc80c7404d3448a8ca8f2b4091bbbf7b8c0b57c2c997142d7c53f57b1c17f5
+  IsDeleted: false
+- RecordId: 7fdf547f-07bb-f111-aaaf-6045bd40ec28
+  DisplayName: Empty-classroom.jpg
+  CheckSum: 68ad64ead382776f9b551171958135e91d2f0220a7176c05830d691e3f8b0993
+  IsDeleted: false
+- RecordId: 8279689f-b0bb-f111-aaaf-6045bd40e492
+  DisplayName: school-flag-solid.png
+  CheckSum: 5e5b855bb9ed94111d9504330e3f00615a35e7a4ce5f20d2cb397b7d2e6456dc
+  IsDeleted: false
+- RecordId: 843d5514-d724-f111-8341-6045bd3edbaf
+  DisplayName: unswenquiry.css
+  CheckSum: 9c6dadc0407b8a1673542a9e06d02f5ced83be9295f4f4ca7a0515891d5488b5
+  IsDeleted: false
+- RecordId: 8f116aef-6e13-f111-8406-6045bd3edbaf
+  DisplayName: bootstrap.min.css
+  CheckSum: fbf18327282a139754423cab2474c93f397a30c83321fd4b4205bf90fa70fc77
+  IsDeleted: false
+- RecordId: 8fe5594b-90b6-f111-aaac-6045bd40ec28
+  DisplayName: White-letters-illustrated-in-3D.jpg
+  CheckSum: 26610571e378443337b6f2d2db3443fcaf9c74c2efea65ae7aaf77519e051ee6
+  IsDeleted: false
+- RecordId: 93442bc4-fdbb-f111-aaaf-6045bd40ebb9
+  DisplayName: University.jpg
+  CheckSum: 0c42a83d0c23c9e7fef30a0dde078e5c577fcff526a0932adbcefa7763c24ef3
+  IsDeleted: false
+- RecordId: 943974e1-ceba-f111-aaaf-6045bd40ec77
+  DisplayName: Person-on-busy-street.jpg
+  CheckSum: a78fc406b223ccb18106eba9fa7f1a090b725bcccce2a8766c20b7b9e39cca4e
+  IsDeleted: false
+- RecordId: 94b0ae5d-06bb-f111-aaaf-6045bd40ec28
+  DisplayName: 3D-graph-graphic.jpg
+  CheckSum: ca838dd35d79dc4c657e90b075830853a20f3773a8403231e3b899fc4abdd21d
+  IsDeleted: false
+- RecordId: 99d4c5cd-d9ba-f111-aaaf-6045bd40e492
+  DisplayName: University.jpg
+  CheckSum: 01c39fefae618d7511aa46a0ac34d23529495ae719165505545905d9c14c13e7
+  IsDeleted: false
+- RecordId: 9d942df9-ce24-f111-8342-6045bd3edaf3
+  DisplayName: unswfooter.css
+  CheckSum: 3c9c33c4c62f9d7e4593e3dbbe4a61ebf6fe04d025c2dea001b902f0353e1bea
+  IsDeleted: false
+- RecordId: 9dda0ee1-7cb6-f111-aaac-6045bd40e492
+  DisplayName: ncs-logo.png
+  CheckSum: 820528be4ad3421fa0c529a4a3b6e8f564346b1997742dd6e801d0684e17f096
+  IsDeleted: false
+- RecordId: 9edce212-27c0-f111-aaaf-6045bd40e492
+  DisplayName: Campus-2.jpg
+  CheckSum: f7dd2c9b44f37fd5925480ede860d524dfb2bd4c07dc464bfe15c8168bb69e23
+  IsDeleted: false
+- RecordId: a0405bd9-92b6-f111-aaac-6045bd40e647
+  DisplayName: Three-neatly-stacked-books.jpg
+  CheckSum: 17183dc614e3ba8f91613b9d3e58100191862f2a20019d13fd73e7af72b4b1c6
+  IsDeleted: false
+- RecordId: a397ee70-2abb-f111-aaaf-6045bd40e647
+  DisplayName: College-5.jpg
+  CheckSum: 4a7bea911afb03b974d956ffe721a4bacb9f03835e24d695ed27493ee7cc73f8
+  IsDeleted: false
+- RecordId: a497ee70-2abb-f111-aaaf-6045bd40e647
+  DisplayName: College.jpg
+  CheckSum: 4c4178d4ea9e8b31fe3e9afa25c81a6eb6aaa4d1f39b74666aac27c2241b8c8b
+  IsDeleted: false
+- RecordId: a7291c62-27c0-f111-aaaf-6045bd40ec77
+  DisplayName: Activities-3.jpg
+  CheckSum: 60883eed12934e74f6ad7243f18af874f06e7b1912e13460ba7ac821cdcfceea
+  IsDeleted: false
+- RecordId: ac291c62-27c0-f111-aaaf-6045bd40ec77
+  DisplayName: Activities-2.jpg
+  CheckSum: e7036b51bd0ba588ec331a5c25bcc99f0e78ae9ba46d00cdd74b7093becacf16
+  IsDeleted: false
+- RecordId: ad97ee70-2abb-f111-aaaf-6045bd40e647
+  DisplayName: College-6.jpg
+  CheckSum: 04de1b7fdfbfc2c3cd65191465fc5d02f5018fb64da2dd8ead4cff204b96fe11
+  IsDeleted: false
+- RecordId: aed3e51a-d1ba-f111-aaaf-6045bd40e647
+  DisplayName: ncs_edu_homebar.jpg
+  CheckSum: 61c700e126df20f147dc8c9e88cab22c1cb27351514a2b50bc1e883f16d2bc19
+  IsDeleted: false
+- RecordId: af9ed6e5-a013-f111-8406-6045bd3edaeb
+  DisplayName: unswcollege-logo.jpg
+  CheckSum: 5efd4684151f57a95e2fdc0930f5f3b08893b97fcf4da0581622f46e0d816bd9
+  IsDeleted: false
+- RecordId: b0f6dc37-93b6-f111-aaac-6045bd40e647
+  DisplayName: Books-on-an-armchair.jpg
+  CheckSum: 29d4f49ac43287950c824115130a4b9faf63e9f83e2ef0ed44ff5eaf56a0e564
+  IsDeleted: false
+- RecordId: b1d1afc5-fdbb-f111-aaaf-6045bd40ec28
+  DisplayName: University-6.jpg
+  CheckSum: 96c2512935a6bede551fa6cfddd34b797fce6f89c8423bffa3af11f81de67999
+  IsDeleted: false
+- RecordId: b4f6fc70-2abb-f111-aaaf-6045bd40ec77
+  DisplayName: College-3.jpg
+  CheckSum: 951614b183a9a4c0549875c42ecc6adea3ca024d15d310e5bc15207773820ef7
+  IsDeleted: false
+- RecordId: b5a4f5ca-27c0-f111-aaaf-6045bd40ec28
+  DisplayName: Education-3.jpg
+  CheckSum: 2d5446e0a5343625c2cfd4ed2e9e48f0614a31157cb803597a2b5eaca5d44bb1
+  IsDeleted: false
+- RecordId: b92665dd-e1ba-f111-aaaf-6045bd40e492
+  DisplayName: theme.css
+  CheckSum: 8743c4d85434407c3e9131b7c28e3d7d21aae99e71e07a0e36642aa41bd93666
+  IsDeleted: false
+- RecordId: b94347a9-2626-f111-8342-6045bd3edaeb
+  DisplayName: college-homepage.jpg
+  CheckSum: 3552bcd11d73d29b2a8f43447206bd649cad165969d4b855555ef94b0e8221ad
+  IsDeleted: false
+- RecordId: c2f12062-27c0-f111-aaaf-6045bd40ec28
+  DisplayName: Activities.jpg
+  CheckSum: f2def15a7154f0a0599d114a1e6104236aab98c73ca6cc4ede9d0dadaf79b1e4
+  IsDeleted: false
+- RecordId: c8849feb-f6ba-f111-aaaf-6045bd40e492
+  DisplayName: Education-6.jpg
+  CheckSum: 03a98777abf04034c6250ca2220c15b6b39890b98ba297e241954fcfe5b638a0
+  IsDeleted: false
+- RecordId: ce9b141b-c916-f111-8341-6045bd3edaeb
+  DisplayName: PWAManifest.json
+  CheckSum: 08c8d4041635f75fdb602eac5cac69fab9cebfb0eeec1a047fd90778ffc8eb25
+  IsDeleted: false
+- RecordId: d096eff8-2ac0-f111-aaaf-6045bd40ec28
+  DisplayName: BLUE%20(1)
+  CheckSum: 7cfc2e54a420e675bef280da81a1721febf674522011eb022c87ef3be692e7b6
+  IsDeleted: false
+- RecordId: d2555ceb-9813-f111-8406-6045bd3edaeb
+  DisplayName: unswcollege-logo.jpg
+  CheckSum: d0a98494a86580b8d2dfc61bef92d1b59ec73862d00f64e9d7f91d34fe052fba
+  IsDeleted: false
+- RecordId: d5418dcd-d9ba-f111-aaaf-6045bd40ec28
+  DisplayName: University-4.jpg
+  CheckSum: 3675d130b81423bc1e5f7bb2e4ace82152570ab4585b36571d1dd105cb30ff55
+  IsDeleted: false
+- RecordId: d63ca494-8cb6-f111-aaac-6045bd40ec28
+  DisplayName: ncs-australia-logo.png
+  CheckSum: 1e86d0844260a5f8c746f34bebc34b26bc222e2b67e10496e4ecf2032dd4f14f
+  IsDeleted: false
+- RecordId: d678801e-a4bb-f111-aaaf-6045bd40ec77
+  DisplayName: Stack-of-files.jpg
+  CheckSum: 2c084ecfc9837f34ab4737be5471b06d5d93b1c2365e4ecc34570ff6c40e54ab
+  IsDeleted: false
+- RecordId: e3be2128-86b6-f111-aaac-6045bd40ec77
+  DisplayName: ORANGE%20(1)
+  CheckSum: d09761e037b33e2ec16b8809fed1e188d3d4dc66c5f238a4653836bd872f416f
+  IsDeleted: false
+- RecordId: e40cbe30-d4bb-f111-aaaf-6045bd40e492
+  DisplayName: Students-sitting-outdoors.jpg
+  CheckSum: 476e49c700a282851043930aafd0b143392c8caac2002a657972b9eb14f2a6fd
+  IsDeleted: false
+- RecordId: e547e3cc-d9ba-f111-aaaf-6045bd40e647
+  DisplayName: University-5.jpg
+  CheckSum: c508c48e030e0ba4963bf5ce17aad2a867b5862de96bdc7ddf864d9bb83cd5ae
+  IsDeleted: false
+- RecordId: e647e3cc-d9ba-f111-aaaf-6045bd40e647
+  DisplayName: University-6.jpg
+  CheckSum: af6aee3305c4c86428e8906d4437803db1089fea7c6404553aaf86fe3aeaf22f
+  IsDeleted: false
+- RecordId: e6d8a0eb-f6ba-f111-aaaf-6045bd40ec77
+  DisplayName: Education-9.jpg
+  CheckSum: c5a9e006eeb7fe9e471d04b21d3af699a13f25bd712226af6844639727bd7b98
+  IsDeleted: false
+- RecordId: ed143edc-9dbb-f111-aaaf-6045bd40e647
+  DisplayName: Empty-classroom-2.jpg
+  CheckSum: 8fb5a044957f530d325e6765e6cdf760e7cb97e1700272d7569a7653c1ba301a
+  IsDeleted: false
+- RecordId: eef10acd-db24-f111-8341-6045bd3edafe
+  DisplayName: unsw-intake-hero.jpg
+  CheckSum: 7606649edbd833ed19c1451efdc0ee3f4559133c8e0938520368c5b2edce0b1e
+  IsDeleted: false
+- RecordId: f21dc2c4-fdbb-f111-aaaf-6045bd40e647
+  DisplayName: University-7.jpg
+  CheckSum: 40ea729d3d97fd13933293b399d7f4d086aecd6002a0e9596b171d05c9644f97
+  IsDeleted: false
+- RecordId: f31dc2c4-fdbb-f111-aaaf-6045bd40e647
+  DisplayName: University-2.jpg
+  CheckSum: 13071f34f6c4923f95eb6c307ede7a58ea3ec49f7cd7ee1097afc86560907efc
+  IsDeleted: false
+- RecordId: f81dc2c4-fdbb-f111-aaaf-6045bd40e647
+  DisplayName: University-5.jpg
+  CheckSum: 7a638ca6becd8f71d5293b518913b66b7b4b1062475e96d99886ca91d53386c4
+  IsDeleted: false
+- RecordId: fe528ef6-29c0-f111-aaaf-6045bd40ec77
+  DisplayName: Policies-5.jpg
+  CheckSum: 61766ac1b820cdb864c3e26fe649a854b42317e57f17b1bb5a95b24130614ff9
+  IsDeleted: false
+- RecordId: ff528ef6-29c0-f111-aaaf-6045bd40ec77
+  DisplayName: Policies-3.jpg
+  CheckSum: 64485bce31cb5aa6f4087e4e60d304ae114116119cdf3e9f525261c6e010cf23
+  IsDeleted: false
+mspp_uxcomponent:
+- RecordId: 10080451-4bbc-4195-a0c3-befe18c4b7b6
+  DisplayName: 10080451-4bbc-4195-a0c3-befe18c4b7b6
+  CheckSum: 432d0e989b730e55277a805fb00f11e85f54956c7a34ccd8784f2d2d9a20c755
+  IsDeleted: false
+- RecordId: 146a0bbb-ccd5-4f92-b023-2372928895a7
+  DisplayName: 146a0bbb-ccd5-4f92-b023-2372928895a7
+  CheckSum: 7d5ff00b7e5675169e31a570a12e409e9e9a9a5bbd85e7e43c2e0c62c101d0fb
+  IsDeleted: false
+- RecordId: 6f4f3501-a526-410c-b361-6c8c17bddbce
+  DisplayName: 6f4f3501-a526-410c-b361-6c8c17bddbce
+  CheckSum: 06f9e697e02121ddabcbaa72daf25b8a298752dc5def7c080b2ff1df6a9ceb28
+  IsDeleted: false
+- RecordId: a5394c51-ae79-4a3d-ab46-a7c5b5fd147e
+  DisplayName: a5394c51-ae79-4a3d-ab46-a7c5b5fd147e
+  CheckSum: b2fd8b43f829ebcf67b123a63a5714614873b7dca07ef6bc90d2f3671a6e399d
+  IsDeleted: false

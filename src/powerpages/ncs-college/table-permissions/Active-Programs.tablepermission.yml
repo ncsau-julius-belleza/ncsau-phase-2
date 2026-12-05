@@ -1,0 +1,18 @@
+adx_accountrelationship: 
+adx_append: false
+adx_appendto: false
+adx_contactrelationship: 
+adx_create: false
+adx_delete: false
+adx_entitylogicalname: ncsau_program
+adx_entityname: Active Programs
+adx_entitypermission_webrole:
+- 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+- e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+- f2dcdd69-a759-4f04-845a-93ad0bb98aee
+adx_entitypermissionid: 4eeb0211-c701-40c3-893f-a22c79b6336f
+adx_parententitypermission: 
+adx_parentrelationship: 
+adx_read: true
+adx_scope: 756150000
+adx_write: false

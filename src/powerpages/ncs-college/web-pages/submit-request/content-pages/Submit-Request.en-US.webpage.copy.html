@@ -1,0 +1,356 @@
+<style>
+  .unsw-request-page {
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0 0 56px 0;
+  }
+
+  /* Full-width hero image */
+  .unsw-request-page .unsw-request-hero {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .unsw-request-page .unsw-request-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('submitreqest-authnew.jpg') center center / cover no-repeat;
+    filter: brightness(1.18);
+    transform: scale(1.02);
+  }
+
+  .unsw-request-page .unsw-request-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.40) 0%,
+      rgba(0, 0, 0, 0.22) 45%,
+      rgba(0, 0, 0, 0.12) 100%
+    );
+  }
+
+  .unsw-request-page .unsw-request-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .unsw-request-page .unsw-request-copy {
+    max-width: 700px;
+  }
+
+  .unsw-request-page .unsw-request-kicker {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 209, 0, 0.22);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .unsw-request-page .unsw-request-title {
+    margin: 0 0 14px 0;
+    color: #ffffff;
+    font-size: 50px;
+    line-height: 1.06;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-shadow: 0 3px 14px rgba(0,0,0,0.18);
+  }
+
+  .unsw-request-page .unsw-request-subtitle {
+    margin: 0;
+    max-width: 700px;
+    color: rgba(255,255,255,0.96);
+    font-size: 17px;
+    line-height: 1.7;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.16);
+  }
+
+  /* Form overlaps banner */
+  .unsw-request-page .unsw-request-form-wrap {
+    position: relative;
+    z-index: 3;
+    margin-top: -82px;
+  }
+
+  .unsw-request-page .unsw-request-form-wrap .container {
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+
+  .unsw-request-page .unsw-request-form-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e7e7e7;
+    border-radius: 14px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.10);
+    padding: 30px 32px 28px 32px;
+    overflow: hidden;
+  }
+
+  .unsw-request-page .unsw-request-form-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 7px;
+    background: linear-gradient(90deg, #FFD100 0%, #FFE36A 50%, #FFD100 100%);
+  }
+
+  .unsw-request-page .unsw-form-intro {
+    position: relative;
+    margin-bottom: 14px;
+    padding-left: 18px;
+  }
+
+  .unsw-request-page .unsw-form-intro::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 4px;
+    width: 6px;
+    height: 44px;
+    border-radius: 6px;
+    background: #FFD100;
+  }
+
+  .unsw-request-page .unsw-form-section-heading {
+    margin: 0 0 5px 0;
+    font-size: 22px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #1f1f1f;
+  }
+
+  .unsw-request-page .unsw-form-section-subtitle {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #5c5c5c;
+  }
+
+  .unsw-request-page .entityform,
+  .unsw-request-page .crmEntityFormView {
+    background: transparent !important;
+  }
+
+  .unsw-request-page .entityform h2,
+  .unsw-request-page .entityform h3,
+  .unsw-request-page .entityform legend,
+  .unsw-request-page .entityform .tab-title,
+  .unsw-request-page .entityform .section-title,
+  .unsw-request-page .crmEntityFormView h2,
+  .unsw-request-page .crmEntityFormView h3,
+  .unsw-request-page .crmEntityFormView legend,
+  .unsw-request-page .crmEntityFormView .tab-title,
+  .unsw-request-page .crmEntityFormView .section-title {
+    margin-top: 10px !important;
+    margin-bottom: 12px !important;
+    font-size: 22px !important;
+    line-height: 1.3 !important;
+    font-weight: 700 !important;
+    color: #1f1f1f !important;
+    border-bottom: none !important;
+  }
+
+  .unsw-request-page .entityform .form-group,
+  .unsw-request-page .entityform .cell,
+  .unsw-request-page .crmEntityFormView .form-group,
+  .unsw-request-page .crmEntityFormView .cell {
+    margin-bottom: 12px !important;
+  }
+
+  .unsw-request-page .entityform label,
+  .unsw-request-page .entityform .control-label,
+  .unsw-request-page .crmEntityFormView label,
+  .unsw-request-page .crmEntityFormView .control-label {
+    display: inline-block !important;
+    margin-bottom: 6px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #2b2b2b !important;
+  }
+
+  .unsw-request-page .entityform input[type="text"],
+  .unsw-request-page .entityform input[type="email"],
+  .unsw-request-page .entityform input[type="tel"],
+  .unsw-request-page .entityform input[type="number"],
+  .unsw-request-page .entityform input[type="date"],
+  .unsw-request-page .entityform select,
+  .unsw-request-page .entityform textarea,
+  .unsw-request-page .entityform .form-control,
+  .unsw-request-page .crmEntityFormView input[type="text"],
+  .unsw-request-page .crmEntityFormView input[type="email"],
+  .unsw-request-page .crmEntityFormView input[type="tel"],
+  .unsw-request-page .crmEntityFormView input[type="number"],
+  .unsw-request-page .crmEntityFormView input[type="date"],
+  .unsw-request-page .crmEntityFormView select,
+  .unsw-request-page .crmEntityFormView textarea,
+  .unsw-request-page .crmEntityFormView .form-control {
+    width: 100% !important;
+    min-height: 40px !important;
+    padding: 7px 12px !important;
+    border: 1px solid #d3d7dc !important;
+    border-radius: 6px !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    font-size: 14px !important;
+    color: #1f1f1f !important;
+  }
+
+  .unsw-request-page .entityform textarea,
+  .unsw-request-page .crmEntityFormView textarea {
+    min-height: 78px !important;
+    resize: vertical !important;
+  }
+
+  .unsw-request-page .entityform input:focus,
+  .unsw-request-page .entityform select:focus,
+  .unsw-request-page .entityform textarea:focus,
+  .unsw-request-page .entityform .form-control:focus,
+  .unsw-request-page .crmEntityFormView input:focus,
+  .unsw-request-page .crmEntityFormView select:focus,
+  .unsw-request-page .crmEntityFormView textarea:focus,
+  .unsw-request-page .crmEntityFormView .form-control:focus {
+    border-color: #FFD100 !important;
+    box-shadow: 0 0 0 3px rgba(255, 209, 0, 0.16) !important;
+    outline: none !important;
+  }
+
+  .unsw-request-page .entityform .required,
+  .unsw-request-page .entityform .text-danger,
+  .unsw-request-page .crmEntityFormView .required,
+  .unsw-request-page .crmEntityFormView .text-danger {
+    color: #c62828 !important;
+  }
+
+  .unsw-request-page .entityform .actions,
+  .unsw-request-page .entityform .form-action-container,
+  .unsw-request-page .crmEntityFormView .actions,
+  .unsw-request-page .crmEntityFormView .form-action-container {
+    margin-top: 16px !important;
+    padding-top: 14px !important;
+    border-top: 1px solid #ececec !important;
+  }
+
+  .unsw-request-page .entityform .btn,
+  .unsw-request-page .entityform .btn-primary,
+  .unsw-request-page .entityform input[type="submit"],
+  .unsw-request-page .entityform button[type="submit"],
+  .unsw-request-page .crmEntityFormView .btn,
+  .unsw-request-page .crmEntityFormView .btn-primary,
+  .unsw-request-page .crmEntityFormView input[type="submit"],
+  .unsw-request-page .crmEntityFormView button[type="submit"] {
+    background: #FFD100 !important;
+    border: 1px solid #FFD100 !important;
+    color: #1f1f1f !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    padding: 10px 22px !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+  }
+
+  .unsw-request-page .entityform .btn:hover,
+  .unsw-request-page .entityform .btn-primary:hover,
+  .unsw-request-page .entityform input[type="submit"]:hover,
+  .unsw-request-page .entityform button[type="submit"]:hover,
+  .unsw-request-page .crmEntityFormView .btn:hover,
+  .unsw-request-page .crmEntityFormView .btn-primary:hover,
+  .unsw-request-page .crmEntityFormView input[type="submit"]:hover,
+  .unsw-request-page .crmEntityFormView button[type="submit"]:hover {
+    background: #E6BC00 !important;
+    border-color: #E6BC00 !important;
+    color: #1f1f1f !important;
+  }
+
+  @media (max-width: 767px) {
+    .unsw-request-page .unsw-request-hero {
+      min-height: 420px;
+    }
+
+    .unsw-request-page .unsw-request-title {
+      font-size: 34px;
+    }
+
+    .unsw-request-page .unsw-request-subtitle {
+      font-size: 14px;
+    }
+
+    .unsw-request-page .unsw-request-form-wrap {
+      margin-top: -48px;
+    }
+
+    .unsw-request-page .unsw-request-form-card {
+      padding: 22px 18px;
+    }
+  }
+</style>
+
+<div class="unsw-request-page">
+  <section class="unsw-request-hero">
+    <div class="unsw-request-hero-content">
+      <div class="unsw-request-copy">
+        <div class="unsw-request-kicker">Student Support</div>
+        <h1 class="unsw-request-title">Submit an Enquiry or Request</h1>
+        <p class="unsw-request-subtitle">
+          Let us know what you need help with. Share a few details below and our team will review your request and get back to you as soon as possible.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="unsw-request-form-wrap">
+    <div class="container">
+      <div class="unsw-request-form-card">
+        <div class="unsw-form-intro">
+          <h2 class="unsw-form-section-heading">Request details</h2>
+          <p class="unsw-form-section-subtitle">You may wish to submit your request anonymously. Our officers will see only the request details and your contact details will remain anonymous.</p>
+        </div>
+
+        {% entityform name: 'Student Intake' %}
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var headings = document.querySelectorAll(
+      ".unsw-request-page .entityform h2, " +
+      ".unsw-request-page .entityform h3, " +
+      ".unsw-request-page .entityform legend, " +
+      ".unsw-request-page .entityform .section-title, " +
+      ".unsw-request-page .crmEntityFormView h2, " +
+      ".unsw-request-page .crmEntityFormView h3, " +
+      ".unsw-request-page .crmEntityFormView legend, " +
+      ".unsw-request-page .crmEntityFormView .section-title"
+    );
+
+    headings.forEach(function (el) {
+      var text = el.textContent.trim();
+      if (text === "Where can we reach you?") {
+        el.textContent = "Your contact details";
+      }
+    });
+  });
+</script>
+

@@ -1,0 +1,14 @@
+{% comment %}
+  NCS College AI - AI study adviser chat + live student-journey tracking.
+  The widget is served by the agent Container App (nothing is hosted in Power Pages). Its URL is the site setting
+  NCS/AI/WidgetUrl - clear the value to switch the widget off. Included once from the Footer web template, so it loads
+  on every page. Source of truth: ncs-demo/powerpages/ncs-college (scripts/powerpages/Publish-NcsSite.ps1).
+{% endcomment %}
+{% assign ncs_ai_widget = settings['NCS/AI/WidgetUrl'] %}
+{% if ncs_ai_widget and ncs_ai_widget != '' %}
+<style>
+  /* The earlier Copilot Studio bot launcher is replaced by NCS College AI. */
+  .pva-floating-style { display: none !important; }
+</style>
+<script src="{{ ncs_ai_widget | escape }}" async></script>
+{% endif %}

@@ -1,0 +1,89 @@
+<div data-component-theme="portalThemeColor1" class="row sectionBlockLayout sec-1" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto; background: #f5f8fa; border-bottom: 2px solid #e3e8ee;">
+  <div class="container" style="display: flex; flex-wrap: wrap; width: 100%;">
+    <div class="col-md-12 columnBlockLayout" style="flex-grow: 1; display: flex; flex-direction: column; padding: 32px 24px 24px 24px; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin: 30px 0; min-height: 120px;">
+      <h1 style="font-size: 2.5em; font-weight: 700; color: #1a365d; margin-bottom: 12px; letter-spacing: 0.5px;">Find an Agent</h1>
+      <p style="font-size: 1.25em; color: #3a506b; margin-bottom: 0;">Authorised education agents can help you choose a program, prepare your application and understand visa requirements in your own language.</p> 
+    </div>
+  </div>
+</div>
+
+<div class="row sectionBlockLayout" style="display: flex; flex-wrap: wrap; min-height: auto; background: #eaf0f6; padding: 24px 0;">
+  <div class="container" style="display: flex; flex-wrap: wrap;">
+      <div class="col-md-4 columnBlockLayout" style="flex-grow: 1; display: flex; flex-direction: column; margin: 30px 0; min-height: 220px;">
+        <p><em>The agent directory is placeholder content in this demonstration site.</em></p>
+      </div>
+  </div>
+</div>
+
+
+<!-- Example Link -->
+<a href="javascript:void(0);"
+   class="open-program-modal"
+   data-id="e6fc8d56-1234-5678-9012-abcdef123456"
+   data-name="Bachelor of Information Technology"
+   data-school="School of Technology"
+   data-intake="02 November 2027"
+   data-duration="3 Years"
+   data-mode="Full-time">
+    View Details
+</a>
+
+<!-- Modal -->
+<div class="modal fade" id="programModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h4ype="hidden" id="programId">
+
+                <div class="row mb-2">
+                    <div class="col-md-4"><strong>Program Name</strong></div>
+                    <div class="col-md-8" id="programName"></div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-md-4"><strong>School</strong></div>
+                    <div class="col-md-8" id="programSchool"></div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-md-4"><strong>Next Intake</strong></div>
+                    <div class="col-md-8" id="programIntake"></div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-md-4"><strong>Duration</strong></div>
+                    <div class="col-md-8" id="programDuration"></div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-md-4"><strong>Mode of Study</strong></div>
+                    <div class="col-md-8" id="programMode"></div>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+$(document).on("click", ".open-program-modal", function () {
+
+    $("#programId").val($(this).data("id"));
+    $("#programName").text($(this).data("name"));
+    $("#programSchool").text($(this).data("school"));
+    $("#programIntake").text($(this).data("intake"));
+    $("#programDuration").text($(this).data("duration"));
+    $("#programMode").text($(this).data("mode"));
+
+    $("#programModal").modal("show");
+});
+</script>
+``

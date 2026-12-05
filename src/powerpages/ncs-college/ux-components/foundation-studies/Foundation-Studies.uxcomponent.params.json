@@ -1,0 +1,94 @@
+{
+  "layout": {
+    "id": "layout3",
+    "options": {
+      "rearrangeEnabled": {
+        "image": true,
+        "title": true,
+        "description": true,
+        "button": true,
+        "textHyperlink": true,
+        "customText1": true,
+        "customText2": true
+      },
+      "hidden": {
+        "image": false,
+        "title": false,
+        "description": false,
+        "button": false,
+        "textHyperlink": true,
+        "customText1": false,
+        "customText2": true
+      },
+      "index": {
+        "image": 0,
+        "customText1": 1,
+        "title": 2,
+        "description": 3,
+        "button": 4,
+        "textHyperlink": 5,
+        "customText2": 6
+      },
+      "searchEnabled": false,
+      "buttonLinkAdjacent": false
+    },
+    "configurations": {
+      "gallery": {
+        "type": "grid",
+        "overflow": "scroll",
+        "cards": {
+          "elements": {
+            "button": {
+              "openInNewTab": false,
+              "appearance": "primary"
+            },
+            "textHyperlink": {
+              "openInNewTab": false,
+              "linkStyle": "underline"
+            },
+            "customText1": {
+              "showColumnName": false
+            },
+            "customText2": "p",
+            "title": "h4",
+            "description": "h5",
+            "image": {
+              "size": "scale_to_fit"
+            }
+          }
+        }
+      }
+    }
+  },
+  "data": {
+    "entityLogicalName": "ncsau_program",
+    "viewId": "2f2134dc-98b6-f111-aaac-6045bd40ec77",
+    "elements": {
+      "image": "ncsau_programimage",
+      "title": "ncsau_name",
+      "description": "ncsau_description",
+      "button": {
+        "label": "Apply",
+        "labelType": "ContentSnippet",
+        "linkType": "Page",
+        "hyperlink": "how-to-apply"
+      },
+      "textHyperlink": {
+        "label": "",
+        "labelType": "",
+        "linkType": "",
+        "hyperlink": ""
+      },
+      "customText1": "ncsau_programcode",
+      "customText2": ""
+    }
+  },
+  "name": "",
+  "style": {
+    "cards": {
+      "root": {
+        "backgroundColor": "color-mix(in oklch, var(--portalThemeColor6), transparent 0%)"
+      }
+    }
+  }
+}

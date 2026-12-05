@@ -1,0 +1,223 @@
+/* Page wrapper */
+.unsw-enquiry-page {
+  background: #f7f7f7;
+}
+
+/* Hero */
+.unsw-enquiry-page .unsw-enquiry-hero {
+  position: relative;
+  padding: 56px 0 48px;
+  background:
+    linear-gradient(rgba(240, 179, 35, 0.88), rgba(240, 179, 35, 0.88)),
+    url("/unsw-enquiry-hero.jpg") center center / cover no-repeat;
+}
+
+.unsw-enquiry-page .unsw-enquiry-hero-inner {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+}
+
+.unsw-enquiry-page .unsw-enquiry-hero-copy {
+  max-width: 760px;
+}
+
+.unsw-enquiry-page .unsw-enquiry-kicker {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #1f1f1f;
+}
+
+.unsw-enquiry-page .unsw-enquiry-title {
+  margin: 0 0 10px 0;
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #1f1f1f;
+}
+
+.unsw-enquiry-page .unsw-enquiry-subtitle {
+  margin: 0;
+  max-width: 680px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #2b2b2b;
+}
+
+/* Form section */
+.unsw-enquiry-page .unsw-enquiry-content {
+  padding: 36px 0 56px;
+}
+
+.unsw-enquiry-page .unsw-form-card {
+  background: #ffffff;
+  max-width: 980px;
+  margin: -36px auto 0;
+  padding: 30px 34px;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Form headings */
+.unsw-enquiry-page .unsw-form-card h2,
+.unsw-enquiry-page .unsw-form-card h3,
+.unsw-enquiry-page .unsw-form-card legend,
+.unsw-enquiry-page .unsw-form-card .tab-title,
+.unsw-enquiry-page .unsw-form-card .section-title {
+  margin-top: 8px;
+  margin-bottom: 22px;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #222222;
+  border-bottom: none;
+}
+
+/* Labels */
+.unsw-enquiry-page .unsw-form-card label,
+.unsw-enquiry-page .unsw-form-card .control-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2b2b2b;
+}
+
+/* Fields */
+.unsw-enquiry-page .unsw-form-card .form-group,
+.unsw-enquiry-page .unsw-form-card .cell {
+  margin-bottom: 18px;
+}
+
+.unsw-enquiry-page .unsw-form-card input[type="text"],
+.unsw-enquiry-page .unsw-form-card input[type="email"],
+.unsw-enquiry-page .unsw-form-card input[type="tel"],
+.unsw-enquiry-page .unsw-form-card input[type="number"],
+.unsw-enquiry-page .unsw-form-card input[type="date"],
+.unsw-enquiry-page .unsw-form-card select,
+.unsw-enquiry-page .unsw-form-card textarea,
+.unsw-enquiry-page .unsw-form-card .form-control {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #cfd4d9;
+  border-radius: 4px;
+  background: #ffffff;
+  box-shadow: none;
+  font-size: 14px;
+  color: #1f1f1f;
+}
+
+.unsw-enquiry-page .unsw-form-card textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.unsw-enquiry-page .unsw-form-card input:focus,
+.unsw-enquiry-page .unsw-form-card select:focus,
+.unsw-enquiry-page .unsw-form-card textarea:focus,
+.unsw-enquiry-page .unsw-form-card .form-control:focus {
+  border-color: #f0b323;
+  box-shadow: 0 0 0 3px rgba(240, 179, 35, 0.18);
+  outline: none;
+}
+
+/* Required */
+.unsw-enquiry-page .unsw-form-card .required,
+.unsw-enquiry-page .unsw-form-card .text-danger {
+  color: #c62828;
+}
+
+/* File upload area */
+.unsw-enquiry-page .unsw-form-card .note,
+.unsw-enquiry-page .unsw-form-card .description {
+  font-size: 13px;
+  color: #555555;
+}
+
+.unsw-enquiry-page .unsw-form-card .btn-default,
+.unsw-enquiry-page .unsw-form-card .btn.btn-default {
+  background: #ffffff;
+  border: 1px solid #d6a21b;
+  color: #7a5a05;
+}
+
+.unsw-enquiry-page .unsw-form-card .btn-default:hover,
+.unsw-enquiry-page .unsw-form-card .btn.btn-default:hover {
+  background: #fff7df;
+}
+
+/* Actions */
+.unsw-enquiry-page .unsw-form-card .actions,
+.unsw-enquiry-page .unsw-form-card .form-action-container {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid #ececec;
+}
+
+.unsw-enquiry-page .unsw-form-card .btn,
+.unsw-enquiry-page .unsw-form-card input[type="submit"],
+.unsw-enquiry-page .unsw-form-card button[type="submit"],
+.unsw-enquiry-page .unsw-form-card .btn-primary {
+  background: #f0b323;
+  border: 1px solid #f0b323;
+  color: #1f1f1f;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 11px 26px;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.unsw-enquiry-page .unsw-form-card .btn:hover,
+.unsw-enquiry-page .unsw-form-card input[type="submit"]:hover,
+.unsw-enquiry-page .unsw-form-card button[type="submit"]:hover,
+.unsw-enquiry-page .unsw-form-card .btn-primary:hover {
+  background: #d89d12;
+  border-color: #d89d12;
+  color: #1f1f1f;
+}
+
+/* Validation */
+.unsw-enquiry-page .unsw-form-card .validation-summary,
+.unsw-enquiry-page .unsw-form-card .alert,
+.unsw-enquiry-page .unsw-form-card .alert-danger {
+  border-radius: 4px;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .unsw-enquiry-page .unsw-enquiry-hero {
+    padding: 38px 0 34px;
+  }
+
+  .unsw-enquiry-page .unsw-enquiry-title {
+    font-size: 30px;
+  }
+
+  .unsw-enquiry-page .unsw-enquiry-subtitle {
+    font-size: 14px;
+  }
+
+  .unsw-enquiry-page .unsw-form-card {
+    margin-top: -24px;
+    padding: 22px 18px;
+  }
+
+  .unsw-enquiry-page .unsw-form-card h2,
+  .unsw-enquiry-page .unsw-form-card h3,
+  .unsw-enquiry-page .unsw-form-card legend,
+  .unsw-enquiry-page .unsw-form-card .tab-title,
+  .unsw-enquiry-page .unsw-form-card .section-title {
+    font-size: 24px;
+    margin-bottom: 18px;
+  }
+}

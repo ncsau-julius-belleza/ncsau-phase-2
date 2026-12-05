@@ -1,0 +1,44 @@
+    /* Accessible visually hidden class for screen readers */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+  }
+  .enrolment-steps-horizontal .step-number {
+    display: inline-block;
+    background: #005a9e;
+    color: #fff;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    text-align: center;
+    line-height: 32px;
+    font-weight: bold;
+    margin-right: 8px;
+    font-size: 18px;
+  }
+  .enrolment-steps-horizontal .step-label {
+    font-size: 16px;
+    margin-right: 8px;
+    white-space: nowrap;
+  }
+  .enrolment-steps-horizontal .arrow-separator span {
+    font-size: 24px;
+    color: #005a9e;
+    vertical-align: middle;
+  }
+  
+  @media (max-width: 767px) {
+    .enrolment-steps-horizontal {
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+    .enrolment-steps-horizontal li {
+      margin-bottom: 8px;
+    }
+  }

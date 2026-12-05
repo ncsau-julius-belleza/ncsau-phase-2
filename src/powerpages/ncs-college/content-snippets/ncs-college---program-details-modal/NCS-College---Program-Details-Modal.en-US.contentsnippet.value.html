@@ -1,0 +1,84 @@
+<style>
+.open-program-modal.program-link-active, .open-program-modal:focus {
+  background-color: #e6f2ff;
+  outline: 2px solid #005a9e;
+  color: #005a9e;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+  text-decoration: underline;
+}
+
+.open-program-modal {
+  transition: background-color 0.2s, color 0.2s;
+  outline: none;
+}
+</style>
+<div class="modal fade" id="programModal" tabindex="-1" role="dialog" aria-labelledby="programModalLabel" aria-modal="true" aria-hidden="true" style="background: rgba(44, 62, 80, 0.7);">
+  <div class="modal-dialog modal-lg" role="document" style="margin-top: 60px;">
+    <div class="modal-content" style="border-radius: 12px; box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);">
+      <div class="modal-header" style="background: #f5f7fa; border-bottom: 2px solid #e3e3e3; border-radius: 12px 12px 0 0; padding: 24px 32px 16px 32px;">
+        <h4 class="modal-title" id="programModalLabel" style="font-weight: 600; color: #2c3e50;">Program Details</h4>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="font-size: 2rem; color: #888; background: none; border: none; outline: none; position: absolute; right: 24px; top: 24px;" title="Close modal">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <input type="hidden" id="programId">
+      <div class="modal-body" style="padding: 32px 32px 16px 32px; background: #fff;">
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">Program Name</div>
+          <div class="col-md-8" id="programName" style="color: #2c3e50;"></div>
+        </div>
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">Program Code</div>
+          <div class="col-md-8" id="programCode" style="color: #2c3e50;"></div>
+        </div>
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">Program Type</div>
+          <div class="col-md-8" id="programType" style="color: #2c3e50;"></div>
+        </div>
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">School</div>
+          <div class="col-md-8" id="programSchool" style="color: #2c3e50;"></div>
+        </div>
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">Next Intake</div>
+          <div class="col-md-8" id="programIntake" style="color: #2c3e50;"></div>
+        </div>
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">Duration</div>
+          <div class="col-md-8" id="programDuration" style="color: #2c3e50;"></div>
+        </div>
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">Mode of Study</div>
+          <div class="col-md-8" id="programMode" style="color: #2c3e50;"></div>
+        </div>
+        <div class="row mb-2" style="margin-bottom: 18px;">
+          <div class="col-md-4" style="font-weight: 500; color: #34495e;">Description</div>
+          <div class="col-md-8" id="programDescription" style="color: #2c3e50;"></div>
+        </div>
+
+      </div>
+      <div class="modal-footer" style="background: #f5f7fa; border-top: 2px solid #e3e3e3; border-radius: 0 0 12px 12px; padding: 16px 32px;">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal" style="min-width: 120px; font-weight: 500; background: #2c3e50; color: #fff; border-radius: 6px; border: none;">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+$(document).on("click", ".open-program-modal", function () {
+
+    $("#programId").val($(this).data("id"));
+    $("#programName").text($(this).data("name"));
+    $("#programSchool").text($(this).data("school"));
+    $("#programIntake").text($(this).data("intake"));
+    $("#programDuration").text($(this).data("duration"));
+    $("#programMode").text($(this).data("mode"));
+    $("#programCode").text($(this).data("program"));
+    $("#programType").text($(this).data("type"));
+    $("#programDescription").text($(this).data("description"));
+
+
+    $("#programModal").modal("show");
+});
+</script> 

@@ -1,0 +1,10 @@
+<div class="unsw-brand-wrap">
+  <a href="~/" class="unsw-brand-link">
+    {% if snippets['Logo URL'] %}
+      <img src="{{ snippets['Logo URL'] }}" alt="{{ snippets['Logo alt text'] }}" class="unsw-brand-logo">
+    {% endif %}
+    {% if snippets['Site name'] %}
+      <span class="unsw-brand-text">{{ snippets['Site name'] }}</span>
+    {% endif %}
+  </a>
+</div>

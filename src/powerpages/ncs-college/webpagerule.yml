@@ -1,0 +1,19 @@
+- adx_name: Grant Change to Content
+  adx_right: 1
+  adx_webpageaccesscontrolruleid: 23979c31-c490-47cf-ae7e-2bf249766662
+- adx_name: Grant Change to Administrators
+  adx_right: 1
+  adx_webpageaccesscontrolrule_webrole:
+  - 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  adx_webpageaccesscontrolruleid: 9a3d3032-6b2d-4817-b92d-7c732bd3a86a
+  adx_webpageid: bd120ce9-63bc-4aee-9021-88949aa171db
+- adx_name: Restrict Read on My Intakes
+  adx_right: 2
+  adx_scope: 1
+  adx_webpageaccesscontrolrule_webrole:
+  - 4c666bb0-5a36-42a6-806f-f9fd98e0c6fc
+  - e7b31ec0-26bb-4339-89b3-fad8d43a41fa
+  adx_webpageaccesscontrolruleid: da90b0ea-5e70-c3db-e624-6175063bef9e
+  adx_webpageid: 25f828cd-f7a5-fbef-1417-644a9e8d664a
+  statecode: 1
+  statuscode: 2

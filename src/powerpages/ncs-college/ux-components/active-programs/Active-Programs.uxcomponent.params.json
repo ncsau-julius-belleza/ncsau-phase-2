@@ -1,0 +1,86 @@
+{
+  "layout": {
+    "id": "layout1",
+    "options": {
+      "rearrangeEnabled": {
+        "image": false,
+        "title": true,
+        "description": true,
+        "button": true,
+        "textHyperlink": true,
+        "customText1": true,
+        "customText2": true
+      },
+      "hidden": {
+        "image": false,
+        "title": false,
+        "description": false,
+        "button": true,
+        "textHyperlink": true,
+        "customText1": true,
+        "customText2": true
+      },
+      "index": {
+        "image": 0,
+        "title": 1,
+        "description": 2,
+        "button": 3,
+        "textHyperlink": 4,
+        "customText1": 5,
+        "customText2": 6
+      },
+      "searchEnabled": false,
+      "buttonLinkAdjacent": false
+    },
+    "configurations": {
+      "gallery": {
+        "type": "grid",
+        "overflow": "scroll",
+        "cards": {
+          "elements": {
+            "button": {
+              "openInNewTab": false,
+              "appearance": "primary"
+            },
+            "textHyperlink": {
+              "openInNewTab": false,
+              "linkStyle": "underline"
+            },
+            "customText1": "p",
+            "customText2": "p",
+            "image": {
+              "size": "scale_to_fill"
+            },
+            "title": "h5",
+            "description": "p"
+          }
+        }
+      }
+    }
+  },
+  "data": {
+    "entityLogicalName": "ncsau_program",
+    "viewId": "5bbe6f2e-9e2c-4a32-93d0-2ab6c42a35b7",
+    "elements": {
+      "image": "",
+      "title": "ncsau_name",
+      "description": "",
+      "button": {
+        "label": "",
+        "labelType": "DataColumn",
+        "linkType": "DataColumn",
+        "hyperlink": ""
+      },
+      "textHyperlink": {
+        "label": "",
+        "labelType": "DataColumn",
+        "linkType": "Page",
+        "hyperlink": "how-to-apply"
+      },
+      "customText1": "",
+      "customText2": ""
+    }
+  },
+  "name": "",
+  "style": {}
+}

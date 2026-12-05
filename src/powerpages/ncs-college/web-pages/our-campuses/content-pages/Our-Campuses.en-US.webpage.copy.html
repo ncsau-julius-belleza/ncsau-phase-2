@@ -1,0 +1,78 @@
+{% fetchxml program_records %}
+<fetch version="1.0" mapping="logical" savedqueryid="5bbe6f2e-9e2c-4a32-93d0-2ab6c42a35b7" no-lock="false"
+    distinct="true">
+    <entity name="ncsau_program">
+        <attribute name="ncsau_programimage_url" />
+        <attribute name="statecode" />
+        <attribute name="ncsau_programid" />
+        <attribute name="ncsau_name" />
+        <attribute name="createdon" />
+        <attribute name="ncsau_description" />
+        <attribute name="ncsau_duration" />
+        <attribute name="ncsau_nextintake" />
+        <attribute name="ncsau_programcode" />
+        <attribute name="ncsau_programtype" />
+        <attribute name="ncsau_studymode" />
+        <attribute name="ncsau_school" />
+        <order attribute="ncsau_name" descending="false" />
+        <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+        </filter>
+    </entity>
+</fetch>
+{% endfetchxml %}
+
+{% assign schools = "" %}
+
+{% for program in program_records.results.entities %}
+    {% assign school = program.ncsau_school.Label %}
+
+    {% unless schools contains school %}
+        {% assign schools = schools | append: school | append: "|" %}
+    {% endunless %}
+{% endfor %}
+
+{% assign school_list = schools | split: "|" %}
+{% assign school_count = school_list | size %}
+
+<div data-component-theme="portalThemeColor1" class="row sectionBlockLayout sec-1" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto; background: #f5f8fa; border-bottom: 2px solid #e3e8ee;">
+  <div class="container" style="display: flex; flex-wrap: wrap; width: 100%;">
+    <div class="col-md-12 columnBlockLayout" style="flex-grow: 1; display: flex; flex-direction: column; padding: 32px 24px 24px 24px; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin: 30px 0; min-height: 120px;">
+      <h1 style="font-size: 2.5em; font-weight: 700; color: #1a365d; margin-bottom: 12px; letter-spacing: 0.5px;">Our Campuses</h1>
+      <p style="font-size: 1.25em; color: #3a506b; margin-bottom: 0;">NCS College teaches across {{ school_count }} schools.</p>
+    </div>
+  </div>
+</div>
+
+<div class="row sectionBlockLayout" style="display: flex; flex-wrap: wrap; min-height: auto; background: #eaf0f6; padding: 24px 0;">
+  <div class="container" style="display: flex; flex-wrap: wrap;">
+    {% for school_name in school_list %}
+      {% if school_name != "" %}
+      <div class="col-md-4 columnBlockLayout" style="flex-grow: 1; display: flex; flex-direction: column; margin: 30px 0; min-height: 220px;">
+        <div class="school-card" style="background: #fff; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,0.06); padding: 24px 18px; height: 100%; display: flex; flex-direction: column; justify-content: flex-start;">
+          <h2 style="font-size: 1.5em; color: #2b4162; font-weight: 700; margin-bottom: 16px;">{{ school_name }}</h2>
+        <div style="margin-bottom: 12px;">
+          {% case school_name %}
+            {% when "Academic Language Centre" %}
+              <p style="font-size: 1em; color: #3a506b;">Academic and professional English programs.</p>
+            {% when "College Foundation Centre" %}
+              <p style="font-size: 1em; color: #3a506b;">Foundation programs for school leavers.</p>
+            {% when "School of Digital Futures" %}
+              <p style="font-size: 1em; color: #3a506b;">Cloud, data and cyber programs.</p>
+            {% when "School of Business and Enterprise" %}
+              <p style="font-size: 1em; color: #3a506b;">Digital business and analytics programs.</p>
+            {% when "School of Law and Medicine" %}
+              <p style="font-size: 1em; color: #3a506b;">Legal and health sciences programs.</p>
+            {% when "Postgraduate Pathways" %}
+              <p style="font-size: 1em; color: #3a506b;">Pre-master's preparation programs.</p>
+            {% else %}
+              <p style="font-size: 1em; color: #3a506b;">This school offers a unique approach to learning. Please contact us for more details about this study mode.</p>
+          {% endcase %}
+        </div>
+        </div>
+      </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+

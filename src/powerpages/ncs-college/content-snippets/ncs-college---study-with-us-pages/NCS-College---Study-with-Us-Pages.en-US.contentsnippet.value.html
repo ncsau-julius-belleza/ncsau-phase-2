@@ -1,0 +1,96 @@
+{% assign handle = request.path | split: '/' | last %}
+{% case handle %}
+  {% when "diplomas" %}
+    {% assign title = "Diplomas" %}
+    {% assign description = "An NCS College diploma covers the same core content as a first year of university study, in smaller classes and with more support." %}
+    {% assign value = 100000001 %}
+  {% when "professional-development" %}
+    {% assign title = "Professional Development" %}
+    {% assign description = "Already working and want to move into a new field? These programs are designed around the schedules of working professionals." %}
+    {% assign value = 100000005 %}
+  {% when "pre-masters" %}
+    {% assign title = "Pre-Master's Programs" %}
+    {% assign description = "Bridge the gap between your undergraduate degree and postgraduate study, with academic skills, research methods and subject grounding." %}
+    {% assign value = 100000004 %}
+  {% when "academic-english" %}
+    {% assign title = "Academic English" %}
+    {% assign description = "Build the English skills you need to succeed in study or at work. Programs run in 10-week blocks with intakes through the year." %}
+    {% assign value = 100000003 %}
+  {% when "foundation-studies" %}
+    {% assign title = "Foundation Studies" %}
+    {% assign description = "If you have finished school but do not yet meet direct entry requirements, a foundation program builds the academic skills and subject knowledge you need." %}
+    {% assign value = 100000000 %}
+  {% when "pathway-programs" %}
+    {% assign title = "Pathway Programs" %}
+    {% assign description = "Choose a pathway that aligns to the degree you want. You will develop the key learning in the subjects that matter most for your chosen field." %}
+    {% assign value = 100000002 %}
+  {% else %}
+     Please see NCS College - Study With Us Pages snippets
+{% endcase %}
+
+
+<div data-component-theme="portalThemeColor1" class="row sectionBlockLayout sec-1" style="padding: 8px; margin: 0px; display: flex; flex-wrap: wrap; min-height: auto; background: #f5f8fa; border-bottom: 2px solid #e3e8ee;">
+  <div class="container" style="display: flex; flex-wrap: wrap; width: 100%;">
+    <div class="col-md-12 columnBlockLayout" style="flex-grow: 1; display: flex; flex-direction: column; padding: 32px 24px 24px 24px; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin: 30px 0; min-height: 120px;">
+      <h1 style="font-size: 2.5em; font-weight: 700; color: #1a365d; margin-bottom: 12px; letter-spacing: 0.5px;">{{ title }}</h1>
+      <p style="font-size: 1.25em; color: #3a506b; margin-bottom: 0;">{{ description }}</p>
+    </div>
+  </div>
+</div>
+
+<div class="row sectionBlockLayout" style="display: flex; flex-wrap: wrap; min-height: auto; background: #eaf0f6; padding: 24px 0;">
+  <div class="container" style="display: flex; flex-wrap: wrap;">
+    <div class="col-md-12 columnBlockLayout" style="min-width: 250px; flex-grow: 1; display: flex; flex-direction: column; padding: 64px 40px; min-height: 180px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px;">
+        {% fetchxml program_records %}
+        <fetch version="1.0" mapping="logical" savedqueryid="5bbe6f2e-9e2c-4a32-93d0-2ab6c42a35b7" no-lock="false" distinct="true">
+          <entity name="ncsau_program">
+            <attribute name="ncsau_programimage_url" />
+            <attribute name="statecode" />
+            <attribute name="ncsau_programid" />
+            <attribute name="ncsau_name" />
+            <attribute name="createdon" />
+            <attribute name="ncsau_description" />
+            <attribute name="ncsau_duration" />
+            <attribute name="ncsau_nextintake" />
+            <attribute name="ncsau_programcode" />
+            <attribute name="ncsau_programtype" />
+            <attribute name="ncsau_studymode" />
+            <attribute name="ncsau_school" />
+            <order attribute="ncsau_name" descending="false" />
+            <filter type="and">
+              <condition attribute="statecode" operator="eq" value="0" />
+              <condition attribute="ncsau_programtype" operator="eq" value="{{ value }}" />
+            </filter>
+          </entity>
+        </fetch>
+        {% endfetchxml %}
+        {% for program in program_records.results.entities %}
+        <div class="card-lift" style="background: rgba(255,255,255,0.97); border-radius: 20px; padding: 36px 28px; box-shadow: 0 4px 16px rgba(0,51,102,0.10); display: flex; flex-direction: column; min-height: 260px; transition: box-shadow 0.2s;">
+          <h3 style="color: #003366; font-weight: 700; font-size: 1.5rem; margin-bottom: 10px;"><a href="javascript:void(0);"
+                        class="open-program-modal"
+                        data-id="{{ program.ncsau_programid }}"
+                        data-name="{{ program.ncsau_name }}"
+                        data-program="{{program.ncsau_programcode}}"
+                        data-description="{{ program.ncsau_description }}"
+                        data-school="{{ program.ncsau_school.Label }}"
+                        data-intake="{{ program.ncsau_nextintake | date: 'dd MMMM yyyy' }}"
+                        data-duration="{{ program.ncsau_duration}}"
+                        data-mode="{{ program.ncsau_studymode.Label }}"
+                        data-type="{{ program.ncsau_programtype.Label }}">{{ program.ncsau_name }}</a></h3>
+          <p style="color: #222; font-size: 1.1rem; margin-bottom: 18px;">
+            <span style="font-weight: 600;">{{ program.ncsau_programcode }}</span><br />
+            {{ program.ncsau_duration }} &middot; {{ program.ncsau_studymode.label }}<br />
+            <span style="color: #005B96;">Next intake: {{ program.ncsau_nextintake | date: "dd/MM/yyyy" }}</span>
+          </p>
+          <button onclick="window.location.href='/how-to-apply'" type="button" value="/how-to-apply" class="button1 btn-grad" style="background: linear-gradient(135deg,#003366 0%,#005B96 50%,#00A3E0 100%); color: #fff; border: none; border-radius: 999px; padding: 14px 36px; font-weight: 700; font-size: 1rem; cursor: pointer; margin-left: 0; margin-right: auto; box-shadow: 0 2px 8px rgba(0,51,102,0.08); outline: none; transition: background 0.2s;" aria-label="Enroll now in {{ program.ncsau_name }}">Apply now</button>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% include 'snippet' snippet_name:'NCS College - Program Details Modal' %}
+
+
