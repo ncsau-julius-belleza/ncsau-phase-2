@@ -9,12 +9,12 @@ One person, five build days, with GitHub Copilot doing the bulk generation. The 
 ## Day 1: Data model and configuration data
 | Task | Prompt | Output |
 |---|---|---|
-| Generate `src/schema/schema.json` and `scripts/Ensure-DataverseSchema.ps1` | `/01-build-dataverse-schema` | 17 global choices, 14 tables, new columns on 4 existing tables, alternate keys, autonumber |
+| Generate `src/schema/schema.json` and `scripts/Ensure-DataverseSchema.ps1` | `/01-build-dataverse-schema` | 14 global choices, 10 new tables, new columns on 8 existing tables, alternate keys |
 | Dry run, review, run, verify with MCP | same | `EXISTING_COMPONENTS.md` section 8 updated with any skips |
-| Load configuration data: programs, intakes, checklist rules, eligibility rules, pathways, scoring rules | `/06-demo-data-and-test` (configuration part only) | Reference data in place |
+| Load configuration data: program intakes, checklist rules, eligibility rules, pathways, scoring rules (existing programs reused) | `/06-demo-data-and-test` (configuration part only) | Reference data in place |
 | Environment variables and Outlook connection reference | manual | |
 
-**Checkpoint:** In the maker portal, open Application, Checklist Item, and Eligibility Rule tables and see seeded Master of IT rules.
+**Checkpoint:** In the maker portal, open the Application and Checklist Item tables and see the new columns, and open Eligibility Rule and see the seeded Pre-Master's in Technology rules.
 
 ## Day 2: Staff workspace and Agent 1
 | Task | Prompt | Output |
@@ -32,7 +32,7 @@ One person, five build days, with GitHub Copilot doing the bulk generation. The 
 | Web role `Applicant_phase2`, table permissions, upload site settings | same | |
 | Flows F4, F5, F7, F8, F12 | `/04-build-flows` | Create or resume, checklist, completeness, submit, notifications |
 
-**Checkpoint:** Sign in as Alex, start Master of IT July 2027, leave after step 2, return and resume at step 3, see the checklist with three mandatory items.
+**Checkpoint:** Sign in as Alex, start Pre-Master's in Technology July 2027, leave after step 2, return and resume at step 3, see the checklist with three mandatory items.
 
 ## Day 4: Documents, assessment, and pathway
 | Task | Prompt | Output |
@@ -41,7 +41,7 @@ One person, five build days, with GitHub Copilot doing the bulk generation. The 
 | Flows F9 and F10, AI prompts for evidence commentary and pathway explanation | `/04-build-flows` (F9, F10) | Assessment and pathway |
 | Assessment 360 form and Assessment Review custom page | `/02-build-model-driven-app` (custom page part) | Officer review |
 
-**Checkpoint:** Upload the mismatched passport (Correction Required), replace it (Accepted), upload transcript and English test, submit (APP-000123), see Assessment with Academic Entry Not Met and a Diploma of IT pathway recommendation, accept it with rationale.
+**Checkpoint:** Upload the mismatched passport (Correction Required), replace it (Accepted), upload transcript and English test, submit (APP-000123), see Assessment with Academic Entry Not Met and Bachelor Pathway in AI as the first-ranked pathway, accept it with rationale.
 
 ## Day 5: Agents, handover, demo readiness
 | Task | Prompt | Output |
@@ -60,7 +60,7 @@ One person, five build days, with GitHub Copilot doing the bulk generation. The 
 | AI Builder or Copilot Credits capacity not available | Document extraction cannot run | Check capacity on Day 0; fallback is Copilot Studio file analysis in Agent 7, or pre-extracted JSON loaded by the demo data script |
 | Power Pages multistep form and file upload configuration takes longer than planned | Day 3 slips | Fallback is a single-page basic form plus a separate upload page |
 | Connected agents behave inconsistently in orchestration | Day 5 slips | Fallback is child agents inside the orchestrator duplicate, or topics in one agent |
-| `edu_courseapplication` turns out to be the intended application table | Design change | Decided on Day 0 before any schema is created |
+| Phase Two team changes the shared application tables during the build week | Broken forms or flows | Agree a change freeze with the Phase Two owner (A20) |
 
 ## Cut list (in order, if time runs short)
 1. Agents 4 and 9 stretch.

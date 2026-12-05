@@ -13,7 +13,7 @@ Build a working demo of the MVP hero scenario (Alex: enquiry, application, docum
 | Target solution (new) | Display name `NCS Student Journey Phase 2 v2`, unique name `ncsau_NCSStudentJourneyPhase2v2` |
 | Not this solution | `NCS Student Journey Phase Two` is a different, existing solution. Never add components to it or confuse it with the target |
 | Baseline solution (read-only) | `ncsau_EducationStudentEngagement` v1.0.0.0 |
-| Publisher | `ncsau`, prefix `ncsau`, choice value prefix `21248` (new choice values start at 212480000) |
+| Publisher | `ncsau`, prefix `ncsau`, choice value prefix `15082` (new choice values start at 150820000; existing 212480000-range values are unchanged) |
 | Power Pages site | `NCS College`, https://ncscollege.powerappsportals.com, enhanced data model (v2) |
 | Baseline model-driven apps | `ncsau_StudentEngagement`, `ncsau_NCSEducationRecruitmentHub` |
 | Baseline Copilot Studio agent | `ncsau_SAMPLEStudentJourneyExperienceAgent` (connectable, generative orchestration, empty instructions) |

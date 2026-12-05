@@ -5,7 +5,7 @@ Default rules:
 - **Power Pages and Copilot Studio:** if an existing component needs to change, it is **duplicated** with the suffix `_phase2` and only the duplicate is changed. Duplicates are recorded in section 9.
 - The existing solution `NCS Student Journey Phase Two` is unrelated to the target solution `NCS Student Journey Phase 2 v2` and is not touched.
 
-Baseline source: unmanaged export `ncsau_EducationStudentEngagement` v1.0.0.0, analysed 5 December 2026. Column-level detail is in `docs/baseline/columns.md`.
+Baseline source: unmanaged export `ncsau_EducationStudentEngagement` v1.0.0.0, analysed 5 December 2026. The live baseline is v1.0.0.1 and additionally contains `ncsau_application`, `ncsau_applicationdocument`, and `ncsau_checklistitem` (see `ENVIRONMENT_CHECK.md`). The separate solution `NCSStudentJourneyPhaseTwo` contains those tables and `ncsau_programintake`. Column-level detail is in `docs/baseline/columns.md`.
 
 ## 1. Dataverse tables
 
@@ -46,7 +46,7 @@ Baseline source: unmanaged export `ncsau_EducationStudentEngagement` v1.0.0.0, a
 | `ncsau_studypreference` | On-campus, Online, Blended, Undecided |
 | `new_casetype`, `new_casesubtype` | Student case categories (10 types, 25 subtypes) |
 
-Note: several existing choices use the 100000000 value range. New choices must use the publisher range starting 212480000.
+Note: existing choices use the 100000000 and 212480000 value ranges. The `ncsau` publisher's live option value prefix is now 15082, so new choice values start at 150820000 (assumption A16).
 
 ## 3. Relationships (custom)
 - `lead` to `ncsau_program` (primary program)
@@ -96,7 +96,10 @@ Append one row per skipped item.
 
 | Date | Component type | Schema name | Found in | Difference from requirement | Decision |
 |---|---|---|---|---|---|
-| | | | | | |
+| 05 December 2026 | Dataverse table | `ncsau_Application` | Live environment; `ncsau_EducationStudentEngagement` and `NCSStudentJourneyPhaseTwo`; not in target solution | Existing ApplicationNumber, local ApplicationStatus, ApplicationType, ProgramIntake, IntendedIntake and text LastSectionCompleted differ from parts of the design | Reuse. Design v0.2 adds new columns only (DESIGN.md 3.2); existing local status mapped (C8) |
+| 05 December 2026 | Dataverse table | `ncsau_ApplicationDocument` | Live environment; `ncsau_EducationStudentEngagement` and `NCSStudentJourneyPhaseTwo`; not in target solution | Existing file, requirement type, processing status and version fields are narrower/different from the designed classification and extraction model | Reuse. Design v0.2 adds new columns only (DESIGN.md 3.2) |
+| 05 December 2026 | Dataverse table | `ncsau_ChecklistItem` | Live environment; `ncsau_EducationStudentEngagement` and `NCSStudentJourneyPhaseTwo`; not in target solution | Existing document, requirement type and text status fields do not cover all designed rule, mandatory, due-date and message fields | Reuse. Design v0.2 adds new columns only (DESIGN.md 3.2) |
+| 05 December 2026 | Dataverse table (similar schema) | `ncsau_ProgramIntake` | Live environment; `NCSStudentJourneyPhaseTwo`; not in target solution | Existing Program, AcademicYear, Campus and Capacity do not include StartDate, ApplicationCloseDate or IsOpen | Reuse in place of `ncsau_Intake`. Design v0.2 adds StartDate, ApplicationCloseDate, IsOpen |
 
 ## 9. Duplicated components (`_phase2`)
 Append one row per duplicate.
