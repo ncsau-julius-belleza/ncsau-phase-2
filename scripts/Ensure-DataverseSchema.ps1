@@ -49,6 +49,14 @@ function Get-DvCollection([string] $Path) {
     } while ($next)
 }
 
+# PowerShell gives every scalar an intrinsic Length of 1, so never test $Column.length directly.
+function Get-PlannedLength([object] $Column) {
+    $p = $Column.PSObject.Properties['length']
+    if ($p -and $p.Value) { return [int]$p.Value }
+    if ($Column.type -eq 'Memo') { return [int]$schema.defaults.memoLength }
+    [int]$schema.defaults.textLength
+}
+
 function Add-Plan([string] $Action, [string] $Kind, [string] $Name, [string] $Detail) {
     $script:counts[$Action]++
     $entry = [pscustomobject]@{ Action = $Action; Kind = $Kind; Name = $Name; Detail = $Detail }
@@ -196,7 +204,7 @@ foreach ($table in $schema.tables) {
             Add-Plan 'Skip' 'Column' "$logical.$($column.name)" $detail
             if ($attr.AttributeType -ne $expectedTypes[$column.type]) {
                 Add-Plan 'Blocked' 'Review' "$logical.$($column.name)" 'Existing type differs from the design.'
-            } elseif ($column.type -eq 'String' -and $actual.MaxLength -lt $(if ($column.length) { $column.length } else { $schema.defaults.textLength })) {
+            } elseif ($column.type -eq 'String' -and $actual.MaxLength -lt (Get-PlannedLength $column)) {
                 Add-Plan 'Blocked' 'Review' "$logical.$($column.name)" 'Existing text length is shorter than planned.'
             }
         } elseif ($column.type -eq 'Lookup') {
@@ -326,12 +334,12 @@ function New-AttributeBody([object] $Column) {
     switch ($Column.type) {
         'String' {
             $body['@odata.type'] = 'Microsoft.Dynamics.CRM.StringAttributeMetadata'
-            $body.MaxLength = if ($Column.length) { [int]$Column.length } else { [int]$schema.defaults.textLength }
+            $body.MaxLength = Get-PlannedLength $Column
             $body.FormatName = @{ Value = 'Text' }
         }
         'Memo' {
             $body['@odata.type'] = 'Microsoft.Dynamics.CRM.MemoAttributeMetadata'
-            $body.MaxLength = if ($Column.length) { [int]$Column.length } else { [int]$schema.defaults.memoLength }
+            $body.MaxLength = Get-PlannedLength $Column
             $body.Format = 'TextArea'
         }
         'Integer' {
