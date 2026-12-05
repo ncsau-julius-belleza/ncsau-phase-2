@@ -18,8 +18,16 @@
   # Describe a table and its columns
   .\scripts\Invoke-Dataverse.ps1 -Path "EntityDefinitions(LogicalName='edu_courseapplication')?`$select=LogicalName,DisplayName,OwnershipType&`$expand=Attributes(`$select=LogicalName,AttributeType,RequiredLevel)"
 
-  # List custom tables with the ncsau prefix
-  .\scripts\Invoke-Dataverse.ps1 -Path "EntityDefinitions?`$select=LogicalName&`$filter=startswith(LogicalName,'ncsau_')"
+  # List custom tables with the ncsau prefix.
+  # Metadata queries do not support startswith or contains: filter on IsCustomEntity, then filter in PowerShell.
+  .\scripts\Invoke-Dataverse.ps1 -Path "EntityDefinitions?`$select=LogicalName&`$filter=IsCustomEntity eq true" |
+    Where-Object LogicalName -like 'ncsau_*' | Sort-Object LogicalName | Select-Object LogicalName
+
+  # Check whether one table exists (returns 404 error if it does not)
+  .\scripts\Invoke-Dataverse.ps1 -Path "EntityDefinitions(LogicalName='ncsau_application')?`$select=LogicalName"
+
+  # Global choices (same rule: filter in PowerShell)
+  .\scripts\Invoke-Dataverse.ps1 -Path "GlobalOptionSetDefinitions?`$select=Name" | Where-Object Name -like 'ncsau_*'
 
   # Query rows
   .\scripts\Invoke-Dataverse.ps1 -Path "ncsau_programs?`$select=ncsau_name,ncsau_programcode&`$top=50"
@@ -36,7 +44,8 @@ param(
     [hashtable] $Headers = @{},
     [switch] $AllowWrite,
     [string] $EnvironmentUrl = 'https://ncsaueducationdemo.crm6.dynamics.com',
-    [switch] $Raw
+    [switch] $Raw,
+    [switch] $ReturnEntityId
 )
 
 $ErrorActionPreference = 'Stop'
@@ -75,11 +84,18 @@ if ($null -ne $Body) {
 }
 
 try {
-    $result = Invoke-RestMethod @params
+    $responseHeaders = $null
+    $result = Invoke-RestMethod @params -ResponseHeadersVariable responseHeaders
 } catch {
     $detail = $_.ErrorDetails.Message
     throw "Dataverse request failed: $Method $uri`n$detail"
 }
 
+if ($ReturnEntityId) {
+    # Creates return the new record or metadata id in the OData-EntityId header
+    $entityIdHeader = if ($responseHeaders) { @($responseHeaders['OData-EntityId'])[0] } else { $null }
+    if ($entityIdHeader -and $entityIdHeader -match '\(([0-9a-fA-F-]{36})\)\s*$') { return $Matches[1] }
+    return $null
+}
 if ($Raw) { return $result }
 if ($result.PSObject.Properties.Name -contains 'value') { $result.value } else { $result }

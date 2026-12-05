@@ -239,8 +239,22 @@ function Write-ApplyLog([string] $Action, [string] $Kind, [string] $Name, [strin
     Write-Host $line
 }
 
-function Invoke-DvWrite([string] $Path, [object] $Body, [string] $Method = 'POST') {
-    & $helper -Path $Path -Method $Method -Body $Body -AllowWrite -SolutionUniqueName $solutionName -EnvironmentUrl $environment
+function Invoke-DvWrite([string] $Path, [object] $Body, [string] $Method = 'POST', [switch] $ReturnEntityId) {
+    # Dataverse allows one customisation operation at a time. If another import, publish or
+    # ribbon generation is running (0x80071151 / 0x80071152), wait and retry instead of failing.
+    $maxAttempts = 12
+    for ($attempt = 1; $attempt -le $maxAttempts; $attempt++) {
+        try {
+            return & $helper -Path $Path -Method $Method -Body $Body -AllowWrite -SolutionUniqueName $solutionName -EnvironmentUrl $environment -ReturnEntityId:$ReturnEntityId
+        } catch {
+            $message = $_.Exception.Message
+            $locked = $message -match '0x8007115[12]' -or $message -match 'Cannot start the requested operation' -or $message -match 'another \[.*\] running'
+            if (-not $locked -or $attempt -eq $maxAttempts) { throw }
+            $wait = [Math]::Min(30 * $attempt, 120)
+            Write-ApplyLog 'Wait' 'Lock' $Path "Another customisation operation is running; retry $attempt of $($maxAttempts - 1) in $wait s"
+            Start-Sleep -Seconds $wait
+        }
+    }
 }
 
 function New-Label([string] $Text) {
@@ -267,10 +281,19 @@ function New-Options([object[]] $Labels) {
 }
 
 function Get-GlobalChoiceId([string] $Name) {
-    if ($options.ContainsKey($Name)) { return $options[$Name].MetadataId }
-    $found = Get-Dv "GlobalOptionSetDefinitions(Name='$Name')?`$select=Name,MetadataId"
-    $options[$Name] = $found
-    return $found.MetadataId
+    if ($options.ContainsKey($Name) -and $options[$Name].MetadataId) { return $options[$Name].MetadataId }
+    # Newly created choices can take a short while to become visible by name.
+    for ($attempt = 1; $attempt -le 6; $attempt++) {
+        try {
+            $found = Get-Dv "GlobalOptionSetDefinitions(Name='$Name')?`$select=Name,MetadataId"
+            if ($found.MetadataId) { $options[$Name] = $found; return $found.MetadataId }
+        } catch { }
+        $match = @(Get-DvCollection 'GlobalOptionSetDefinitions?$select=Name,MetadataId' | Where-Object { $_.Name -ieq $Name })
+        if ($match.Count) { $options[$Name] = $match[0]; return $match[0].MetadataId }
+        Write-Host "Waiting for choice $Name to become visible ($attempt of 6)..."
+        Start-Sleep -Seconds 10
+    }
+    throw "Global choice $Name could not be found after creation. Re-run the script; it will skip completed items."
 }
 
 function New-AttributeBody([object] $Column) {
@@ -367,11 +390,22 @@ try {
             OptionSetType = 'Picklist'
             Options       = @(New-Options $choice.labels)
         }
-        Invoke-DvWrite 'GlobalOptionSetDefinitions' $body | Out-Null
+        try {
+            $newId = Invoke-DvWrite 'GlobalOptionSetDefinitions' $body -ReturnEntityId
+        } catch {
+            if ($_.Exception.Message -notmatch 'already exists|duplicate|is not unique') { throw }
+            $newId = $null
+            Write-ApplyLog 'Skip' 'Choice' $choice.name 'already exists (created by an earlier run)'
+        }
+        if ($newId) { $options[$choice.name] = [pscustomobject]@{ Name = $choice.name; MetadataId = $newId } }
         [void](Get-GlobalChoiceId $choice.name)
         [void]$touchedChoices.Add($choice.name)
-        Write-ApplyLog 'Create' 'Choice' $choice.name "$($choice.labels.Count) values"
-        $applied.Created++
+        if ($newId) { Write-ApplyLog 'Create' 'Choice' $choice.name "$($choice.labels.Count) values; id $newId"; $applied.Created++ }
+    }
+    if ($touchedChoices.Count) {
+        $choiceXml = '<importexportxml><optionsets>' + (($touchedChoices | ForEach-Object { "<optionset>$_</optionset>" }) -join '') + '</optionsets></importexportxml>'
+        Invoke-DvWrite 'PublishXml' @{ ParameterXml = $choiceXml } | Out-Null
+        Write-ApplyLog 'Publish' 'Choice' "$($touchedChoices.Count) choices" 'published before columns use them'
     }
 
     # 2. New tables (primary name ncsau_Name, user owned, auditing on)
