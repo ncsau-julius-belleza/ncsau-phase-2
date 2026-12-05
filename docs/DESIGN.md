@@ -34,7 +34,7 @@ These tables are in the baseline (live v1.0.0.1) and in `NCSStudentJourneyPhaseT
 | New column | Type | Notes |
 |---|---|---|
 | `ncsau_CompletionPercent` | Whole number | Drives "Ready to Submit" on the portal |
-| `ncsau_EligibilityAnswers` | Multiline text (JSON) | FR-APP-004 |
+| `ncsau_EligibilityAnswers` | Existing single-line text, maximum 1,000 characters (JSON) | FR-APP-004; reused unchanged by user decision on 05 December 2026 |
 | `ncsau_DeclarationAcceptedOn` | Date and time | |
 | `ncsau_PrivacyConsent`, `ncsau_PrivacyConsentOn` | Yes/No, Date and time | FR-APP-009 |
 | `ncsau_ApplicationChannel` | Choice (local: Portal, Agent, Adviser) | |
@@ -156,7 +156,7 @@ All user or team owned unless stated, auditing on. Lookups to intake point to `n
 
 **`ncsau_Recommendation`** (Next Best Action): `ncsau_Name`, `ncsau_Lead`, `ncsau_Contact`, `ncsau_RecommendedAction`, `ncsau_Reasoning` (AI, labelled), `ncsau_Status` (`ncsau_recommendationstatus`), `ncsau_AdviserNote`, `ncsau_FollowUp` (lookup `ncsau_recruitmentfollowup`), `ncsau_DecidedBy`, `ncsau_DecidedOn`.
 
-**`ncsau_AgentActionLog`** (Agent Action Log): `ncsau_Name`, `ncsau_Agent` (`ncsau_journeyagent`), `ncsau_Action`, `ncsau_Contact`, `ncsau_Lead`, `ncsau_Application`, `ncsau_Case` (lookup incident), `ncsau_InputSummary`, `ncsau_Outcome`, `ncsau_Confidence`, `ncsau_CorrelationId`, `ncsau_PromptVersion`. Organisation-owned; append-only through security roles.
+**`ncsau_AgentActionLog`** (Agent Action Log): reuse the existing user-owned table unchanged, including its `ncsau_AgentActionLogName` primary name, existing `ncsau_Action` and disabled table auditing, as accepted by the user on 05 December 2026. Add `ncsau_Agent` (`ncsau_journeyagent`), `ncsau_Contact`, `ncsau_Lead`, `ncsau_Application`, `ncsau_Case` (lookup incident), `ncsau_InputSummary`, `ncsau_Outcome`, `ncsau_Confidence`, `ncsau_CorrelationId`, and `ncsau_PromptVersion`. Append-only access still requires security roles; the existing unaudited table does not satisfy the original auditing design.
 
 ### 3.5 Entity relationship diagram
 ```mermaid

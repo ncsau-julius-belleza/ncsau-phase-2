@@ -1,0 +1,219 @@
+{
+  "design": "docs/DESIGN.md 0.2 sections 3.2-3.4",
+  "solution": "ncsau_NCSStudentJourneyPhase2v2",
+  "publisher": "ncsau",
+  "optionValuePrefix": 15082,
+  "defaults": {
+    "required": "None",
+    "textLength": 200,
+    "memoLength": 10000,
+    "decimalPrecision": 2,
+    "primaryNameLength": 200
+  },
+  "choices": [
+    { "name": "ncsau_documenttype", "labels": ["Academic Transcript", "Completion Certificate", "Identity Document", "English Test Result", "CV", "Personal Statement", "Other"] },
+    { "name": "ncsau_documentstatus", "labels": ["Pending", "Processing", "Accepted", "Correction Required", "Manual Review", "Rejected", "Superseded"] },
+    { "name": "ncsau_checkliststatus", "labels": ["Missing", "Uploaded", "Under Review", "Action Required", "Complete", "Waived"] },
+    { "name": "ncsau_documentissue", "labels": ["Name Mismatch", "Date of Birth Mismatch", "Expired", "Unreadable", "Missing Pages", "Duplicate", "Wrong Document Type", "Low Confidence"] },
+    { "name": "ncsau_intentband", "labels": ["Hot", "Warm", "Cold"] },
+    { "name": "ncsau_recommendationstatus", "labels": ["Proposed", "Accepted", "Modified", "Dismissed"] },
+    { "name": "ncsau_ruletype", "labels": ["Academic Entry", "English Language", "Prerequisite", "Identity", "Equivalency"] },
+    { "name": "ncsau_ruleresult", "labels": ["Met", "Not Met", "Insufficient Evidence"] },
+    { "name": "ncsau_assessmentrecommendation", "labels": ["Offer", "Conditional Offer", "Alternative Pathway", "Request Information", "Refer for Review"] },
+    { "name": "ncsau_assessordecision", "labels": ["Accept", "Modify", "Reject"] },
+    { "name": "ncsau_pathwaytype", "labels": ["Foundation", "Bridging", "Packaged", "Alternative Course"] },
+    { "name": "ncsau_journeyagent", "labels": ["1 Lead Qualification", "2 Application Intake", "3 Admissions Assessment", "4 Student Success", "5 Adviser Handover", "6 Re-engagement", "7 Document Quality", "8 Alternative Pathway", "9 Intervention Effectiveness", "Orchestrator"] },
+    { "name": "ncsau_handoverreason", "labels": ["Requested by Student", "Low Confidence", "Complex Eligibility", "Document Exception", "Visa or International", "Complaint or Sensitive", "Deadline Risk"] },
+    { "name": "ncsau_qualificationlevel", "labels": ["Secondary", "Diploma", "Bachelor", "Master", "Other"] }
+  ],
+  "tables": [
+    { "name": "ncsau_Application", "existing": true, "columns": [
+      { "name": "ncsau_CompletionPercent", "type": "Integer", "min": 0, "max": 100 },
+      { "name": "ncsau_EligibilityAnswers", "type": "String", "length": 1000 },
+      { "name": "ncsau_DeclarationAcceptedOn", "type": "DateTime" },
+      { "name": "ncsau_PrivacyConsent", "type": "Boolean" },
+      { "name": "ncsau_PrivacyConsentOn", "type": "DateTime" },
+      { "name": "ncsau_ApplicationChannel", "type": "LocalChoice", "labels": ["Portal", "Agent", "Adviser"] }
+    ] },
+    { "name": "ncsau_ApplicationDocument", "existing": true, "columns": [
+      { "name": "ncsau_ChecklistItem", "type": "Lookup", "target": "ncsau_checklistitem" },
+      { "name": "ncsau_DocumentType", "type": "Choice", "choice": "ncsau_documenttype" },
+      { "name": "ncsau_ClassifiedType", "type": "Choice", "choice": "ncsau_documenttype" },
+      { "name": "ncsau_ClassificationConfidence", "type": "Decimal", "min": 0, "max": 1, "precision": 4 },
+      { "name": "ncsau_DocumentStatus", "type": "Choice", "choice": "ncsau_documentstatus" },
+      { "name": "ncsau_Issues", "type": "MultiChoice", "choice": "ncsau_documentissue" },
+      { "name": "ncsau_ApplicantMessage", "type": "Memo" },
+      { "name": "ncsau_ExtractedName", "type": "String" },
+      { "name": "ncsau_ExtractedDateOfBirth", "type": "Date" },
+      { "name": "ncsau_ExtractedDocumentNumber", "type": "String" },
+      { "name": "ncsau_ExtractedExpiryDate", "type": "Date" },
+      { "name": "ncsau_ExtractedInstitution", "type": "String" },
+      { "name": "ncsau_ExtractedQualification", "type": "String" },
+      { "name": "ncsau_ExtractedResult", "type": "String" },
+      { "name": "ncsau_ExtractedIssueDate", "type": "Date" },
+      { "name": "ncsau_ExtractionJson", "type": "Memo", "length": 100000 },
+      { "name": "ncsau_OverallConfidence", "type": "Decimal", "min": 0, "max": 1, "precision": 4 },
+      { "name": "ncsau_FileHash", "type": "String", "length": 64 },
+      { "name": "ncsau_IsCurrent", "type": "Boolean" },
+      { "name": "ncsau_PreviousVersion", "type": "Lookup", "target": "ncsau_applicationdocument" },
+      { "name": "ncsau_ScanStatus", "type": "LocalChoice", "display": "[MOCK] Scan Status", "labels": ["Pending", "Clean", "Quarantined"] },
+      { "name": "ncsau_ReviewedBy", "type": "Lookup", "target": "systemuser" },
+      { "name": "ncsau_ReviewedOn", "type": "DateTime" }
+    ] },
+    { "name": "ncsau_ChecklistItem", "existing": true, "columns": [
+      { "name": "ncsau_DocumentType", "type": "Choice", "choice": "ncsau_documenttype" },
+      { "name": "ncsau_ChecklistStatus", "type": "Choice", "choice": "ncsau_checkliststatus" },
+      { "name": "ncsau_IsMandatory", "type": "Boolean" },
+      { "name": "ncsau_DueDate", "type": "Date" },
+      { "name": "ncsau_ApplicantMessage", "type": "Memo" },
+      { "name": "ncsau_ChecklistRule", "type": "Lookup", "target": "ncsau_checklistrule" }
+    ] },
+    { "name": "ncsau_ProgramIntake", "existing": true, "columns": [
+      { "name": "ncsau_StartDate", "type": "Date" },
+      { "name": "ncsau_ApplicationCloseDate", "type": "Date" },
+      { "name": "ncsau_IsOpen", "type": "Boolean" }
+    ] },
+    { "name": "lead", "existing": true, "columns": [
+      { "name": "ncsau_IntentScore", "type": "Integer", "min": 0, "max": 100 },
+      { "name": "ncsau_IntentBand", "type": "Choice", "choice": "ncsau_intentband" },
+      { "name": "ncsau_ScoreDrivers", "type": "Memo" },
+      { "name": "ncsau_ScoreCalculatedOn", "type": "DateTime" },
+      { "name": "ncsau_MarketingConsent", "type": "LocalChoice", "labels": ["Granted", "Withdrawn", "Not Given"] },
+      { "name": "ncsau_AdviserContactRequested", "type": "Boolean" },
+      { "name": "ncsau_LastMeaningfulEngagement", "type": "DateTime" },
+      { "name": "ncsau_ApplicantType", "type": "Choice", "choice": "ncsau_applicationtype" }
+    ] },
+    { "name": "contact", "existing": true, "columns": [
+      { "name": "ncsau_Citizenship", "type": "String", "length": 100 },
+      { "name": "ncsau_CountryOfResidence", "type": "String", "length": 100 }
+    ] },
+    { "name": "incident", "existing": true, "columns": [
+      { "name": "ncsau_Application", "type": "Lookup", "target": "ncsau_application" },
+      { "name": "ncsau_OriginatingAgent", "type": "Choice", "choice": "ncsau_journeyagent" },
+      { "name": "ncsau_HandoverReason", "type": "Choice", "choice": "ncsau_handoverreason" },
+      { "name": "ncsau_ContextSummary", "type": "Memo" },
+      { "name": "ncsau_OutstandingActions", "type": "Memo" },
+      { "name": "ncsau_RecommendedNextAction", "type": "Memo" },
+      { "name": "ncsau_ChatSession", "type": "Lookup", "target": "ncsau_chatsession" }
+    ] },
+    { "name": "ncsau_AcademicHistory", "display": "Academic History", "plural": "Academic Histories", "columns": [
+      { "name": "ncsau_Application", "type": "Lookup", "target": "ncsau_application" },
+      { "name": "ncsau_Contact", "type": "Lookup", "target": "contact" },
+      { "name": "ncsau_Institution", "type": "String" },
+      { "name": "ncsau_Qualification", "type": "String" },
+      { "name": "ncsau_QualificationLevel", "type": "Choice", "choice": "ncsau_qualificationlevel" },
+      { "name": "ncsau_Country", "type": "String" },
+      { "name": "ncsau_CompletionDate", "type": "Date" },
+      { "name": "ncsau_ResultSummary", "type": "Memo" },
+      { "name": "ncsau_AggregateScore", "type": "Decimal" },
+      { "name": "ncsau_Source", "type": "LocalChoice", "labels": ["Applicant Entered", "Extracted"] },
+      { "name": "ncsau_SourceDocument", "type": "Lookup", "target": "ncsau_applicationdocument" },
+      { "name": "ncsau_Verified", "type": "Boolean" }
+    ] },
+    { "name": "ncsau_ChecklistRule", "display": "Checklist Rule", "plural": "Checklist Rules", "columns": [
+      { "name": "ncsau_Program", "type": "Lookup", "target": "ncsau_program" },
+      { "name": "ncsau_ProgramType", "type": "Choice", "choice": "ncsau_programtype" },
+      { "name": "ncsau_ApplicantType", "type": "Choice", "choice": "ncsau_applicationtype" },
+      { "name": "ncsau_DocumentType", "type": "Choice", "choice": "ncsau_documenttype" },
+      { "name": "ncsau_IsMandatory", "type": "Boolean" },
+      { "name": "ncsau_Guidance", "type": "Memo" },
+      { "name": "ncsau_EffectiveFrom", "type": "Date" },
+      { "name": "ncsau_EffectiveTo", "type": "Date" },
+      { "name": "ncsau_Version", "type": "String" }
+    ] },
+    { "name": "ncsau_EligibilityRule", "display": "Eligibility Rule", "plural": "Eligibility Rules", "columns": [
+      { "name": "ncsau_Program", "type": "Lookup", "target": "ncsau_program" },
+      { "name": "ncsau_RuleType", "type": "Choice", "choice": "ncsau_ruletype" },
+      { "name": "ncsau_Description", "type": "Memo" },
+      { "name": "ncsau_EvidenceField", "type": "String" },
+      { "name": "ncsau_Operator", "type": "LocalChoice", "labels": ["Equals", "At Least", "Exists"] },
+      { "name": "ncsau_RequiredValue", "type": "String" },
+      { "name": "ncsau_IsMandatory", "type": "Boolean" },
+      { "name": "ncsau_Version", "type": "String" },
+      { "name": "ncsau_EffectiveFrom", "type": "Date" },
+      { "name": "ncsau_EffectiveTo", "type": "Date" },
+      { "name": "ncsau_PolicyReference", "type": "String" }
+    ] },
+    { "name": "ncsau_Assessment", "display": "Assessment", "plural": "Assessments", "columns": [
+      { "name": "ncsau_Application", "type": "Lookup", "target": "ncsau_application" },
+      { "name": "ncsau_EligibilityOutcome", "type": "LocalChoice", "labels": ["All Met", "Not Met", "Needs Review"] },
+      { "name": "ncsau_EvidenceSummary", "type": "Memo" },
+      { "name": "ncsau_AICommentary", "type": "Memo", "display": "AI Commentary", "description": "AI-generated, verify before use" },
+      { "name": "ncsau_Recommendation", "type": "Choice", "choice": "ncsau_assessmentrecommendation" },
+      { "name": "ncsau_RecommendationConfidence", "type": "Decimal", "min": 0, "max": 1, "precision": 4 },
+      { "name": "ncsau_AssessorDecision", "type": "Choice", "choice": "ncsau_assessordecision", "secured": true },
+      { "name": "ncsau_FinalOutcome", "type": "Choice", "choice": "ncsau_assessmentrecommendation", "secured": true },
+      { "name": "ncsau_DecisionRationale", "type": "Memo", "secured": true },
+      { "name": "ncsau_Conditions", "type": "Memo", "secured": true },
+      { "name": "ncsau_DecidedBy", "type": "Lookup", "target": "systemuser" },
+      { "name": "ncsau_DecidedOn", "type": "DateTime", "secured": true },
+      { "name": "ncsau_RuleSetVersion", "type": "String" },
+      { "name": "ncsau_PromptVersion", "type": "String" }
+    ] },
+    { "name": "ncsau_RuleResult", "display": "Rule Result", "plural": "Rule Results", "columns": [
+      { "name": "ncsau_Assessment", "type": "Lookup", "target": "ncsau_assessment", "parental": true },
+      { "name": "ncsau_EligibilityRule", "type": "Lookup", "target": "ncsau_eligibilityrule" },
+      { "name": "ncsau_RuleVersion", "type": "String" },
+      { "name": "ncsau_Result", "type": "Choice", "choice": "ncsau_ruleresult" },
+      { "name": "ncsau_EvidenceValue", "type": "String" },
+      { "name": "ncsau_EvidenceDocument", "type": "Lookup", "target": "ncsau_applicationdocument" },
+      { "name": "ncsau_Explanation", "type": "Memo" }
+    ] },
+    { "name": "ncsau_Pathway", "display": "Approved Pathway", "plural": "Approved Pathways", "columns": [
+      { "name": "ncsau_TargetProgram", "type": "Lookup", "target": "ncsau_program" },
+      { "name": "ncsau_PathwayProgram", "type": "Lookup", "target": "ncsau_program" },
+      { "name": "ncsau_PathwayType", "type": "Choice", "choice": "ncsau_pathwaytype" },
+      { "name": "ncsau_AddressesRuleType", "type": "Choice", "choice": "ncsau_ruletype" },
+      { "name": "ncsau_EntryRequirementSummary", "type": "Memo" },
+      { "name": "ncsau_ProgressionOutcome", "type": "Memo" },
+      { "name": "ncsau_IsActive", "type": "Boolean" }
+    ] },
+    { "name": "ncsau_PathwayRecommendation", "display": "Pathway Recommendation", "plural": "Pathway Recommendations", "columns": [
+      { "name": "ncsau_Assessment", "type": "Lookup", "target": "ncsau_assessment" },
+      { "name": "ncsau_Application", "type": "Lookup", "target": "ncsau_application" },
+      { "name": "ncsau_Pathway", "type": "Lookup", "target": "ncsau_pathway" },
+      { "name": "ncsau_ProgramIntake", "type": "Lookup", "target": "ncsau_programintake" },
+      { "name": "ncsau_Rank", "type": "Integer" },
+      { "name": "ncsau_Explanation", "type": "Memo", "display": "Explanation", "description": "AI-generated explanation, verify before use" },
+      { "name": "ncsau_StaffDecision", "type": "Choice", "choice": "ncsau_assessordecision" },
+      { "name": "ncsau_StaffRationale", "type": "Memo" },
+      { "name": "ncsau_DecidedBy", "type": "Lookup", "target": "systemuser" },
+      { "name": "ncsau_DecidedOn", "type": "DateTime" }
+    ] },
+    { "name": "ncsau_ScoringRule", "display": "Intent Scoring Rule", "plural": "Intent Scoring Rules", "columns": [
+      { "name": "ncsau_EventType", "type": "Integer" },
+      { "name": "ncsau_EventTypeLabel", "type": "String" },
+      { "name": "ncsau_Points", "type": "Integer" },
+      { "name": "ncsau_MaxOccurrences", "type": "Integer" },
+      { "name": "ncsau_IsActive", "type": "Boolean" }
+    ] },
+    { "name": "ncsau_Recommendation", "display": "Next Best Action", "plural": "Next Best Actions", "columns": [
+      { "name": "ncsau_Lead", "type": "Lookup", "target": "lead" },
+      { "name": "ncsau_Contact", "type": "Lookup", "target": "contact" },
+      { "name": "ncsau_RecommendedAction", "type": "Memo" },
+      { "name": "ncsau_Reasoning", "type": "Memo", "display": "Reasoning", "description": "AI-generated reasoning, verify before use" },
+      { "name": "ncsau_Status", "type": "Choice", "choice": "ncsau_recommendationstatus" },
+      { "name": "ncsau_AdviserNote", "type": "Memo" },
+      { "name": "ncsau_FollowUp", "type": "Lookup", "target": "ncsau_recruitmentfollowup" },
+      { "name": "ncsau_DecidedBy", "type": "Lookup", "target": "systemuser" },
+      { "name": "ncsau_DecidedOn", "type": "DateTime" }
+    ] },
+    { "name": "ncsau_AgentActionLog", "display": "Agent Action Log", "plural": "Agent Action Logs", "existing": true, "columns": [
+      { "name": "ncsau_Agent", "type": "Choice", "choice": "ncsau_journeyagent" },
+      { "name": "ncsau_Action", "type": "String" },
+      { "name": "ncsau_Contact", "type": "Lookup", "target": "contact" },
+      { "name": "ncsau_Lead", "type": "Lookup", "target": "lead" },
+      { "name": "ncsau_Application", "type": "Lookup", "target": "ncsau_application" },
+      { "name": "ncsau_Case", "type": "Lookup", "target": "incident" },
+      { "name": "ncsau_InputSummary", "type": "Memo" },
+      { "name": "ncsau_Outcome", "type": "Memo" },
+      { "name": "ncsau_Confidence", "type": "Decimal", "min": 0, "max": 1, "precision": 4 },
+      { "name": "ncsau_CorrelationId", "type": "String" },
+      { "name": "ncsau_PromptVersion", "type": "String" }
+    ] }
+  ],
+  "keys": [
+    { "name": "ncsau_ak_application_contact_program_intake", "table": "ncsau_application", "columns": ["ncsau_contact", "ncsau_program", "ncsau_programintake"] },
+    { "name": "ncsau_ak_checklistitem_application_type", "table": "ncsau_checklistitem", "columns": ["ncsau_application", "ncsau_documenttype"] }
+  ]
+}
