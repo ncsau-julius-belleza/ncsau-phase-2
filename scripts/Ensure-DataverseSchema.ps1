@@ -128,8 +128,17 @@ foreach ($table in $schema.tables) {
 
 foreach ($choice in $schema.choices) {
     if ($options.ContainsKey($choice.name)) {
-        Add-Plan 'Skip' 'Choice' $choice.name 'Already exists; values require comparison before use.'
-        Add-Plan 'Blocked' 'Review' $choice.name 'Existing choice values have not been compared.'
+        # Compare the existing values with the manifest: identical values and labels mean an earlier run created it.
+        $existing = Get-Dv "GlobalOptionSetDefinitions($($options[$choice.name].MetadataId))/Microsoft.Dynamics.CRM.OptionSetMetadata?`$select=Name,Options"
+        $actual = @($existing.Options | Sort-Object Value | ForEach-Object { "$($_.Value)=$($_.Label.UserLocalizedLabel.Label)" }) -join '|'
+        $i = 0
+        $expected = @($choice.labels | ForEach-Object { "$([int]("$($schema.optionValuePrefix)0000") + $i)=$_"; $i++ }) -join '|'
+        if ($actual -ceq $expected) {
+            Add-Plan 'Skip' 'Choice' $choice.name 'Already exists with identical values and labels.'
+        } else {
+            Add-Plan 'Skip' 'Choice' $choice.name 'Already exists.'
+            Add-Plan 'Blocked' 'Review' $choice.name "Existing values differ from the manifest. Existing: $actual. Expected: $expected."
+        }
     } else {
         Add-Plan 'Create' 'Choice' $choice.name ("$($choice.labels.Count) values starting at $($schema.optionValuePrefix)0000")
     }
