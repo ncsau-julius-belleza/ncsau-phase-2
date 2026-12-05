@@ -53,7 +53,11 @@ function Add-Plan([string] $Action, [string] $Kind, [string] $Name, [string] $De
     $script:counts[$Action]++
     $entry = [pscustomobject]@{ Action = $Action; Kind = $Kind; Name = $Name; Detail = $Detail }
     $script:plan.Add($entry)
-    Write-Host ("{0,-7} {1,-13} {2} {3}" -f $Action.ToUpperInvariant(), $Kind, $Name, $Detail)
+    $line = "{0,-7} {1,-13} {2} {3}" -f $Action.ToUpperInvariant(), $Kind, $Name, $Detail
+    if ($Action -eq 'Blocked') { Write-Host $line -ForegroundColor Yellow } else { Write-Host $line }
+    $planLog = Join-Path $PSScriptRoot '..\logs\schema-plan-latest.log'
+    if (-not $script:planLogStarted) { New-Item -ItemType Directory -Force -Path (Split-Path $planLog) | Out-Null; Set-Content -LiteralPath $planLog -Value "Plan $(Get-Date -Format u)"; $script:planLogStarted = $true }
+    Add-Content -LiteralPath $planLog -Value $line
 }
 
 function Relation-Name([string] $Table, [object] $Column) {
@@ -155,10 +159,18 @@ foreach ($table in $schema.tables) {
                 Add-Plan 'Blocked' 'Review' $table.name "Existing ownership=$($entity.OwnershipType), audit=$($entity.IsAuditEnabled.Value), primary name=$($entity.PrimaryNameAttribute); design expects $expectedOwner, auditing and ncsau_Name."
             }
         }
-        if (-not $solutionComponents.ContainsKey([string]$entity.MetadataId)) {
+        $inTarget = $solutionComponents.ContainsKey([string]$entity.MetadataId)
+        if (-not $table.existing) {
+            # A design table found in the environment: it must be ours (already in the target solution, created by an earlier run).
+            if ($inTarget) {
+                Add-Plan 'Skip' 'Table' $table.name 'Created by an earlier run; already in the target solution with its subcomponents.'
+            } else {
+                Add-Plan 'Blocked' 'Review' $table.name 'A table with this name exists but is not in the target solution; it was not created by this project. Inspect before proceeding.'
+            }
+        } elseif (-not $inTarget) {
             Add-Plan 'Include' 'Table' $table.name 'Add to target solution without subcomponents; only new components are included.'
         } elseif ($solutionComponents[[string]$entity.MetadataId].rootcomponentbehavior -ne 1) {
-            Add-Plan 'Blocked' 'Review' $table.name 'Existing solution membership is not without subcomponents; inspect before proceeding.'
+            Add-Plan 'Blocked' 'Review' $table.name 'Existing table is in the target solution with all subcomponents; it should be included without subcomponents. Inspect before proceeding.'
         }
     } else {
         $owner = if ($table.ownership) { $table.ownership } else { 'UserOwned' }
